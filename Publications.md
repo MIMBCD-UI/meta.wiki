@@ -2,7 +2,7 @@
 
 [Francisco M. Calisto](https://dl.acm.org/author_page.cfm?id=99659211441&CFID=841794082&CFTOKEN=36707834), [Alfredo Ferreira](https://dl.acm.org/author_page.cfm?id=81448599037&CFID=841794082&CFTOKEN=36707834), [Jacinto C. Nascimento](https://dl.acm.org/author_page.cfm?id=99659210241&CFID=841794082&CFTOKEN=36707834) and [Daniel Gonçalves](https://dl.acm.org/author_page.cfm?id=81100240223&CFID=841794082&CFTOKEN=36707834)
 
-In Proceedings of the 2017 ACM International Conference on Interactive Surfaces and Spaces (ISS '17)
+In [Proceedings](http://st.sigchi.org/publications/toc/iss-2017.html) of the [2017 ACM International Conference on Interactive Surfaces and Spaces (ISS '17)](https://iss2017.acm.org/)
 
 ACM, New York, NY, USA, 390-395.
 
