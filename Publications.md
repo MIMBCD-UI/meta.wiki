@@ -21,3 +21,13 @@ Page(s): 2355 - 2365
 Date of Publication: 12 September 2017
 
 DOI: [10.1109/TMI.2017.2751523](https://doi.org/10.1109/TMI.2017.2751523)
+
+***
+
+[Deep Reinforcement Learning for Active Breast Lesion Detection from DCE-MRI](https://link.springer.com/chapter/10.1007/978-3-319-66179-7_76)
+
+Gabriel Maicas, Gustavo Carneiro, Andrew P. Bradley, Jacinto C. Nascimento and Ian Reid
+
+MICCAI 2017: [Medical Image Computing and Computer-Assisted Intervention − MICCAI 2017](https://link.springer.com/book/10.1007/978-3-319-66179-7) pp 665-673
+
+DOI: [10.1007/978-3-319-66179-7_76](https://doi.org/10.1007/978-3-319-66179-7_76)
