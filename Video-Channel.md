@@ -9,9 +9,7 @@ pacs, picture, archiving, and, communication, system, dicom, medical, imaging,
 healthcare, health, informatics, human, computer, interaction, hci,
 user, centered, centred, design, ucd, bioinformatics, hospital, physician,
 physicians, clinician, clinicians, cancer, european, union,
-including, ultrasound, us, magnetic, resonance, mr, nuclear, medicine, imaging,
-positron, emission, tomography, pet, computed, tomography, ct, endoscopy, es,
-mammograms, mg, digital, radiography, dr, phosphor, plate, radiography,
-histopathology, ophthalmology, dicom, cornerstone, cornerstonejs,
-hff, hospital, fernando, fonseca, sams, imi, clinica, europa
+ultrasound, us, magnetic, resonance, mr, mammograms, mg, dicom,
+cornerstone, cornerstonejs, hff, hospital, fernando, fonseca, sams,
+imi, clinica, europa
 ```
