@@ -11,6 +11,6 @@ user-centered design, ucd, bioinformatics, hospital, physician,
 physicians, clinician, clinicians, cancer, european, union,
 including ultrasound, us, magnetic resonance, mr, nuclear medicine imaging,
 positron emission tomography, pet, computed tomography, ct, endoscopy, es,
-mammograms, mg, digital radiography, dr, phosphor plate radiography, histopathology,
-ophthalmology, dicom, cornerstone, cornerstonejs
+mammograms, mg, digital radiography, dr, phosphor plate radiography,
+histopathology, ophthalmology, dicom, cornerstone, cornerstonejs
 ```
