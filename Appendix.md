@@ -10,4 +10,4 @@ For the [MIMBCD-UI](https://mimbcd-ui.github.io/) Project we have several Append
 
 - [Image Source](https://www.lucidchart.com/invitations/accept/680f50c7-9bfd-4f71-9262-6dbb000f78b2) (View)
 
-![Radiology Room Workflow](https://github.com/MIMBCD-UI/research-reports/blob/master/hospital-meetings/report_5/images/workflow.png?raw=true)
+![Radiology Room Workflow](https://github.com/MIMBCD-UI/research-reports/blob/master/hospital-meetings/report_5/images/rr_workflow.png?raw=true)
