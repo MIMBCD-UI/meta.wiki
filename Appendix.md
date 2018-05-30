@@ -15,3 +15,7 @@ For the [MIMBCD-UI](https://mimbcd-ui.github.io/) Project we have several Append
 ## Deployment Environments
 
 - [Image Source](https://www.lucidchart.com/invitations/accept/2d65f174-e6f9-46d0-8ed3-4b6903ef9c4f) (View)
+
+## BreastScreening Workflow
+
+- [Image Source](https://www.lucidchart.com/invitations/accept/97890bf3-b635-44bd-bf16-570cb350d43d) (View)
