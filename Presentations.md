@@ -2,4 +2,6 @@
 
 - [[MIMBCD-UI] Demo: v1.2.0-beta](https://docs.google.com/presentation/d/14gjeQJnLLAcPukIYU9dmZMCK_y8IhR8GKRY2yzIAqwo/edit?usp=sharing)
 
-- [[BreastScreening] LARSyS Workshop 2018](https://docs.google.com/presentation/d/11zqHRxGZftIiBdhz5sAeZRLUBh0AQZlHuoxNwJxUrls/edit?usp=sharing)
+- [[BreastScreening] LARSyS Workshop 2018](https://docs.google.com/presentation/d/11zqHRxGZftIiBdhz5sAeZRLUBh0AQZlHuoxNwJxUrls/edit?usp=sharing) (Poster)
+
+- [[BreastScreening] LARSyS Workshop 2018](https://docs.google.com/presentation/d/141xdw8QLpVpiPqWzIoWHB3fDHPrL2lCkdW4o4aJ-zEo/edit?usp=sharing) (Presentation)
