@@ -5,3 +5,5 @@
 - [[BreastScreening] LARSyS Workshop 2018](https://docs.google.com/presentation/d/11zqHRxGZftIiBdhz5sAeZRLUBh0AQZlHuoxNwJxUrls/edit?usp=sharing) (Poster)
 
 - [[BreastScreening] LARSyS Workshop 2018](https://docs.google.com/presentation/d/141xdw8QLpVpiPqWzIoWHB3fDHPrL2lCkdW4o4aJ-zEo/edit?usp=sharing) (Presentation)
+
+- [[BreastScreening] LARSyS Workshop 2018](https://docs.google.com/presentation/d/1Wlgusm1T3eFYdh2Fo_rIKV6SuIV145VO3PEDjf9eDbg/edit?usp=sharing) (Presentation)
