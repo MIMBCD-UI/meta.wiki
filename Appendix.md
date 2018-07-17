@@ -19,3 +19,7 @@ For the [MIMBCD-UI](https://mimbcd-ui.github.io/) Project we have several Append
 ## BreastScreening Workflow
 
 - [Image Source](https://www.lucidchart.com/invitations/accept/97890bf3-b635-44bd-bf16-570cb350d43d) (View)
+
+## Tools Extended
+
+- [Image Source](https://drive.google.com/file/d/1XKA_8ZW0y5u1fsAnPvewkWog0DMPLCXs/view?usp=sharing)
