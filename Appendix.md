@@ -12,6 +12,8 @@ For the [MIMBCD-UI](https://mimbcd-ui.github.io/) Project we have several Append
 
 - [Toolbar Multi](https://github.com/mida-project/meta/blob/master/images/toolbar_multi.png?raw=true)
 
+- [Toolbars](https://www.lucidchart.com/invitations/accept/d407f961-af1b-445a-be04-c4f3b037e8ad) (View)
+
 - [Patient List Base](https://github.com/mida-project/meta/blob/master/images/single_vs_multi_modality_patient_list.png?raw=true)
 
 - [Patient List Labels](https://www.lucidchart.com/invitations/accept/53e7c402-529e-45b9-ace9-c78186b88998) (View)
