@@ -18,7 +18,7 @@ For the [MIMBCD-UI](https://mimbcd-ui.github.io/) Project we have several Append
 
 - [UI MRI & US](https://github.com/mida-project/meta/blob/master/images/multi_mri_us.png?raw=true)
 
-- [Radiology Room](https://www.lucidchart.com/invitations/accept/fb2e0c1a-a010-49d3-b491-900b4aeb94ac)
+- [Radiology Room](https://www.lucidchart.com/invitations/accept/fb2e0c1a-a010-49d3-b491-900b4aeb94ac) (View)
 
 ## Radiology Room Workflow
 
