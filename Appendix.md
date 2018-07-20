@@ -24,6 +24,8 @@ For the [MIMBCD-UI](https://mimbcd-ui.github.io/) Project we have several Append
 
 - [Radiology Room](https://www.lucidchart.com/invitations/accept/fb2e0c1a-a010-49d3-b491-900b4aeb94ac) (View)
 
+- [Both Views Animation](https://github.com/mida-project/meta/blob/master/animations/both_views.gif?raw=true)
+
 ## Radiology Room Workflow
 
 - [Image Source](https://www.lucidchart.com/invitations/accept/680f50c7-9bfd-4f71-9262-6dbb000f78b2) (View)
