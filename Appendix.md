@@ -6,6 +6,18 @@ For the [MIMBCD-UI](https://mimbcd-ui.github.io/) Project we have several Append
 
 - [Horizontal](https://www.lucidchart.com/invitations/accept/61e4a08d-9920-4e9d-a359-8601bfb805d9) (View)
 
+- [Window Manager](https://github.com/mida-project/meta/blob/master/images/window_manager.png?raw=true)
+
+- [Toolbar Single](https://github.com/mida-project/meta/blob/master/images/toolbar_single.png?raw=true)
+
+- [Toolbar Multi](https://github.com/mida-project/meta/blob/master/images/toolbar_multi.png?raw=true)
+
+- [Patient List](https://github.com/mida-project/meta/blob/master/images/single_vs_multi_modality_patient_list.png?raw=true)
+
+- [MRI](https://github.com/mida-project/meta/blob/master/images/single_mri.png?raw=true)
+
+- [MRI & US](https://github.com/mida-project/meta/blob/master/images/multi_mri_us.png?raw=true)
+
 ## Radiology Room Workflow
 
 - [Image Source](https://www.lucidchart.com/invitations/accept/680f50c7-9bfd-4f71-9262-6dbb000f78b2) (View)
@@ -25,17 +37,3 @@ For the [MIMBCD-UI](https://mimbcd-ui.github.io/) Project we have several Append
 ## Giphy
 
 - [GIF Source](https://media.giphy.com/media/y3hfGx19CIZpesOVUX/giphy.gif)
-
-## Single-Modality vs Multi-Modality
-
-- [Window Manager](https://github.com/mida-project/meta/blob/master/images/window_manager.png?raw=true)
-
-- [Toolbar Single](https://github.com/mida-project/meta/blob/master/images/toolbar_single.png?raw=true)
-
-- [Toolbar Multi](https://github.com/mida-project/meta/blob/master/images/toolbar_multi.png?raw=true)
-
-- [Patient List](https://github.com/mida-project/meta/blob/master/images/single_vs_multi_modality_patient_list.png?raw=true)
-
-- [MRI](https://github.com/mida-project/meta/blob/master/images/single_mri.png?raw=true)
-
-- [MRI & US](https://github.com/mida-project/meta/blob/master/images/multi_mri_us.png?raw=true)
