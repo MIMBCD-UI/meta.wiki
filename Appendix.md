@@ -14,9 +14,11 @@ For the [MIMBCD-UI](https://mimbcd-ui.github.io/) Project we have several Append
 
 - [Patient List](https://github.com/mida-project/meta/blob/master/images/single_vs_multi_modality_patient_list.png?raw=true)
 
-- [MRI](https://github.com/mida-project/meta/blob/master/images/single_mri.png?raw=true)
+- [UI MRI](https://github.com/mida-project/meta/blob/master/images/single_mri.png?raw=true)
 
-- [MRI & US](https://github.com/mida-project/meta/blob/master/images/multi_mri_us.png?raw=true)
+- [UI MRI & US](https://github.com/mida-project/meta/blob/master/images/multi_mri_us.png?raw=true)
+
+- [Radiology Room](https://www.lucidchart.com/invitations/accept/fb2e0c1a-a010-49d3-b491-900b4aeb94ac)
 
 ## Radiology Room Workflow
 
