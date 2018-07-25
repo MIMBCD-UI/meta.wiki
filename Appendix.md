@@ -26,7 +26,7 @@ For the [MIMBCD-UI](https://mimbcd-ui.github.io/) Project we have several Append
 
 - [Both Views Animation](https://github.com/mida-project/meta/blob/master/animations/both_views.gif?raw=true)
 
-- [Participatory and Personalized Diagnostic Systems Diagram](https://www.lucidchart.com/invitations/accept/989f8d4f-c2ee-4ef8-bcae-bde252349ef5)
+- [Participatory and Personalized Diagnostic Systems Diagram](https://www.lucidchart.com/invitations/accept/989f8d4f-c2ee-4ef8-bcae-bde252349ef5) (View)
 
 ## Radiology Room Workflow
 
