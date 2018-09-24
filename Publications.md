@@ -46,26 +46,6 @@ ISBN: 9783319675589
 
 ***
 
-[Precision Radiology: Predicting longevity using feature engineering and deep learning methods in a radiomics framework](https://www.nature.com/articles/s41598-017-01931-w)
-
-Luke Oakden-Rayner, Gustavo Carneiro, Taryn Bessen, Jacinto C. Nascimento, Andrew P. Bradley and Lyle J. Palmer
-
-Scientific Reportsvolume 7, Article number: 1648 (2017)
-
-DOI: 10.1038/s41598-017-01931-w
-
-***
-
-[Automated 5-year mortality prediction using deep learning and radiomics features from chest computed tomography](http://ieeexplore.ieee.org/abstract/document/7950485/)
-
-Gustavo Carneiro, Luke Oakden-Rayner, Andrew P. Bradley, Jacinto Nascimento and Lyle Palmer
-
-Published in: [Biomedical Imaging (ISBI 2017), 2017 IEEE 14th International Symposium](http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=7944115)
-
-DOI: [10.1109/ISBI.2017.7950485](http://ieeexplore.ieee.org/document/7950485/)
-
-***
-
 [Chapter 14 – Deep Learning Models for Classifying Mammogram Exams Containing Unregistered Multi-View Images and Segmentation Maps of Lesions](https://www.sciencedirect.com/science/article/pii/B9780128104088000195)
 
 Gustavo Carneiro, Jacinto Nascimento, Andrew P. Bradley
