@@ -12,4 +12,4 @@ The following items are part of our list of tools:
 
 - [Dataset Manager](https://github.com/MIMBCD-UI/dataset-manager)
 
-- [Dataset Organizer](https://github.com/MIMBCD-UI/dataset-organizer)
+- [Dataset Counters](https://github.com/MIMBCD-UI/dataset-counters)
