@@ -1,12 +1,15 @@
 # List of Datasets
 
+The following items are part of our list of datasets:
+
 - [Non-Curated Annotations Dataset](https://github.com/MIMBCD-UI/dataset-annotations)
 
+- [Non-Curated MatFiles Dataset](https://github.com/MIMBCD-UI/dataset-matfiles)
 
-TODO: Try to talk about the following repositories as a resume.
+# List of Tools
 
-https://github.com/MIMBCD-UI/dataset-manager
+The following items are part of our list of tools:
 
-https://github.com/MIMBCD-UI/dataset-matfiles
+- [Dataset Manager](https://github.com/MIMBCD-UI/dataset-manager)
 
-https://github.com/MIMBCD-UI/dataset-annotations
+- [Dataset Organizer](https://github.com/MIMBCD-UI/dataset-organizer)
