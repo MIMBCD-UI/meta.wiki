@@ -4,6 +4,12 @@ The presented [Prototypes Wiki](https://github.com/MIMBCD-UI/meta/wiki/Prototype
 
 The following items are part of our list of [High-Fidelity](https://www.usability.gov/what-and-why/glossary/high-fidelity-prototype.html) prototypes:
 
+- [MIMBCD-UI Breast Screening Prototype](https://github.com/MIMBCD-UI/prototype-breast-screening)
+
+- [Breast Screening Multi-Modality Prototype](https://github.com/MIMBCD-UI/prototype-multi-modality)
+
+- [CornerstoneJS Modified Prototype](https://github.com/MIMBCD-UI/prototype-cornerstone)
+
 - [Breast Screening Single Modality Prototype](https://github.com/MIMBCD-UI/prototype-single-modality)
 
 - [MIMBCD-UI Cornerstone Touch Prototype](https://github.com/MIMBCD-UI/prototype-cornerstone-touch)
