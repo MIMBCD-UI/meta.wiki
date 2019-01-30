@@ -10,7 +10,7 @@ The following items are part of our list of [High-Fidelity](https://www.usabilit
 
 - [Web Based High Fidelity Prototypes](https://github.com/MIMBCD-UI/prototypes-high-fi-web-based)
 
-# List of [Low-Fidelity](https://www.usability.gov/what-and-why/glossary/low-fidelity-prototype.html) Prototypes
+# List of Low-Fidelity Prototypes
 
 The following items are part of our list of [Low-Fidelity](https://www.usability.gov/what-and-why/glossary/low-fidelity-prototype.html) prototypes:
 
