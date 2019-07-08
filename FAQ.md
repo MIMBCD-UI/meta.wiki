@@ -25,3 +25,11 @@ Our Frequently Asked Questions (FAQ) are that nifty sections of our projects whe
 # Project
 
 The purpose of this section is to provide answers regarding several aspects of the [MIMBCD-UI](https://github.com/MIMBCD-UI) project. A project that is highly contribution for both [BreastScreening](https://github.com/BreastScreening) and [MIDA](https://github.com/mida-project) projects. The project is part of the work done between [SIPg](http://sipg.isr.tecnico.ulisboa.pt/), an [ISR-Lisboa](http://welcome.isr.tecnico.ulisboa.pt/) group, [INESC-ID](http://www.inesc-id.pt/) and [ITI](https://iti.larsys.pt/). [ISR-Lisboa](http://welcome.isr.tecnico.ulisboa.pt/) and [INESC-ID](http://www.inesc-id.pt/) are both [Associate Laboratories](https://tecnico.ulisboa.pt/en/research-and-innovation/rd/associate-laboratories/) from [IST](http://tecnico.ulisboa.pt/) at [ULisboa](https://www.ulisboa.pt/). [ISR-Lisboa](http://welcome.isr.tecnico.ulisboa.pt/) and [ITI](https://iti.larsys.pt/) are both [R&D Units](http://larsys.pt/index.php/facilities/) of [LARSyS](http://larsys.pt/).
+
+## Medical Imaging
+
+**TODO**
+
+#### What should I know about Medical Imaging (MI) before we start?
+
+In short, [Medical Imaging (MI)](https://en.wikipedia.org/wiki/Medical_imaging) is a vast and complex area, with a bunch of information. In the [MIMBCD-UI](https://github.com/MIMBCD-UI) project we just approach the breast cancer domain, therefore we will just focus on MI for a breast cancer perspective. On the [BreastScreening]() project FAQ page we address this topic. Please be free to follow your questions/answers there regarding the MI issues.
