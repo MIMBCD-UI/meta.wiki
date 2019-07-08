@@ -6,6 +6,8 @@
 
 - [Datasets](https://github.com/MIMBCD-UI/meta/wiki/Datasets)
 
+- [Essentials](https://github.com/MIMBCD-UI/meta/wiki/Essentials)
+
 - [FAQ](https://github.com/MIMBCD-UI/meta/wiki/FAQ)
 
 - [Presentations](https://github.com/MIMBCD-UI/meta/wiki/Presentations)
