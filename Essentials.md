@@ -93,6 +93,8 @@ Starting with our several repositories, a User Interface (UI) is provided to use
 
 Each `.dcm` file (DICOM) contains a file header portion. We call it [File Meta Information](http://dicom.nema.org/dicom/2013/output/chtml/part10/chapter_7.html) portion working as a single [SOP Instance](https://dicom.innolitics.com/ciods/rt-plan/sop-common/00080018) (*i.e.*, a hierarchy of identifiers for each individual). For more information regarding your [SOP Instance](https://dicom.innolitics.com/ciods/rt-plan/sop-common/00080018) questions, follow [this post](https://stackoverflow.com/questions/1434918/dicom-whats-the-point-of-sopinstanceuid-tag). The header is made up of a 128-byte preamble, followed by the characters DICOM, all uppercase. The preamble must contain all zeroes if it is not used (sometimes applications will use it for proprietary data).
 
-## Client
+## Models
 
-## Server
+### Client
+
+### Server
