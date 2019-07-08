@@ -29,3 +29,7 @@ There are a few pre-defined settings files that you can find in `config/` folder
 ## DICOM Server
 
 As a DICOM server, we are using the [Orthanc](https://www.orthanc-server.com/) server. Configuring [Orthanc](https://www.orthanc-server.com/) simply consists of a configuration file. Orthanc has numerous configuration that [is documented](https://book.orthanc-server.com/users/configuration.html) in the [default configuration file](https://bitbucket.org/sjodogne/orthanc/raw/Orthanc-1.5.7/Resources/Configuration.json). Please follow the official [configuration documentation](https://book.orthanc-server.com/users/configuration.html) for more information.
+
+## Viewer
+
+Our Viewers configuration files can be found typically on `REPOSITORY_NAME/config/` folder. Also, each [NodeJS](https://github.com/MIMBCD-UI?language=javascript) repository has a [`package.json`](https://docs.npmjs.com/files/package.json) file. This file contains a lot of meta-data about the respective repository. Mostly, it will be used for managing dependencies of the repository and scripts. The scripts will help in generating builds, running tests and other stuff in regards to your project.
