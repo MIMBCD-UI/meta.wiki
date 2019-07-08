@@ -95,6 +95,8 @@ Each `.dcm` file (DICOM) contains a file header portion. We call it [File Meta I
 
 ## Models
 
+Usually, we use a [client-server model](https://en.wikipedia.org/wiki/Client%E2%80%93server_model) to express our [distributed structure](https://en.wikipedia.org/wiki/Distributed_computing), by partitioning tasks or workloads between the providers of a resource or service. For users accustomed to working in high-performance environments, it is natural to question whether workstations and servers have what it takes to manage medical image distribution throughout clinical institutions. For this reason, we focus on a [client-server model](https://en.wikipedia.org/wiki/Client%E2%80%93server_model) ensuring to meet or exceed the demands of today’s radiologic environments.
+
 ### Client
 
 ### Server
