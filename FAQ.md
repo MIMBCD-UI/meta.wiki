@@ -34,6 +34,6 @@ Below, we will find answers to all of your Medical Imaging (MI) questions. Bookm
 
 In short, [Medical Imaging (MI)](https://en.wikipedia.org/wiki/Medical_imaging) is a vast and complex area, with a bunch of information. In the [MIMBCD-UI](https://github.com/MIMBCD-UI) project we just approach the breast cancer domain, therefore we will just focus on MI for a breast cancer perspective. On the [BreastScreening](https://github.com/BreastScreening) project [FAQ](https://github.com/BreastScreening/meta/wiki/FAQ) page we [address this topic](https://github.com/BreastScreening/meta/wiki/FAQ#medical-imaging). Please be free to follow your questions/answers there regarding the [MI issues](https://github.com/BreastScreening/meta/wiki/FAQ#medical-imaging).
 
-#### What tools are we using to interact with our Medical Imaging (MI) technologies?
+#### What tools are we using to interact with our Medical Imaging (MI) projects?
 
 For the project purpose, we are using both [CornerstoneJS](https://cornerstonejs.org/) and [Orthanc](https://www.orthanc-server.com/) to support our MI interactions. On one hand, [CornerstoneJS](https://cornerstonejs.org/) provides an easy way to build interactive MI web applications. On the other hand, [Orthanc](https://www.orthanc-server.com/) in an *Open Source*, lightweight DICOM server for MI technologies.
