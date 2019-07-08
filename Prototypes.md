@@ -4,6 +4,10 @@ The presented [Prototypes Wiki](https://github.com/MIMBCD-UI/meta/wiki/Prototype
 
 The following items are part of our list of [High-Fidelity](https://www.usability.gov/what-and-why/glossary/high-fidelity-prototype.html) prototypes:
 
+- [Scalable Interactions Prototype](https://github.com/MIMBCD-UI/prototype-scalable-interactions)
+
+- [eXplainable-AI (XAI) Visualizations Prototype](https://github.com/MIMBCD-UI/prototype-xai-vis)
+
 - [MIMBCD-UI Breast Screening Prototype](https://github.com/MIMBCD-UI/prototype-breast-screening)
 
 - [Breast Screening Multi-Modality Prototype](https://github.com/MIMBCD-UI/prototype-multi-modality)
