@@ -28,8 +28,8 @@ The purpose of this section is to provide answers regarding several aspects of t
 
 ## Medical Imaging
 
-**TODO**
+Below, we will find answers to all of your Medical Imaging (MI) questions. Bookmark this page and check back often, as it is updated with new questions.
 
 #### What should I know about Medical Imaging (MI) before we start?
 
-In short, [Medical Imaging (MI)](https://en.wikipedia.org/wiki/Medical_imaging) is a vast and complex area, with a bunch of information. In the [MIMBCD-UI](https://github.com/MIMBCD-UI) project we just approach the breast cancer domain, therefore we will just focus on MI for a breast cancer perspective. On the [BreastScreening]() project FAQ page we address this topic. Please be free to follow your questions/answers there regarding the MI issues.
+In short, [Medical Imaging (MI)](https://en.wikipedia.org/wiki/Medical_imaging) is a vast and complex area, with a bunch of information. In the [MIMBCD-UI](https://github.com/MIMBCD-UI) project we just approach the breast cancer domain, therefore we will just focus on MI for a breast cancer perspective. On the [BreastScreening](https://github.com/BreastScreening) project [FAQ](https://github.com/BreastScreening/meta/wiki/FAQ) page we [address this topic](https://github.com/BreastScreening/meta/wiki/FAQ#medical-imaging). Please be free to follow your questions/answers there regarding the [MI issues](https://github.com/BreastScreening/meta/wiki/FAQ#medical-imaging).
