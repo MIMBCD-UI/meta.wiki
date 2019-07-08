@@ -99,4 +99,10 @@ Usually, we use a [client-server model](https://en.wikipedia.org/wiki/Client%E2%
 
 ### Client
 
+Our prototypes are mainly developed on web technologies such as [HTML5](https://www.w3schools.com/html/html5_intro.asp), [CSS3](https://www.w3schools.com/css/) and [JavaScript](https://www.w3schools.com/js/). Like web applications, they provide a platform-independent solution to display DICOM studies for all medical modalities. The fully customizable application is a powerful collection of [JavaScript](https://www.w3schools.com/js/) and [NodeJS](https://nodejs.org/) libraries, as well as web services, while it is perfect for any integrator who needs a fast, lightweight Medical Imaging (MI) solution (see next Figure) without sacrificing any features that health care professionals demand, including 3D volumes.
+
+<img src="https://cdn-images-1.medium.com/max/2600/1*9wYvJPv3PB64xG0BHAACCQ.png" width="100%" />
+
+Each prototype takes full advantage of everything modern web browsers offer, giving us a shorter learning curve and confidence that such applications will satisfy clinician's demands for User eXperience (UX) and usability. The plethora of fast access, client-side tools, and medical-specific image processing make it a premier choice for working in the health care space on a research project. The shift to a web-based system for image assessments rather than a workstation-based installed application will improve workflow efficiency. Also, it will enhance accessibility and promote collaborative image review for the radiologists at cooperating clinical institutions. To achieve our design goals, the viewer and all of its functionality will be delivered to client-side exclusively through the web browser.
+
 ### Server
