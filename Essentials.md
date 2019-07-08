@@ -87,4 +87,7 @@ The following example shows us a possible `sample.json` file sample:
 
 # Quickstart
 
-Starting with our several repositories, a User Interface (UI) is provided to use each prototype on the client-side and server-side. Simply follow the `README.md` information to setup each prototype on your local machine. In our prototypes, we follow a [Web Access to DICOM Objects by URI (WADO-URI)](http://dicom.nema.org/Dicom/2013/output/chtml/part18/sect_6.2.html) requests. The [WADO-URI](http://dicom.nema.org/Dicom/2013/output/chtml/part18/sect_6.2.html) requests are HTTP requests that use the GET method as defined in [IETF RFC2616](https://www.ietf.org/rfc/rfc2616.txt).
+Starting with our several repositories, a User Interface (UI) is provided to use each prototype on the client-side and server-side. Simply follow the `README.md` information to setup each prototype on your local machine. In our prototypes, we follow a [Web Access to DICOM Objects by URI (WADO-URI)](http://dicom.nema.org/Dicom/2013/output/chtml/part18/sect_6.2.html) requests. The [WADO-URI](http://dicom.nema.org/Dicom/2013/output/chtml/part18/sect_6.2.html) requests are HTTP requests that use the GET method as defined in [IETF RFC2616](https://www.ietf.org/rfc/rfc2616.txt). A [Medium.com](https://medium.com/) story, titled as "*[Using CornerstoneJS and Orthanc to Support Deep Learning Projects](https://medium.com/oppr/using-cornerstonejs-and-orthanc-to-support-deep-learning-projects-c9675819c33a)*", introduces the ***meta tag structures*** but we still we detail it here.
+
+<img src="https://cdn-images-1.medium.com/max/2400/1*k6_XGp32djI2zf0yTbNoyg.png" width="100%" />
+
