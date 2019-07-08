@@ -24,7 +24,7 @@ In this page, it is intended to be used as a reference for the concepts of the p
 
 # Configurations
 
-There are a few pre-defined settings files that you can find in `config/` folder. These are [`JSON`](https://www.json.org/) files and all settings can be accessed as showed below. Our User Interface (UI) settings are also available on the `src/public/` folders and files.
+There are a few pre-defined settings files that you can find in `config/` folders. These are [`JSON`](https://www.json.org/) files and all settings can be accessed as showed below. Our User Interface (UI) settings are also available on several folders and files.
 
 ## DICOM Server
 
