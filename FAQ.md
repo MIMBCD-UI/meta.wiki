@@ -1,3 +1,27 @@
 <img src="https://github.com/BreastScreening/meta/blob/master/banners/faq.png?raw=true" width="100%" />
 
 Our Frequently Asked Questions (FAQ) are that nifty sections of our projects where we will find answers to recurring the project questions. For our [BreastScreening](https://github.com/BreastScreening) ([FAQ](https://github.com/BreastScreening/meta/wiki/FAQ)), [MIDA](https://github.com/mida-project) ([FAQ](https://github.com/mida-project/meta/wiki/FAQ)) and [MIMBCD-UI](https://github.com/MIMBCD-UI) ([FAQ](https://github.com/MIMBCD-UI/meta/wiki/FAQ)) projects, they guide us to perform common actions, such as typical configurations or fixing some issues. Please, follow the respective FAQ for each project, as it may have different Questions/Answers.
+
+# Index
+
+- [Appendix](https://github.com/MIMBCD-UI/meta/wiki/Appendix)
+
+- [Datasets](https://github.com/MIMBCD-UI/meta/wiki/Datasets)
+
+- [Essentials](https://github.com/MIMBCD-UI/meta/wiki/Essentials)
+
+- [FAQ](https://github.com/MIMBCD-UI/meta/wiki/FAQ)
+
+- [Presentations](https://github.com/MIMBCD-UI/meta/wiki/Presentations)
+
+- [Prototypes](https://github.com/MIMBCD-UI/meta/wiki/Prototypes)
+
+- [Publications](https://github.com/MIMBCD-UI/meta/wiki/Publications)
+
+- [Tools](https://github.com/MIMBCD-UI/meta/wiki/Tools)
+
+- [Video Channel](https://github.com/MIMBCD-UI/meta/wiki/Video-Channel)
+
+# Project
+
+The purpose of this section is to provide answers regarding several aspects of the [MIMBCD-UI](https://github.com/MIMBCD-UI) project. A project that is highly contribution for both [BreastScreening](https://github.com/BreastScreening) and [MIDA](https://github.com/mida-project) projects. The project is part of the work done between [SIPg](http://sipg.isr.tecnico.ulisboa.pt/), an [ISR-Lisboa](http://welcome.isr.tecnico.ulisboa.pt/) group, [INESC-ID](http://www.inesc-id.pt/) and [ITI](https://iti.larsys.pt/). [ISR-Lisboa](http://welcome.isr.tecnico.ulisboa.pt/) and [INESC-ID](http://www.inesc-id.pt/) are both [Associate Laboratories](https://tecnico.ulisboa.pt/en/research-and-innovation/rd/associate-laboratories/) from [IST](http://tecnico.ulisboa.pt/) at [ULisboa](https://www.ulisboa.pt/). [ISR-Lisboa](http://welcome.isr.tecnico.ulisboa.pt/) and [ITI](https://iti.larsys.pt/) are both [R&D Units](http://larsys.pt/index.php/facilities/) of [LARSyS](http://larsys.pt/).
