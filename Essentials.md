@@ -34,7 +34,7 @@ As a DICOM server, we are using the [Orthanc](https://www.orthanc-server.com/) s
 
 Our [prototypes](https://github.com/MIMBCD-UI/meta/wiki/Prototypes) configuration files can be found typically on `REPOSITORY_NAME/config/` folder. Also, each [NodeJS](https://github.com/MIMBCD-UI?language=javascript) repository has a [`package.json`](https://docs.npmjs.com/files/package.json) file. This file contains a lot of meta-data about the respective repository. Mostly, it will be used for managing dependencies of the repository and scripts. The scripts will help in generating builds, running tests and other stuff in regards to the respective repository.
 
-### Managing Environments.
+### Managing Environments
 
 Environment files are useful when deploying on several server stages. For instance, if we want to have specific values across multiple environments (*e.g.*, `prod`, `test`, `stage` or `dev`). Our values change frequently and are highly dynamic, therefore, the environment variables can be changed easily. In our solutions, we use the `env.json` file on the `config/` folder to manage our environments.
 
