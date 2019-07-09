@@ -1,3 +1,29 @@
+# Index
+
+- [Appendix](https://github.com/MIMBCD-UI/meta/wiki/Appendix)
+
+- [Datasets](https://github.com/MIMBCD-UI/meta/wiki/Datasets)
+
+- [Essentials](https://github.com/MIMBCD-UI/meta/wiki/Essentials)
+
+- [FAQ](https://github.com/MIMBCD-UI/meta/wiki/FAQ)
+
+- [Presentations](https://github.com/MIMBCD-UI/meta/wiki/Presentations)
+
+- [Prototypes](https://github.com/MIMBCD-UI/meta/wiki/Prototypes)
+
+- [Publications](https://github.com/MIMBCD-UI/meta/wiki/Publications)
+
+- [Technical](https://github.com/MIMBCD-UI/meta/wiki/Technical)
+
+- [Tools](https://github.com/MIMBCD-UI/meta/wiki/Tools)
+
+- [User Research](https://github.com/MIMBCD-UI/meta/wiki/User-Research)
+
+- [Video Channel](https://github.com/MIMBCD-UI/meta/wiki/Video-Channel)
+
+***
+
 [Towards Touch-Based Medical Image Diagnosis Annotation](https://dl.acm.org/citation.cfm?id=3134111&CFID=841794082&CFTOKEN=36707834)
 
 [Francisco M. Calisto](https://dl.acm.org/author_page.cfm?id=99659211441&CFID=841794082&CFTOKEN=36707834), [Alfredo Ferreira](https://dl.acm.org/author_page.cfm?id=81448599037&CFID=841794082&CFTOKEN=36707834), [Jacinto C. Nascimento](https://dl.acm.org/author_page.cfm?id=99659210241&CFID=841794082&CFTOKEN=36707834) and [Daniel Gonçalves](https://dl.acm.org/author_page.cfm?id=81100240223&CFID=841794082&CFTOKEN=36707834)
