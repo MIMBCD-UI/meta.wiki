@@ -1,6 +1,6 @@
 ![YouTube](https://github.com/mida-project/meta/blob/master/images/youtube.png?raw=true)
 
-We are using a [YouTube Channel](https://www.youtube.com/channel/UCPz4aTIVHekHXTxHTUOLmXw) to publish our [Demos](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/Demos). The [Demos source](https://ulisboa-my.sharepoint.com/:f:/g/personal/francisco_calisto_office365_ulisboa_pt/Eo4BUYYwt6NHmudT3GHL9j4BfpG5TWRmNVWd3x4-s1QF_A?e=Gkxef3) can be accessed and downloaded via [OneDrive](https://onedrive.live.com/).
+We are using a [YouTube Channel](https://www.youtube.com/channel/UCPz4aTIVHekHXTxHTUOLmXw) to publish our [Demos](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/Demos). The [Demos source](https://ulisboa-my.sharepoint.com/:f:/g/personal/francisco_calisto_office365_ulisboa_pt/Eo4BUYYwt6NHmudT3GHL9j4BfpG5TWRmNVWd3x4-s1QF_A?e=Gkxef3) can be accessed and downloaded via [OneDrive](https://onedrive.live.com/). Actually, we have two main channels. One channel for our [BreastScreening](https://www.youtube.com/channel/UCGSCL9RETBck4cwP4iJzQXQ) project and another channel to our [MIMBCD-UI](https://www.youtube.com/channel/UCPz4aTIVHekHXTxHTUOLmXw) project.
 
 # Index
 
