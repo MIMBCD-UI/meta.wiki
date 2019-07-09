@@ -1,5 +1,7 @@
 <img src="https://github.com/BreastScreening/meta/blob/master/banners/technical_1000_250.png?raw=true" width="100%" />
 
+Among our several repositories, we provide instructions for the technical issues. In those instructions, we define a set of requirements that a product or assembly must meet or exceed. So that it can be used easily by anyone. The following set of instructions will guide us for that purpose.
+
 # Index
 
 - [Appendix](https://github.com/MIMBCD-UI/meta/wiki/Appendix)
