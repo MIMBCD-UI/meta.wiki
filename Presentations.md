@@ -1,6 +1,6 @@
 <img src="https://github.com/BreastScreening/meta/blob/master/banners/presentations_1000_250.png?raw=true" width="100%" />
 
-A presentation is a communication of the work done. We think about it as a visual version of our work. The presentation should include a short intro, our hypotheses, a brief description of the methods, tables and/or graphs related to our findings, and an interpretation of our data.
+A presentation is a communication of the work done. We think about it as a visual version of our work. The presentation should include a short intro, our hypotheses, a brief description of the methods, tables and/or graphs related to our findings, and an interpretation of our data. For more information about presentations guidelines, please follow the "*[Oral Presentation Structure](https://www.nature.com/scitable/topicpage/oral-presentation-structure-13900387)*" topic presented by [Nature](https://www.nature.com/).
 
 # Index
 
