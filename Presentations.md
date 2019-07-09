@@ -1,3 +1,5 @@
+<img src="https://github.com/BreastScreening/meta/blob/master/banners/presentations_1000_250.png?raw=true" width="100%" />
+
 # Index
 
 - [Appendix](https://github.com/MIMBCD-UI/meta/wiki/Appendix)
