@@ -1,5 +1,29 @@
 The presented [Datasets Wiki](https://github.com/MIMBCD-UI/meta/wiki/Datasets) serves the purpose of listing several datasets and tools of the [MIMBCD-UI](https://github.com/MIMBCD-UI) project. However, another asset to this one is the [Datasets Wiki](https://github.com/mida-project/meta/wiki/Datasets) of the [MIDA](https://github.com/mida-project) project. From here, we provide a more complete source of information.
 
+# Index
+
+- [Appendix](https://github.com/MIMBCD-UI/meta/wiki/Appendix)
+
+- [Datasets](https://github.com/MIMBCD-UI/meta/wiki/Datasets)
+
+- [Essentials](https://github.com/MIMBCD-UI/meta/wiki/Essentials)
+
+- [FAQ](https://github.com/MIMBCD-UI/meta/wiki/FAQ)
+
+- [Presentations](https://github.com/MIMBCD-UI/meta/wiki/Presentations)
+
+- [Prototypes](https://github.com/MIMBCD-UI/meta/wiki/Prototypes)
+
+- [Publications](https://github.com/MIMBCD-UI/meta/wiki/Publications)
+
+- [Technical](https://github.com/MIMBCD-UI/meta/wiki/Technical)
+
+- [Tools](https://github.com/MIMBCD-UI/meta/wiki/Tools)
+
+- [User Research](https://github.com/MIMBCD-UI/meta/wiki/User-Research)
+
+- [Video Channel](https://github.com/MIMBCD-UI/meta/wiki/Video-Channel)
+
 # List of Non-Curated Datasets
 
 The following items are part of our list of non-curated datasets:
