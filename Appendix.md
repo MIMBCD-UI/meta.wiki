@@ -1,5 +1,29 @@
 For the [MIMBCD-UI](https://mimbcd-ui.github.io/) Project we have several Appendix information. The information is concentrated here in this [Wiki](https://github.com/MIMBCD-UI/meta/wiki) it serves the purpose of bringing together the sets of information. These sets of information are information that is not essential to explain, at least here, for our findings.
 
+# Index
+
+- [Appendix](https://github.com/MIMBCD-UI/meta/wiki/Appendix)
+
+- [Datasets](https://github.com/MIMBCD-UI/meta/wiki/Datasets)
+
+- [Essentials](https://github.com/MIMBCD-UI/meta/wiki/Essentials)
+
+- [FAQ](https://github.com/MIMBCD-UI/meta/wiki/FAQ)
+
+- [Presentations](https://github.com/MIMBCD-UI/meta/wiki/Presentations)
+
+- [Prototypes](https://github.com/MIMBCD-UI/meta/wiki/Prototypes)
+
+- [Publications](https://github.com/MIMBCD-UI/meta/wiki/Publications)
+
+- [Technical](https://github.com/MIMBCD-UI/meta/wiki/Technical)
+
+- [Tools](https://github.com/MIMBCD-UI/meta/wiki/Tools)
+
+- [User Research](https://github.com/MIMBCD-UI/meta/wiki/User-Research)
+
+- [Video Channel](https://github.com/MIMBCD-UI/meta/wiki/Video-Channel)
+
 ## Single-Modality vs Multi-Modality
 
 - [Vertical](https://www.lucidchart.com/invitations/accept/2f648ad6-5dcf-4f66-b4b2-b417a7ef4d85) (View)
