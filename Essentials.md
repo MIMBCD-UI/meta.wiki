@@ -18,7 +18,11 @@ In this page, it is intended to be used as a reference for the concepts of the p
 
 - [Publications](https://github.com/MIMBCD-UI/meta/wiki/Publications)
 
+- [Technical](https://github.com/MIMBCD-UI/meta/wiki/Technical)
+
 - [Tools](https://github.com/MIMBCD-UI/meta/wiki/Tools)
+
+- [User Research](https://github.com/MIMBCD-UI/meta/wiki/User-Research)
 
 - [Video Channel](https://github.com/MIMBCD-UI/meta/wiki/Video-Channel)
 
