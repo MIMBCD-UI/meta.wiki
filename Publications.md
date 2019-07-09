@@ -1,3 +1,7 @@
+<img src="https://github.com/BreastScreening/meta/blob/master/banners/publications_1000_250.png?raw=true" width="100%" />
+
+We are concerned about communicating our progress across the scientific community. Therefore, when we achieve a potential contribution, we start communication our findings for a *peer-review* process. Usually, our publications are published on top journals and conferences of the addressed fields of research.
+
 # Index
 
 - [Appendix](https://github.com/MIMBCD-UI/meta/wiki/Appendix)
