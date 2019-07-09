@@ -1,3 +1,5 @@
+<img src="https://github.com/BreastScreening/meta/blob/master/banners/appendix_1000_250.png?raw=true" width="100%" />
+
 For the [MIMBCD-UI](https://mimbcd-ui.github.io/) Project we have several Appendix information. The information is concentrated here in this [Wiki](https://github.com/MIMBCD-UI/meta/wiki) it serves the purpose of bringing together the sets of information. These sets of information are information that is not essential to explain, at least here, for our findings.
 
 # Index
