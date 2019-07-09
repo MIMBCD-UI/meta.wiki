@@ -1,5 +1,7 @@
 <img src="https://github.com/BreastScreening/meta/blob/master/banners/presentations_1000_250.png?raw=true" width="100%" />
 
+A presentation is a communication of the work done. We think about it as a visual version of our work. The presentation should include a short intro, our hypotheses, a brief description of the methods, tables and/or graphs related to our findings, and an interpretation of our data.
+
 # Index
 
 - [Appendix](https://github.com/MIMBCD-UI/meta/wiki/Appendix)
@@ -25,6 +27,10 @@
 - [Video Channel](https://github.com/MIMBCD-UI/meta/wiki/Video-Channel)
 
 # Main
+
+This section represents the main list of our presented communications. The communications were done among the various opportunities that we receive to spread, along with our findings, information regarding both, the projects and each system/prototype.
+
+List of communications and presentations:
 
 - [[MIMBCD-UI] Project Presentation](https://docs.google.com/presentation/d/1wkgPnpHRUImqC3OGmX9SpHy4d23OUuXB4mevTsf1qfM/edit?usp=sharing)
 
