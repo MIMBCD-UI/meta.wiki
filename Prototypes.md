@@ -1,5 +1,29 @@
 The presented [Prototypes Wiki](https://github.com/MIMBCD-UI/meta/wiki/Prototypes) serves the purpose of listing several developed [High-Fidelity](https://www.usability.gov/what-and-why/glossary/high-fidelity-prototype.html) and [Low-Fidelity](https://www.usability.gov/what-and-why/glossary/low-fidelity-prototype.html) prototypes of the [MIMBCD-UI](https://github.com/MIMBCD-UI) project. However, another asset of chief importance to this one is also the [Prototypes Wiki](https://github.com/mida-project/meta/wiki/Prototypes) of the [MIDA](https://github.com/mida-project) project. From here, we provide a more complete source of information.
 
+# Index
+
+- [Appendix](https://github.com/MIMBCD-UI/meta/wiki/Appendix)
+
+- [Datasets](https://github.com/MIMBCD-UI/meta/wiki/Datasets)
+
+- [Essentials](https://github.com/MIMBCD-UI/meta/wiki/Essentials)
+
+- [FAQ](https://github.com/MIMBCD-UI/meta/wiki/FAQ)
+
+- [Presentations](https://github.com/MIMBCD-UI/meta/wiki/Presentations)
+
+- [Prototypes](https://github.com/MIMBCD-UI/meta/wiki/Prototypes)
+
+- [Publications](https://github.com/MIMBCD-UI/meta/wiki/Publications)
+
+- [Technical](https://github.com/MIMBCD-UI/meta/wiki/Technical)
+
+- [Tools](https://github.com/MIMBCD-UI/meta/wiki/Tools)
+
+- [User Research](https://github.com/MIMBCD-UI/meta/wiki/User-Research)
+
+- [Video Channel](https://github.com/MIMBCD-UI/meta/wiki/Video-Channel)
+
 # List of High-Fidelity Prototypes
 
 The following items are part of our list of [High-Fidelity](https://www.usability.gov/what-and-why/glossary/high-fidelity-prototype.html) prototypes:
