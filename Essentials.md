@@ -36,7 +36,7 @@ As a DICOM server, we are using the [Orthanc](https://www.orthanc-server.com/) s
 
 ## Viewer
 
-Our [prototypes](https://github.com/MIMBCD-UI/meta/wiki/Prototypes) configuration files can be found typically on `REPOSITORY_NAME/config/` folder. Also, each [NodeJS](https://github.com/MIMBCD-UI?language=javascript) repository has a [`package.json`](https://docs.npmjs.com/files/package.json) file. This file contains a lot of meta-data about the respective repository. Mostly, it will be used for managing dependencies of the repository and scripts. The scripts will help in generating builds, running tests and other stuff in regards to the respective repository.
+Our [prototypes](https://github.com/MIMBCD-UI/meta/wiki/Prototypes) configuration files can be found typically on `REPOSITORY_NAME/config/` folder. Also, each [NodeJS](https://github.com/MIMBCD-UI?language=javascript) repository has a [`package.json`](https://docs.npmjs.com/files/package.json) file. This file contains a lot of meta-data about the respective repository. Mostly, it will be used for managing [dependencies](https://github.com/MIMBCD-UI/meta/wiki/Technical#dependencies) of the repository and scripts. The scripts will help in generating builds, running tests and other stuff in regards to the respective repository.
 
 ### Managing Environments
 
