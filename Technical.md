@@ -28,7 +28,7 @@ Among our several repositories, we provide instructions for the technical issues
 
 # Dependencies
 
-Our entire source was tested on [Unix](https://en.wikipedia.org/wiki/Unix) systems, such as [macOS](https://en.wikipedia.org/wiki/MacOS) and [Linux](https://en.wikipedia.org/wiki/Linux). The used [Linux distributions](https://en.wikipedia.org/wiki/Linux_distribution) were both [Ubuntu](https://en.wikipedia.org/wiki/Ubuntu) and [Debian](https://en.wikipedia.org/wiki/Debian). However, we used several systems and libraries as dependencies following described.
+Our entire source was tested on [Unix](https://en.wikipedia.org/wiki/Unix) systems, such as [macOS](https://en.wikipedia.org/wiki/MacOS) and [Linux](https://en.wikipedia.org/wiki/Linux). The used [Linux distributions](https://en.wikipedia.org/wiki/Linux_distribution) were both [Ubuntu](https://en.wikipedia.org/wiki/Ubuntu) and [Debian](https://en.wikipedia.org/wiki/Debian). However, we are using several tools and libraries as dependencies which are described next.
 
 ## Requirements
 
