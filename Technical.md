@@ -36,7 +36,7 @@ Our entire source was tested on [Unix](https://en.wikipedia.org/wiki/Unix) syste
 
 - It is also important to guarantee the presence of [`npm`](https://www.npmjs.com/) in your machine;
 
-- A main library is [CornerstoneJS](https://cornerstonejs.org/);
+- An important library is [CornerstoneJS](https://cornerstonejs.org/);
 
 - To host locally, you also need a [DICOM server](https://github.com/MIMBCD-UI/meta/wiki/Essentials#dicom-server);
 
