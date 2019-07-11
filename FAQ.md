@@ -41,3 +41,11 @@ In short, [Medical Imaging (MI)](https://en.wikipedia.org/wiki/Medical_imaging) 
 #### What tools are we using to interact with our Medical Imaging (MI) projects?
 
 For the project purpose, we are using both [CornerstoneJS](https://cornerstonejs.org/) and [Orthanc](https://www.orthanc-server.com/) to support our MI interactions. On one hand, [CornerstoneJS](https://cornerstonejs.org/) provides an easy way to build interactive MI web applications. On the other hand, [Orthanc](https://www.orthanc-server.com/) in an *Open Source*, lightweight DICOM server for MI technologies.
+
+## Platform
+
+Our platform is assembled by a set of tools. Some tools are complex for nature and may bring some questions together. Those questions should be answered and, therefore, we will answer them here regarding the platform related topics.
+
+#### How to save information from Freehand ROI drawing annotations to a file?
+
+During the years, [we have been made several questions](https://groups.google.com/forum/?utm_medium=email&utm_source=footer#!searchin/cornerstone-platform/Francisco$20Maria$20Calisto%7Csort:date) by our selves. Some of these questions are presented on the [CornerstoneJS Google Forum](https://groups.google.com/forum/#!forum/cornerstone-platform). To answer this question, [we did the same question on the forum](https://groups.google.com/forum/?utm_medium=email&utm_source=footer#!msg/cornerstone-platform/QWHTGgkLufo/QEjgt55vDQAJ).
