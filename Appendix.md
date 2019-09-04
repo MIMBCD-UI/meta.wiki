@@ -75,3 +75,7 @@ For the [MIMBCD-UI](https://mimbcd-ui.github.io/) Project we have several Append
 ## Giphy
 
 - [GIF Source](https://media.giphy.com/media/y3hfGx19CIZpesOVUX/giphy.gif)
+
+## Assistant
+
+- [BreastScreening Assistant Architecture (v1.2.0)](https://www.lucidchart.com/invitations/accept/51be7031-1fe8-4c74-b077-427a9c5b6cb7)
