@@ -79,3 +79,5 @@ For the [MIMBCD-UI](https://mimbcd-ui.github.io/) Project we have several Append
 ## Assistant
 
 - [BreastScreening Assistant Architecture (v1.2.0)](https://www.lucidchart.com/invitations/accept/51be7031-1fe8-4c74-b077-427a9c5b6cb7)
+
+- [UTA7: DenseNet-161 Feature Extration Dropout Flowchart](https://www.lucidchart.com/invitations/accept/2732eee5-52fe-4387-95dc-48633b57d63e)
