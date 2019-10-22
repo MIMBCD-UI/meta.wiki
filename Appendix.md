@@ -85,3 +85,9 @@ For the [MIMBCD-UI](https://mimbcd-ui.github.io/) Project we have several Append
 - [Medical Imaging Downloader (MID): Setup Flow Chart Orthanc and CornerstoneJS](https://www.lucidchart.com/invitations/accept/d62a93cb-41cc-4a4d-835d-5684dc0b165b)
 
 - [Medical Imaging Downloader (MID): Setup Flow Chart Server and Viewer](https://www.lucidchart.com/invitations/accept/d62a93cb-41cc-4a4d-835d-5684dc0b165b)
+
+- [BreastScreening Segmentation Comparisons: Option 1 (Bounding Box)](https://www.lucidchart.com/invitations/accept/8d13bd65-64cf-4f2e-b46b-a0310354f86f)
+
+- [BreastScreening Segmentation Comparisons: Option 2 (Lesion Countours)](https://www.lucidchart.com/invitations/accept/89a861bc-1a29-413d-85ad-0c96be3260e5)
+
+- [BreastScreening Segmentation Comparisons: Option 3 (Heatmaps)](https://www.lucidchart.com/invitations/accept/512c8bf7-aed2-41d0-8e2f-38b835b1a120)
