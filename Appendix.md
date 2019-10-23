@@ -91,3 +91,5 @@ For the [MIMBCD-UI](https://mimbcd-ui.github.io/) Project we have several Append
 - [BreastScreening Segmentation Comparisons: Option 2 (Lesion Countours)](https://www.lucidchart.com/invitations/accept/89a861bc-1a29-413d-85ad-0c96be3260e5)
 
 - [BreastScreening Segmentation Comparisons: Option 3 (Heatmaps)](https://www.lucidchart.com/invitations/accept/512c8bf7-aed2-41d0-8e2f-38b835b1a120)
+
+- [BreastScreening Segmentation Comparisons: Option 4 (Binary Images)](https://www.lucidchart.com/invitations/accept/73fa948d-4ad7-4fcd-93a4-87f8f2a50488)
