@@ -50,9 +50,13 @@ Our platform is assembled by a set of tools. Some tools are complex for nature a
 
 During the time, [we are doing several questions](https://groups.google.com/forum/?utm_medium=email&utm_source=footer#!searchin/cornerstone-platform/Francisco$20Maria$20Calisto%7Csort:date) by our selves. Some of these questions are presented on the [CornerstoneJS Google Forum](https://groups.google.com/forum/#!forum/cornerstone-platform). To answer this question, [we did the same question on the forum](https://groups.google.com/forum/?utm_medium=email&utm_source=footer#!msg/cornerstone-platform/QWHTGgkLufo/QEjgt55vDQAJ). For the answer, it is also important to follow [this issue](https://github.com/cornerstonejs/cornerstoneTools/issues/30#issuecomment-101554604).
 
-## T1
+## Wikipedia
 
-#### Q1
+Wikipedia is an important tool to advertise our work. In this tool, we will be able to insert our respective publications and links, so that people can follow our work. The following sections will address this topic, as well as demonstrating several templates to do so.
+
+#### How to add the full parameter set of our papers in a vertical format?
+
+The following `code` is showing a template, which is used to create citations for published conference proceedings on [Wikipedia](https://en.wikipedia.org/wiki/Template:Cite_conference). For instance, we used this template on the "[Computer-aided diagnosis](https://en.wikipedia.org/wiki/Computer-aided_diagnosis)" article.
 
 ```
 <ref>
