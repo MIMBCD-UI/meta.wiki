@@ -55,5 +55,29 @@ During the time, [we are doing several questions](https://groups.google.com/foru
 #### Q1
 
 ```
-<ref>{{cite conference | url = https://dl.acm.org/citation.cfm?id=3134111 | title = Towards Touch-Based Medical Image Diagnosis Annotation | last1 = Calisto | first1 = Francisco Maria | author-link1 = web.tecnico.ulisboa.pt/francisco.calisto | last2 = Ferreira | first2 = Alfredo | author-link2 = fenix.tecnico.ulisboa.pt/homepage/ist14275 | last3 = C. Nascimento | first3 = Jacinto | author-link3 = users.isr.ist.utl.pt/~jan | last4 = Gonçalves | first4 = Daniel | author-link4 = fenix.tecnico.ulisboa.pt/homepage/ist13898 | date = 17 October 2017 | publisher = ACM | pages = 390-395 | location = Brighton, United Kingdom | conference = ISS '17 Proceedings of the 2017 ACM International Conference on Interactive Surfaces and Spaces | isbn = 978-1-4503-4691-7 | doi = 10.1145/3132272.3134111 }}</ref>
+<ref>
+{{cite conference
+| url = https://dl.acm.org/citation.cfm?id=3134111
+| title = Towards Touch-Based Medical Image Diagnosis Annotation
+| last1 = Calisto
+| first1 = Francisco Maria
+| author-link1 = web.tecnico.ulisboa.pt/francisco.calisto
+| last2 = Ferreira
+| first2 = Alfredo
+| author-link2 = fenix.tecnico.ulisboa.pt/homepage/ist14275
+| last3 = C. Nascimento
+| first3 = Jacinto
+| author-link3 = users.isr.ist.utl.pt/~jan
+| last4 = Gonçalves
+| first4 = Daniel
+| author-link4 = fenix.tecnico.ulisboa.pt/homepage/ist13898
+| date = 17 October 2017
+| publisher = ACM
+| pages = 390-395
+| location = Brighton, United Kingdom
+| conference = ISS '17 Proceedings of the 2017 ACM International Conference on Interactive Surfaces and Spaces
+| isbn = 978-1-4503-4691-7
+| doi = 10.1145/3132272.3134111
+}}
+</ref>
 ```
