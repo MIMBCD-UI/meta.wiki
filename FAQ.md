@@ -49,3 +49,11 @@ Our platform is assembled by a set of tools. Some tools are complex for nature a
 #### How to save information from Freehand ROI drawing annotations to a file?
 
 During the time, [we are doing several questions](https://groups.google.com/forum/?utm_medium=email&utm_source=footer#!searchin/cornerstone-platform/Francisco$20Maria$20Calisto%7Csort:date) by our selves. Some of these questions are presented on the [CornerstoneJS Google Forum](https://groups.google.com/forum/#!forum/cornerstone-platform). To answer this question, [we did the same question on the forum](https://groups.google.com/forum/?utm_medium=email&utm_source=footer#!msg/cornerstone-platform/QWHTGgkLufo/QEjgt55vDQAJ). For the answer, it is also important to follow [this issue](https://github.com/cornerstonejs/cornerstoneTools/issues/30#issuecomment-101554604).
+
+## T1
+
+#### Q1
+
+```
+<ref>{{cite conference | url = https://dl.acm.org/citation.cfm?id=3134111 | title = Towards Touch-Based Medical Image Diagnosis Annotation | last1 = Calisto | first1 = Francisco Maria | author-link1 = web.tecnico.ulisboa.pt/francisco.calisto | last2 = Ferreira | first2 = Alfredo | author-link2 = fenix.tecnico.ulisboa.pt/homepage/ist14275 | last3 = C. Nascimento | first3 = Jacinto | author-link3 = users.isr.ist.utl.pt/~jan | last4 = Gonçalves | first4 = Daniel | author-link4 = fenix.tecnico.ulisboa.pt/homepage/ist13898 | date = 17 October 2017 | publisher = ACM | pages = 390-395 | location = Brighton, United Kingdom | conference = ISS '17 Proceedings of the 2017 ACM International Conference on Interactive Surfaces and Spaces | isbn = 978-1-4503-4691-7 | doi = 10.1145/3132272.3134111 }}</ref>
+```
