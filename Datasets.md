@@ -34,6 +34,12 @@ The following items are part of our list of non-curated datasets:
 
 - [Non-Curated MatFiles Dataset](https://github.com/MIMBCD-UI/dataset-matfiles)
 
+# List of Human-Computer Interaction Datasets
+
+- [System Usability Scale (SUS) Dataset of UTA7](https://github.com/MIMBCD-UI/dataset-uta7-sus)
+
+- [NASA-TLX Dataset of UTA7](https://github.com/MIMBCD-UI/dataset-uta7-nasa-tlx)
+
 # List of Tools
 
 The following items are part of our list of tools:
