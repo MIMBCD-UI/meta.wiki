@@ -146,6 +146,8 @@ In our work, we follow a set of important **Human-Computer Interaction (HCI)** l
 
 The first important work that we follow, was the work done by Sultanum et al. [1], which provides us the first insights of both HCI and the Health Informatics (HI) fields. In this work, the authors present their investigation into the role and use of text in clinical practice, and reports on efforts to assess the best of both worlds - text, and visualization - to facilitate the clinical overview. Their results led to a number of grounded design recommendations to guide visualization design to support clinical text overview.
 
+Another work important work was the one developed by Kocielnik et al. [2], where the authors show that the different focus on the types of errors to avoid (avoiding **False-Positives** *vs* **False-Negatives**) can lead a vastly different subjective perception of *accuracy* and *acceptance*. Furthermore, the authors designed an expectation adjustment technique that prepares users for AI imperfections and results in a significant increase in acceptance.
+
 # References
 
 [1] Nicole Sultanum, Michael Brudno, Daniel Wigdor, and Fanny Chevalier. 2018. More Text Please! Understanding and Supporting the Use of Visualization for Clinical Text Overview. In Proceedings of the 2018 CHI Conference on Human Factors in Computing Systems (CHI ’18). Association for Computing Machinery, New York, NY, USA, Paper 422, 1–13. DOI: [https://doi.org/10.1145/3173574.3173996](https://doi.org/10.1145/3173574.3173996)
