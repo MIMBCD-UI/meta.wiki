@@ -25,3 +25,11 @@ For each [prototype](https://github.com/MIMBCD-UI/meta/wiki/Prototypes), we foll
 - [User Research](https://github.com/MIMBCD-UI/meta/wiki/User-Research)
 
 - [Video Channel](https://github.com/MIMBCD-UI/meta/wiki/Video-Channel)
+
+# Methodology
+
+## Personas
+
+<img src = "https://miro.medium.com/max/6176/1*LxLjobzwRnQlzh3JszN5SQ.png" width = "100%" />
+
+Our *personas* are fictional clinical characters, which we create based upon our research in order to represent the different user types that might use our system in a similar way. For the presented information, we follow the article titled as "*[Personas – A Simple Introduction](https://www.interaction-design.org/literature/article/personas-why-and-how-you-should-use-them)*" from [Interaction Design Foundation](https://www.interaction-design.org).
