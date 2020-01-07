@@ -1,6 +1,6 @@
 <img src="https://github.com/BreastScreening/meta/blob/master/banners/publications_800x200.png?raw=true" width="100%" />
 
-We are concerned about communicating our progress across the scientific community. Therefore, when we achieve a potential contribution, we start to communicating our findings among a *peer-review* process. Usually, our publications are published on top journals and conferences for the addressed fields of research. From scientific fields such as [Human-Computer Interaction](https://en.wikipedia.org/wiki/Human%E2%80%93computer_interaction), [Health Informatics](https://en.wikipedia.org/wiki/Health_informatics), [Artificial Intelligence](https://en.wikipedia.org/wiki/Artificial_intelligence) to [Cancer Research](https://en.wikipedia.org/wiki/Cancer_research), or even [Medical Research](https://en.wikipedia.org/wiki/Medical_research), we follow the best publishers where to submit our work.
+We are concerned about communicating our progress across the scientific community. Therefore, when we achieve a potential contribution, we start to communicating our findings among a *peer-review* process. Usually, our publications are published in top journals and conferences for the addressed fields of research. From scientific fields such as [Human-Computer Interaction](https://en.wikipedia.org/wiki/Human%E2%80%93computer_interaction), [Health Informatics](https://en.wikipedia.org/wiki/Health_informatics), [Artificial Intelligence](https://en.wikipedia.org/wiki/Artificial_intelligence) to [Cancer Research](https://en.wikipedia.org/wiki/Cancer_research), or even [Medical Research](https://en.wikipedia.org/wiki/Medical_research), we follow the best publishers where to submit our work.
 
 # Index
 
@@ -25,6 +25,26 @@ We are concerned about communicating our progress across the scientific communit
 - [User Research](https://github.com/MIMBCD-UI/meta/wiki/User-Research)
 
 - [Video Channel](https://github.com/MIMBCD-UI/meta/wiki/Video-Channel)
+
+# Related Publications
+
+The following list of items shows a list of ***Related Publications*** from our research work. All works are Co-Authored by our team and, therefore, we want to spread the word among the scientific community.
+
+***
+
+[Master Project: 2D Breast Cancer Diagnosis Explainable Visualizations](https://doi.org/10.13140/RG.2.2.31605.93928/4)
+
+[Nádia Mourão](https://www.researchgate.net/profile/Nadia_Mourao)
+
+DOI: [10.13140/RG.2.2.31605.93928/4](https://doi.org/10.13140/RG.2.2.31605.93928/4)
+
+***
+
+[Master Project: Breast Cancer Multimodality Scalable Interactions](https://doi.org/10.13140/RG.2.2.35800.24329/5)
+
+[Hugo Lencastre](https://www.researchgate.net/profile/Hugo_Lencastre)
+
+DOI: [10.13140/RG.2.2.35800.24329/5](https://doi.org/10.13140/RG.2.2.35800.24329/5)
 
 ***
 
@@ -85,3 +105,19 @@ Gustavo Carneiro, Jacinto Nascimento, Andrew P. Bradley
 2017, Pages 321–339
 
 DOI: [10.1016/B978-0-12-810408-8.00019-5](https://doi.org/10.1016/B978-0-12-810408-8.00019-5)
+
+***
+
+# Readings
+
+Working in scientific research is an exciting and challenging field. New techniques and tools are constantly percolating and honestly, it can feel overwhelming. Many of these new developments are found and first revealed in academic research articles. In this section, we are going to address several important ***Readings*** of our work.
+
+## High-Quality Important Human-Computer Interaction Papers
+
+In our work, we follow a set of important **Human-Computer Interaction (HCI)** literature. While we aim to develop several Medical Imaging (MI) systems and tools, those will be used by real-world users. Our collaborative clinicians. Because of that, we need to apply several HCI methods to achieve a higher and more robust UI solution. As follows, we will describe each research item that we really felt it was important for our work as HCI literature and with high quality.
+
+The first important work that we follow, was the work done by Sultanum et al. [1], which provides us the first insights of both HCI and the Health Informatics (HI) fields. In this work, the authors present their investigation into the role and use of text in clinical practice, and reports on efforts to assess the best of both worlds - text, and visualization - to facilitate the clinical overview. Their results led to a number of grounded design recommendations to guide visualization design to support clinical text overview.
+
+# References
+
+[1] Nicole Sultanum, Michael Brudno, Daniel Wigdor, and Fanny Chevalier. 2018. More Text Please! Understanding and Supporting the Use of Visualization for Clinical Text Overview. In Proceedings of the 2018 CHI Conference on Human Factors in Computing Systems (CHI ’18). Association for Computing Machinery, New York, NY, USA, Paper 422, 1–13. DOI: [https://doi.org/10.1145/3173574.3173996](https://doi.org/10.1145/3173574.3173996)
