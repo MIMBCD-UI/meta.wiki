@@ -30,21 +30,7 @@ We are concerned about communicating our progress across the scientific communit
 
 The following list of items shows a list of ***Related Publications*** from our research work. All works are Co-Authored by our team and, therefore, we want to spread the word among the scientific community.
 
-***
-
-[Master Project: 2D Breast Cancer Diagnosis Explainable Visualizations](https://doi.org/10.13140/RG.2.2.31605.93928/4)
-
-[Nádia Mourão](https://www.researchgate.net/profile/Nadia_Mourao)
-
-DOI: [10.13140/RG.2.2.31605.93928/4](https://doi.org/10.13140/RG.2.2.31605.93928/4)
-
-***
-
-[Master Project: Breast Cancer Multimodality Scalable Interactions](https://doi.org/10.13140/RG.2.2.35800.24329/5)
-
-[Hugo Lencastre](https://www.researchgate.net/profile/Hugo_Lencastre)
-
-DOI: [10.13140/RG.2.2.35800.24329/5](https://doi.org/10.13140/RG.2.2.35800.24329/5)
+## Scientific Papers
 
 ***
 
@@ -105,6 +91,28 @@ Gustavo Carneiro, Jacinto Nascimento, Andrew P. Bradley
 2017, Pages 321–339
 
 DOI: [10.1016/B978-0-12-810408-8.00019-5](https://doi.org/10.1016/B978-0-12-810408-8.00019-5)
+
+***
+
+## Master Thesis
+
+As our work is inserted into the academic roots of the scientific community, we invite some of our students to work with us. For that purpose, we apply several [Master Thesis (MSc) topics](https://fenix.tecnico.ulisboa.pt/departamentos/dei/dissertacoes) to have some of these students working with us on this project. The following list of items shows some of the developed work.
+
+***
+
+[Master Project: 2D Breast Cancer Diagnosis Explainable Visualizations](https://doi.org/10.13140/RG.2.2.31605.93928/4)
+
+[Nádia Mourão](https://www.researchgate.net/profile/Nadia_Mourao)
+
+DOI: [10.13140/RG.2.2.31605.93928/4](https://doi.org/10.13140/RG.2.2.31605.93928/4)
+
+***
+
+[Master Project: Breast Cancer Multimodality Scalable Interactions](https://doi.org/10.13140/RG.2.2.35800.24329/5)
+
+[Hugo Lencastre](https://www.researchgate.net/profile/Hugo_Lencastre)
+
+DOI: [10.13140/RG.2.2.35800.24329/5](https://doi.org/10.13140/RG.2.2.35800.24329/5)
 
 ***
 
