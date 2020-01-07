@@ -102,17 +102,37 @@ As our work is inserted into the academic roots of the scientific community, we 
 
 [Master Project: 2D Breast Cancer Diagnosis Explainable Visualizations](https://doi.org/10.13140/RG.2.2.31605.93928/4)
 
+[Master Project Report](https://fenix.tecnico.ulisboa.pt/cursos/meic-a/disciplina-curricular/283003985068038) to obtain a [Master Degree](https://tecnico.ulisboa.pt/en/education/courses/masters-programmes/) in [Information Systems and Computer Engineering](https://fenix.tecnico.ulisboa.pt/cursos/meic-a) by the [Department of Computer Science and Engineering](https://fenix.tecnico.ulisboa.pt/departamentos/dei) at [Instituto Superior Técnico](https://tecnico.ulisboa.pt/en/) - [University of Lisbon](https://www.ulisboa.pt/)
+
 [Nádia Mourão](https://www.researchgate.net/profile/Nadia_Mourao)
 
 DOI: [10.13140/RG.2.2.31605.93928/4](https://doi.org/10.13140/RG.2.2.31605.93928/4)
+
+GitHub: https://github.com/MIMBCD-UI/master-xai-vis
 
 ***
 
 [Master Project: Breast Cancer Multimodality Scalable Interactions](https://doi.org/10.13140/RG.2.2.35800.24329/5)
 
+[Master Project Report](https://fenix.tecnico.ulisboa.pt/cursos/meic-a/disciplina-curricular/283003985068038) to obtain a [Master Degree](https://tecnico.ulisboa.pt/en/education/courses/masters-programmes/) in [Information Systems and Computer Engineering](https://fenix.tecnico.ulisboa.pt/cursos/meic-a) by the [Department of Computer Science and Engineering](https://fenix.tecnico.ulisboa.pt/departamentos/dei) at [Instituto Superior Técnico](https://tecnico.ulisboa.pt/en/) - [University of Lisbon](https://www.ulisboa.pt/)
+
 [Hugo Lencastre](https://www.researchgate.net/profile/Hugo_Lencastre)
 
 DOI: [10.13140/RG.2.2.35800.24329/5](https://doi.org/10.13140/RG.2.2.35800.24329/5)
+
+GitHub: https://github.com/MIMBCD-UI/ScalableInteractions
+
+***
+
+[Master Dissertation: Medical Imaging Multimodality Breast Cancer Diagnosis User Interface](https://doi.org/10.13140/RG.2.2.15187.02084)
+
+[Master Dissertation](https://fenix.tecnico.ulisboa.pt/disciplinas/DMEICom26/2016-2017/2-semestre) to obtain a [Master Degree](https://tecnico.ulisboa.pt/en/education/courses/masters-programmes/) in [Information Systems and Computer Engineering](https://fenix.tecnico.ulisboa.pt/cursos/meic-a) by the [Department of Computer Science and Engineering](https://fenix.tecnico.ulisboa.pt/departamentos/dei) at [Instituto Superior Técnico](https://tecnico.ulisboa.pt/en/) - [University of Lisbon](https://www.ulisboa.pt/)
+
+[Francisco Maria Calisto](https://www.researchgate.net/profile/Hugo_Lencastre)
+
+DOI: [10.13140/RG.2.2.15187.02084](https://doi.org/10.13140/RG.2.2.15187.02084)
+
+GitHub: https://github.com/MIMBCD-UI/master-dissertation
 
 ***
 
