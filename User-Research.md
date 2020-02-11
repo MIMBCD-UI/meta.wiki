@@ -200,9 +200,17 @@ List of User Test Evaluations resources:
 
 ## Test 9 (Pre-Master Thesis) [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
+- [Master Project: Breast Cancer Multimodality Scalable Interactions](https://github.com/MIMBCD-UI/ScalableInteractions/tree/master/master_project)
+
+- [Master Thesis: Breast Cancer Multimodality Scalable Interactions](https://github.com/MIMBCD-UI/ScalableInteractions/tree/master/master_thesis)
+
+- [Extended Abstract: Breast Cancer Multimodality Scalable Interactions](https://github.com/MIMBCD-UI/ScalableInteractions/tree/master/extended_abstract)
+
 - [Temporal Comparison Dataset](https://github.com/MIMBCD-UI/dataset-tc)
 
 - [MIMBCD-UI Breast Screening Prototype](https://github.com/MIMBCD-UI/prototype-breast-screening) ([v1.3.0-beta](https://github.com/MIMBCD-UI/prototype-breast-screening/releases/tag/v1.3.0-beta))
+
+- [Scalable Interactions Prototype](https://github.com/MIMBCD-UI/prototype-scalable-interactions)
 
 - [Tobii Eye Tracker 4C Naïve Solution](https://github.com/mida-project/eye-tracker-naive)
 
