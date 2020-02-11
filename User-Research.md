@@ -105,3 +105,83 @@ For some further customization of our tracking code, the [JavaScript Tracking Cl
 - [New Tracker: Install Heat-Map.co](https://github.com/MIMBCD-UI/prototype-breast-screening/issues/102)
 
 - [New Tracker: Install Matomo](https://github.com/MIMBCD-UI/prototype-breast-screening/issues/103)
+
+# User Test Evaluations [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
+
+When reporting results from a user test, we should focus primarily on our findings and recommendations that are differentiated by levels of severity. Including the pertinent information from the test plan and presenting just enough details so that the method is identifiable. By keeping the sections short, we shell use tables to display the metrics and use visual examples to demonstrate problem areas, when possible. The following list is presenting the resources of our [User Test Evaluations](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research#user-test-evaluations).
+
+<img src="https://assets.usertesting.com/assets/ut_marketing/global/UT-Logo-2018.png" />
+
+List of User Test Evaluations resources:
+
+## Test 1 (ISS2017) [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
+
+- [Testing Guide](https://github.com/MIMBCD-UI/testing-guide-brain)
+
+## Test 2 (Pre-Master Thesis) [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
+
+- [Testing Guide](https://github.com/MIMBCD-UI/testing-guide-breast/tree/master/samples/test_2)
+
+## Test 3 (Post-Master Thesis) [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
+
+- [Testing Guide](https://github.com/MIMBCD-UI/testing-guide-breast/tree/master/samples/test_3)
+
+## Test 4: Single-Modality vs Multi-Modality [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
+
+- [Testing Guide](https://github.com/MIMBCD-UI/testing-guide-breast/tree/master/samples/test_4)
+
+- [Radiology Room Workflow Report](https://github.com/MIMBCD-UI/research-reports/tree/master/hospital-meetings/report_5)
+
+- [BIRADS Survey](https://github.com/MIMBCD-UI/survey-birads/tree/master/samples/test_4) ([ResearchGate](https://www.researchgate.net/publication/325154275_In_Breast_Cancer_Diagnosis_the_BIRADS_Survey_document_is_a_simple_seven-item_breast_severity_scale_This_document_aims_to_measure_the_severity_and_findings_of_the_mammogram_screening_into_well-defined_?showFulltext=1&linkId=5afb0463458515c00b6cb793))
+
+- [Single-Modality Prototype](https://github.com/MIMBCD-UI/prototype-single-modality)
+
+- [Multi-Modality Prototype](https://github.com/MIMBCD-UI/prototype-multi-modality) ([v1.0.1-alpha](https://github.com/MIMBCD-UI/prototype-multi-modality/releases/tag/v1.0.1-alpha))
+
+- [New Classifier System Report](https://github.com/mida-project/meeting-reports/tree/master/advisorship/report_2)
+
+- [BIRADS Questionnaires](https://docs.google.com/forms/d/1fjX_xz_Hii30JbyAebQ5rsOE1h6Yjdue8DiL5-OI0p0/edit?usp=sharing) (Edit)
+
+- [Consent Form 2](https://docs.google.com/document/d/1P11uCoYTTGVjq7T9ON_oicH71a9DwacX46Bca_2noXI/edit?usp=sharing) (View)
+
+- [[Kaggle] UTA4: Single-Modality vs Multi-Modality](https://www.kaggle.com/MIMBCD-UI/uta4-sm-vs-mm-sheets)
+
+- [[Kaggle] UTA4: Single-Modality vs Multi-Modality (Nameless)](https://www.kaggle.com/MIMBCD-UI/uta4-sm-vs-mm-sheets-nameless)
+
+## Test 4: Assistant (CHI2019) [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
+
+- [Testing Guide](https://github.com/mida-project/testing-guide-breast/tree/master/samples/test_4_assistant)
+
+- [Assistant Image Source](https://www.lucidchart.com/invitations/accept/571dbe62-4f13-445a-b699-2496fa445ea5) (View)
+
+- [Multi-Modality Prototype](https://github.com/MIMBCD-UI/prototype-multi-modality) ([v1.0.1-alpha](https://github.com/MIMBCD-UI/prototype-multi-modality/releases/tag/v1.0.1-alpha))
+
+- [BreastScreening Multi-Modality Assistant Prototype](https://github.com/mida-project/prototype-multi-modality-assistant) ([v1.0.1-alpha](https://github.com/mida-project/prototype-multi-modality-assistant/releases/tag/v1.0.1-alpha))
+
+## Test 5: Multi-Classifier Prototype [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
+
+- [Co-Variables Multi-Classifier Prototype](https://github.com/mida-project/prototype-multi-classifier)
+
+## Test 6: First Functional Co-Variables Classifier [&#x2191;](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research#index)
+
+- [Co-Variables Multi-Classifier Prototype](https://github.com/mida-project/prototype-multi-classifier)
+
+## Test 7: Multi-Modality vs Assistant (CHI2020) [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
+
+- [Testing Guide](https://github.com/mida-project/testing-guide-breast/tree/master/samples/test_7)
+
+- [Multi-Modality Prototype](https://github.com/MIMBCD-UI/prototype-multi-modality) ([v1.0.1-alpha](https://github.com/MIMBCD-UI/prototype-multi-modality/releases/tag/v1.0.1-alpha))
+
+- [BreastScreening Multi-Modality Assistant Prototype](https://github.com/mida-project/prototype-multi-modality-assistant) ([v1.2.0-alpha](https://github.com/mida-project/prototype-multi-modality-assistant/releases/tag/v1.2.0-alpha))
+
+- [Tobii Eye Tracker 4C Naïve Solution](https://github.com/mida-project/eye-tracker-naive)
+
+- [Meeting Advisors for Future Work and CHI2020 Introduction Presentation](https://docs.google.com/presentation/d/1AcIc-DvHzmPQVsVWu5LYdqwfC4NAPoARLS1aGlSwQXc/edit?usp=sharing) (View)
+
+- [NASA-TLX Survey](https://github.com/MIMBCD-UI/nasa-tlx)
+
+- [SUS Survey](https://github.com/MIMBCD-UI/sus)
+
+- [DOTS Survey](https://github.com/mida-project/dots)
+
+- [[SMMM] Q3: User Characterization Form](https://docs.google.com/forms/d/e/1FAIpQLSdlBqmAMcI0khoPpFQyPBrt7utr8ADJrVjA_azcwp2EZDIPjw/viewform?usp=sf_link)
