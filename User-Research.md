@@ -24,6 +24,8 @@ For each [prototype](https://github.com/MIMBCD-UI/meta/wiki/Prototypes), we foll
 
 - [User Research](https://github.com/MIMBCD-UI/meta/wiki/User-Research)
 
+  - [Personas](https://github.com/MIMBCD-UI/meta/wiki/User-Research#personas-)
+
 - [Video Channel](https://github.com/MIMBCD-UI/meta/wiki/Video-Channel)
 
 # Methodology [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
