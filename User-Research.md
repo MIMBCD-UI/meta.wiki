@@ -190,6 +190,32 @@ List of User Test Evaluations resources:
 
 ## Test 8: Explainability & Co-Variables List (CHI2021) [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
+- [Tobii Eye Tracker 4C Naïve Solution](https://github.com/mida-project/eye-tracker-naive)
+
+- [NASA-TLX Survey](https://github.com/MIMBCD-UI/nasa-tlx)
+
+- [SUS Survey](https://github.com/MIMBCD-UI/sus)
+
+- [DOTS Survey](https://github.com/mida-project/dots)
+
 ## Test 9 (Pre-Master Thesis) [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
+- [Temporal Comparison Dataset](https://github.com/MIMBCD-UI/dataset-tc)
+
+- [MIMBCD-UI Breast Screening Prototype](https://github.com/MIMBCD-UI/prototype-breast-screening) ([v1.3.0-beta](https://github.com/MIMBCD-UI/prototype-breast-screening/releases/tag/v1.3.0-beta))
+
+- [Tobii Eye Tracker 4C Naïve Solution](https://github.com/mida-project/eye-tracker-naive)
+
+- [NASA-TLX Survey](https://github.com/MIMBCD-UI/nasa-tlx)
+
+- [SUS Survey](https://github.com/MIMBCD-UI/sus)
+
 ## Test 10 (Pre-Master Thesis) [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
+
+- [Tobii Eye Tracker 4C Naïve Solution](https://github.com/mida-project/eye-tracker-naive)
+
+- [NASA-TLX Survey](https://github.com/MIMBCD-UI/nasa-tlx)
+
+- [SUS Survey](https://github.com/MIMBCD-UI/sus)
+
+- [DOTS Survey](https://github.com/mida-project/dots)
