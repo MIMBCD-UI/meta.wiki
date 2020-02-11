@@ -30,6 +30,8 @@ For each [prototype](https://github.com/MIMBCD-UI/meta/wiki/Prototypes), we foll
 
   - [Tracking Users](https://github.com/MIMBCD-UI/meta/wiki/User-Research#tracking-users-)
 
+  - [User Test Evaluations](https://github.com/MIMBCD-UI/meta/wiki/User-Research#user-test-evaluations-)
+
 - [Video Channel](https://github.com/MIMBCD-UI/meta/wiki/Video-Channel)
 
 # Methodology [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
