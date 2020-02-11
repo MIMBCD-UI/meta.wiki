@@ -28,6 +28,8 @@ For each [prototype](https://github.com/MIMBCD-UI/meta/wiki/Prototypes), we foll
 
     - [Personas](https://github.com/MIMBCD-UI/meta/wiki/User-Research#personas-)
 
+  - [Tracking Users](https://github.com/MIMBCD-UI/meta/wiki/User-Research#tracking-users-)
+
 - [Video Channel](https://github.com/MIMBCD-UI/meta/wiki/Video-Channel)
 
 # Methodology [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
@@ -49,3 +51,57 @@ TODO
 #### Persona B [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
 TODO
+
+# Tracking Users [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
+
+The focus on the [UX goals](https://www.nngroup.com/articles/ux-goals-analytics), to drive analytics measurement plans, rather than tracking superficial metrics, provide us core goal identification, of a design, to meaningfully measure it. These [UX goals](https://www.nngroup.com/articles/ux-goals-analytics) should remain at the forefront when choosing how to measure the success of a design. Rather than jumping directly to what may be simple to track, these [UX goals](https://www.nngroup.com/articles/ux-goals-analytics) are critical to meaningful measurement. Therefore, we use several *trackers* in our solution and listed below.
+
+List of used *trackers*:
+
+- [Hotjar](https://www.hotjar.com)
+
+- [FullStory](https://www.fullstory.com)
+
+- [Google Analytics](https://analytics.google.com)
+
+- [LogRocket](https://logrocket.com)
+
+- [Matomo (Piwik)](https://matomo.org)
+
+- [Heat-Map.co](http://heat-map.co)
+
+#### Matomo (Piwik)
+
+The [Matomo (Piwik)](https://matomo.org) tracker has a full range of features that allow us to evaluate the entire clinician-journey of everyone who visits our platform. There is no other tool that offers such a complete range of features like this. We can connect to our [Matomo Analytics account](https://breastscreening.matomo.cloud/) to access the project [dashboard](https://breastscreening.matomo.cloud/index.php?module=CoreHome&action=index&idSite=1&period=day&date=yesterday#?idSite=1&period=day&date=yesterday&category=Dashboard_Dashboard).
+
+Username: `mimbcd.ui`
+
+All we need to do is to feed it with some data by embedding the following tracking code into our platform, right before the `</head>` tag or in a `.js` file:
+
+```
+<!-- Matomo -->
+  var _paq = window._paq || [];
+  /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
+  _paq.push(['trackPageView']);
+  _paq.push(['enableLinkTracking']);
+  (function() {
+    var u="https://breastscreening.matomo.cloud/";
+    _paq.push(['setTrackerUrl', u+'matomo.php']);
+    _paq.push(['setSiteId', '1']);
+    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+    g.type='text/javascript'; g.async=true; g.defer=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
+  })();
+<!-- End Matomo Code -->
+```
+
+For some further customization of our tracking code, the [JavaScript Tracking Client guide](https://developer.matomo.org/guides/tracking-javascript-guide) might be helpful. Nevertheless, it is recommended for having a look at the [User Guides](https://matomo.org/docs/) and [FAQs](https://matomo.org/faq/) to learn more about all the many features.
+
+### Related Issues [&#x2191;](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research#index)
+
+- [Hotjar Add Require](https://github.com/MIMBCD-UI/prototype-breast-screening/issues/68)
+
+- [New Tracker: Install LogRocket](https://github.com/MIMBCD-UI/prototype-breast-screening/issues/101)
+
+- [New Tracker: Install Heat-Map.co](https://github.com/MIMBCD-UI/prototype-breast-screening/issues/102)
+
+- [New Tracker: Install Matomo](https://github.com/MIMBCD-UI/prototype-breast-screening/issues/103)
