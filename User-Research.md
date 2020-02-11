@@ -187,3 +187,9 @@ List of User Test Evaluations resources:
 - [DOTS Survey](https://github.com/mida-project/dots)
 
 - [[SMMM] Q3: User Characterization Form](https://docs.google.com/forms/d/e/1FAIpQLSdlBqmAMcI0khoPpFQyPBrt7utr8ADJrVjA_azcwp2EZDIPjw/viewform?usp=sf_link)
+
+## Test 8: Explainability & Co-Variables List (CHI2021) [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
+
+## Test 9 (Pre-Master Thesis) [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
+
+## Test 10 (Pre-Master Thesis) [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
