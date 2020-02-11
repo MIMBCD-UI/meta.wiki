@@ -164,7 +164,7 @@ List of User Test Evaluations resources:
 
 - [Co-Variables Multi-Classifier Prototype](https://github.com/mida-project/prototype-multi-classifier)
 
-## Test 6: First Functional Co-Variables Classifier [&#x2191;](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research#index)
+## Test 6: First Functional Co-Variables Classifier [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
 - [Co-Variables Multi-Classifier Prototype](https://github.com/mida-project/prototype-multi-classifier)
 
