@@ -206,7 +206,9 @@ List of User Test Evaluations resources:
 
 - [Extended Abstract: Breast Cancer Multimodality Scalable Interactions](https://github.com/MIMBCD-UI/ScalableInteractions/tree/master/extended_abstract)
 
-- [Temporal Comparison Dataset](https://github.com/MIMBCD-UI/dataset-tc)
+- [Temporal Comparison Dataset: Syntectic & Curated Cases](https://github.com/MIMBCD-UI/dataset-tc/tree/master/syntectic/curated)
+
+- [Breast DICOM Images: UTA9 Anonymized Unzipped Cases](https://github.com/MIMBCD-UI/dicom-images-breast/tree/master/user-tests/test_9)
 
 - [MIMBCD-UI Breast Screening Prototype](https://github.com/MIMBCD-UI/prototype-breast-screening) ([v1.3.0-beta](https://github.com/MIMBCD-UI/prototype-breast-screening/releases/tag/v1.3.0-beta))
 
