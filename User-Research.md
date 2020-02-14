@@ -50,6 +50,11 @@ When choosing a methodology for our project, there comes a point in which we nee
 
 ## Use Cases [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
+Our **Use Cases** are scenarios where the use of our several [Prototypes](https://github.com/MIMBCD-UI/meta/wiki/Prototypes) may help improve medical imaging care. They were created to empower researchers to produce solutions that are clinically relevant, ethical, and effective. Each **Use Case** provides narrative descriptions and flow charts that specify the healthcare goal of the solution, the required clinical input, how it should integrate into the clinical workflow and how it will interface with users and tools.
+Furthermore, our **Use Cases** help radiologists and allied professionals by ensuring that our tools provide information that can be efficiently implemented into the daily workflow, and have the potential to improve the quality and efficiency of patient care. In this section, we follow the [instructions and examples](https://www.acrdsi.org/DSI-Services/Define-AI) from the [ACR Data Science Institute](https://www.acrdsi.org) of the [American College of Radiology (ACR)](https://www.acr.org/) organization.
+
+#### Use Case 1
+
 ## Personas [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
 <img src = "https://miro.medium.com/max/6176/1*LxLjobzwRnQlzh3JszN5SQ.png" width = "100%" />
@@ -66,7 +71,7 @@ TODO
 
 ## User Stories [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
-**User Stories** are short statements that identify the user, as well as their needs and goals. It determines *who are the users*, *what they need* and *why they need it*. There is usually one user story per user persona. As we above present, there are multiple user **Personas**.
+Our **User Stories** are short statements that identify the user, as well as their needs and goals. It determines *who are the users*, *what they need* and *why they need it*. There is usually one **User Story** per each **Persona**. As we above present, there are multiple **Personas**.
 
 As an example, we used the following [codesqueeze](http://codesqueeze.com/the-easy-way-to-writing-good-user-stories/) structure:
 
@@ -74,7 +79,7 @@ As an example, we used the following [codesqueeze](http://codesqueeze.com/the-ea
 
 ## Scenarios [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
-The **Scenarios** are situations where we want to capture *how users are performing tasks*. **Scenarios** must describe the motivations of users for their tasks or goals and/or a question they need to be answered, as well as suggest possible ways to accomplish these goals. Essentially, it is the development of a **User Story** relating the task to multiple target users. However, **Scenarios** can also be broken down into **Use Cases** that describe the flow of tasks that any user takes in a given functionality or path.
+In our project, **Scenarios** are situations where we want to capture *how users are performing tasks*. **Scenarios** must describe the motivations of the users, their tasks, goals and/or a question they need to be answered. Also, the **Scenarios** are suggestions for possible ways to accomplish these goals. Essentially, it is the development of a **User Story** relating the task to multiple target users. However, **Scenarios** can also be broken down into **Use Cases** that describe the flow of tasks in which any user takes a given functionality or path.
 
 ## Storyboards [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
