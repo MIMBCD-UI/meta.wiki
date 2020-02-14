@@ -50,10 +50,28 @@ When choosing a methodology for our project, there comes a point in which we nee
 
 ## Use Cases [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
-Our **Use Cases** are scenarios where the use of our several [Prototypes](https://github.com/MIMBCD-UI/meta/wiki/Prototypes) may help improve medical imaging care. They were created to empower researchers to produce solutions that are clinically relevant, ethical, and effective. Each **Use Case** provides narrative descriptions and flow charts that specify the healthcare goal of the solution, the required clinical input, how it should integrate into the clinical workflow and how it will interface with users and tools.
+Our **Use Cases** are **Scenarios** where the use of our several [Prototypes](https://github.com/MIMBCD-UI/meta/wiki/Prototypes) may help improve medical imaging care. They were created to empower researchers to produce solutions that are clinically relevant, ethical, and effective. Each **Use Case** provides narrative descriptions and flow charts that specify the healthcare goal of the solution, the required clinical input, how it should integrate into the clinical workflow and how it will interface with users and tools.
 Furthermore, our **Use Cases** help radiologists and allied professionals by ensuring that our tools provide information that can be efficiently implemented into the daily workflow, and have the potential to improve the quality and efficiency of patient care. In this section, we follow the [instructions and examples](https://www.acrdsi.org/DSI-Services/Define-AI) from the [ACR Data Science Institute](https://www.acrdsi.org) of the [American College of Radiology (ACR)](https://www.acr.org/) organization.
 
 #### Use Case 1
+
+##### Title: Breast Cancer Medical Imaging Diagnosis Tool
+
+###### Purpose
+
+Our tool is a breast cancer medical imaging diagnostic tool, which allows health professionals to visualize medical images searching for invasive lesions on breast cancer over a period of time (*i.e.*, **Follow-up**). The tool uses medical images of women and data to support clinicians on the final diagnostic on a *Multimodality* strategy. As a definition, we consider *Multimodality* strategy as the use of the following modalities: (1) MammoGraphy (MG), on both CranioCaudal (CC) and MedioLateral Oblique (MLO) views; UltraSound (UC); and (3) Magnetic Resonance Imaging (MRI).
+
+###### Value Proposition
+
+A *Multimodality* of medical imaging exams (*i.e.*, MG, US, and MRI) result in hundreds of images for radiologist review. Numerous acquired sequences require constant mental comparison and task switching during the process of interpretation. Such activity may result in medical error and operator exhaustion. The ability to accurately visualize such images could substantially improve the efficiency of interpretation for large imaging *datasets*. By collating sequences and time points together into a *Multimodality* strategy, annotated lesions or other inputs could be used to rapidly compare study series without shifting attention. Further, image attributes could be superimposed allowing image series to provide all information required for accurate interpretation. Such a method could also be applied for purposes of temporal comparison, both for identical and different modalities.
+
+###### Narrative
+
+*Multimodality* acquisition (*e.g.*, MG, US, and MRI) in the breast for liver lesion characterization. Using a *Multimodality* strategy, all relevant lesion attributes are available for overall visualization, allowing for a rapid and accurate diagnosis.
+
+###### Workflow Description
+
+The primary **Use Case** would likely be the integration of multiple modalities in our tool. Image diagnosis could be composed of MG, US, and MRI exams acquired on a breast anatomic location. Digital data from standard MG, US, and MRI breast exams are sent to a server, which can be accessed by the tool. The clinician then analyzes the image data and dynamically generates breast information for the final interpretation.
 
 ## Personas [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
