@@ -71,8 +71,11 @@ Are medical professionals who create medical images of the human anatomy to aid 
 
 #### Modality
 
-Equipment or probes used to acquire images of the body (CR, MR, CT, US or NM).
-Scheduler: staff who schedule orders.
+Equipment or probes used to acquire images of the body (MG, US, and MRI).
+
+##### Scheduler
+
+Staff who schedule exams.
 
 #### Use Case 1
 
