@@ -30,9 +30,9 @@ For each [prototype](https://github.com/MIMBCD-UI/meta/wiki/Prototypes), we foll
 
     - [Personas](https://github.com/MIMBCD-UI/meta/wiki/User-Research#personas-)
 
-    - [Scenarios](https://github.com/MIMBCD-UI/meta/wiki/User-Research#scenarios-)
-
     - [User Stories](https://github.com/MIMBCD-UI/meta/wiki/User-Research#user-stories-)
+
+    - [Scenarios](https://github.com/MIMBCD-UI/meta/wiki/User-Research#scenarios-)
 
     - [Storyboards](https://github.com/MIMBCD-UI/meta/wiki/User-Research#storyboards-)
 
@@ -64,9 +64,11 @@ TODO
 
 TODO
 
-## Scenarios [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
-
 ## User Stories [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
+
+User Stories are short statements that identifies the user, as well as their needs and goals. It determines who the user is, what they need and why they need it. There is usually one user story per user persona. As we touched on above, there are often multiple user personas.
+
+## Scenarios [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
 ## Storyboards [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
