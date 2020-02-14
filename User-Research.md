@@ -59,7 +59,7 @@ Furthermore, our **Use Cases** help radiologists and allied professionals by ens
 
 ###### Purpose
 
-Our tool is a breast cancer medical imaging diagnostic tool, which allows health professionals to visualize medical images searching for invasive lesions on breast cancer over a period of time (*i.e.*, **Follow-up**). The tool uses medical images of women and data to support clinicians on the final diagnostic on a *Multimodality* strategy. As a definition, we consider *Multimodality* strategy as the use of the following modalities: (1) MammoGraphy (MG), on both CranioCaudal (CC) and MedioLateral Oblique (MLO) views; UltraSound (UC); and (3) Magnetic Resonance Imaging (MRI).
+Our tool is a breast cancer medical imaging diagnostic tool, which allows health professionals to visualize medical images searching for invasive lesions on breast cancer over a period of time (*i.e.*, **Follow-up**). The tool uses medical images of women and data to support clinicians on the final diagnostic on a *Multimodality* strategy. As a definition, we consider *Multimodality* strategy as the use of the following modalities: (1) MammoGraphy (MG), on both CranioCaudal (CC) and MedioLateral Oblique (MLO) views; UltraSound (US); and (3) Magnetic Resonance Imaging (MRI).
 
 ###### Value Proposition
 
