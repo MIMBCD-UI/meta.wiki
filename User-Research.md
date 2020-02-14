@@ -67,11 +67,23 @@ A *Multimodality* of medical imaging exams (*i.e.*, MG, US, and MRI) result in h
 
 ###### Narrative
 
-*Multimodality* acquisition (*e.g.*, MG, US, and MRI) in the breast for liver lesion characterization. Using a *Multimodality* strategy, all relevant lesion attributes are available for overall visualization, allowing for a rapid and accurate diagnosis.
+*Multimodality* acquisition (*e.g.*, MG, US, and MRI) in the breast for lesion visualizations and characterization. Using a *Multimodality* strategy, all relevant lesion attributes are available on an overall visualization, allowing for rapid and accurate diagnosis.
 
 ###### Workflow Description
 
 The primary **Use Case** would likely be the integration of multiple modalities in our tool. Image diagnosis could be composed of MG, US, and MRI exams acquired on a breast anatomic location. Digital data from standard MG, US, and MRI breast exams are sent to a server, which can be accessed by the tool. The clinician then analyzes the image data and dynamically generates breast information for the final interpretation.
+
+#### Use Case 2
+
+##### Title:
+
+###### Purpose
+
+###### Value Proposition
+
+###### Narrative
+
+###### Workflow Description
 
 ## Personas [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
