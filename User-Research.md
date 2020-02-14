@@ -26,7 +26,15 @@ For each [prototype](https://github.com/MIMBCD-UI/meta/wiki/Prototypes), we foll
 
   - [Methodology](https://github.com/MIMBCD-UI/meta/wiki/User-Research#methodoly-)
 
+    - [Use Cases](https://github.com/MIMBCD-UI/meta/wiki/User-Research#use-cases-)
+
     - [Personas](https://github.com/MIMBCD-UI/meta/wiki/User-Research#personas-)
+
+    - [Scenarios](https://github.com/MIMBCD-UI/meta/wiki/User-Research#scenarios-)
+
+    - [User Stories](https://github.com/MIMBCD-UI/meta/wiki/User-Research#user-stories-)
+
+    - [Storyboards](https://github.com/MIMBCD-UI/meta/wiki/User-Research#storyboards-)
 
   - [Tracking Users](https://github.com/MIMBCD-UI/meta/wiki/User-Research#tracking-users-)
 
@@ -39,6 +47,8 @@ For each [prototype](https://github.com/MIMBCD-UI/meta/wiki/Prototypes), we foll
 <img src = "https://miro.medium.com/max/4042/1*Aa3Ch8zfz_i5n4FXlXsAEQ.png" width = "100%" />
 
 When choosing a methodology for our project, there comes a point in which we need to move onto deciding how to conduct our **User Research**. Usually, this happens after we have worked out the objectives and study goals. However since the beginning, in our work, we will address [Design Thinking (DT)](https://www.interaction-design.org/literature/article/5-stages-in-the-design-thinking-process) and [User-Centered Design (UCD)](https://www.interaction-design.org/literature/topics/user-centered-design) methodologies, both from the [Human-Computer Interaction (HCI)](https://www.interaction-design.org/literature/topics/human-computer-interaction) literature. Our methodologies should not be seen as a concrete and inflexible approach to design. In fact, the set of identified component stages serve as a guide to the activities that we would typically carry out. In order to gain the purest and most informative insights of the project, stages might be switched, conducted concurrently and repeated several times in order to expand the solution space, and zero in on the best possible solutions. In essence, from the [HCI](https://www.interaction-design.org/literature/topics/human-computer-interaction) literature, both [DT](https://www.interaction-design.org/literature/article/5-stages-in-the-design-thinking-process) and [UCD](https://www.interaction-design.org/literature/topics/user-centered-design) methodologies are iterative, flexible and focused on collaboration between researchers and clinicians, with an emphasis on bringing ideas to life based on how real users think, feel and behave. For these reasons, we are applying the two methodologies to our work.
+
+## Use Cases [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
 ## Personas [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
@@ -53,6 +63,12 @@ TODO
 #### Persona B [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
 TODO
+
+## Scenarios [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
+
+## User Stories [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
+
+## Storyboards [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
 # Tracking Users [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
