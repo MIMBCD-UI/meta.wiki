@@ -59,19 +59,19 @@ Furthermore, our **Use Cases** help radiologists and allied professionals by ens
 
 ##### Physician
 
-**Role:** examine patients, obtain medical histories, diagnose illnesses, or prescribe and administer treatment for people suffering from injury or disease.
+Examine patients, obtain medical histories, diagnose illnesses, or prescribe and administer treatment for people suffering from injury or disease.
 
 ##### Radiologist
 
-**Role:** is a physician who has specialized training in obtaining and interpreting medical images, which makes him or her an imaging expert.
+Is a physician who has specialized training in obtaining and interpreting medical images, which makes him or her an imaging expert.
 
 ##### Radiographer
 
-**Role:** is a medical professional who creates medical images of the human anatomy to aid radiologists and other doctors diagnose and treat illness and injury.
+Are medical professionals who create medical images of the human anatomy to aid radiologists and other doctors diagnose and treat illness and injury.
 
 #### Modality
 
-**Role:** equipment or probes used to acquire images of the body (CR, MR, CT, US or NM).
+Equipment or probes used to acquire images of the body (CR, MR, CT, US or NM).
 Scheduler: staff who schedule orders.
 
 #### Use Case 1
