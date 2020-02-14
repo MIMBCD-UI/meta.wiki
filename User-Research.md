@@ -66,7 +66,7 @@ TODO
 
 ## User Stories [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
-User Stories are short statements that identifies the user, as well as their needs and goals. It determines who the user is, what they need and why they need it. There is usually one user story per user persona. As we touched on above, there are often multiple user personas.
+**User Stories** are short statements that identify the user, as well as their needs and goals. It determines *who are the users*, *what they need* and *why they need it*. There is usually one user story per user persona. As we above present, there are multiple user **Personas**.
 
 ## Scenarios [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
