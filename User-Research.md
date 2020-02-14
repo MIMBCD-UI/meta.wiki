@@ -68,9 +68,17 @@ TODO
 
 **User Stories** are short statements that identify the user, as well as their needs and goals. It determines *who are the users*, *what they need* and *why they need it*. There is usually one user story per user persona. As we above present, there are multiple user **Personas**.
 
+As an example, we used the following [codesqueeze](http://codesqueeze.com/the-easy-way-to-writing-good-user-stories/) structure:
+
+> "As a [role], I want [feature] because [reason]."
+
 ## Scenarios [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
+The **Scenarios** are situations where we want to capture *how users are performing tasks*. **Scenarios** must describe the motivations of users for their tasks or goals and/or a question they need to be answered, as well as suggest possible ways to accomplish these goals. Essentially, it is the development of a **User Story** relating the task to multiple target users. However, **Scenarios** can also be broken down into **Use Cases** that describe the flow of tasks that any user takes in a given functionality or path.
+
 ## Storyboards [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
+
+**Storyboards** are the visual representations of *how the user would react* with our solutions. There are different types of **Storyboards**: sketches, illustrations and screenshots, slideshows and animated, live demos. For the purpose, we used the prototyping tool called [Justinmind](https://www.justinmind.com/) to support this section.
 
 # Tracking Users [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
