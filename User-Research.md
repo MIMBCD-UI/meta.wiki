@@ -75,15 +75,23 @@ The primary **Use Case** would likely be the integration of multiple modalities 
 
 #### Use Case 2
 
-##### Title:
+##### Title: Breast Cancer Lesion Visualization Highlight
 
 ###### Purpose
 
+Provide a type of image visualization for a highlighted lesion to provide the radiologist with appearing lesions and their pathologic forms. With this **Use Case**, we aim at highlighting the visualization of contours from several breast cancer lesions. The breast cancer lesions are twofold: (a) masses; and (2) calcifications.
+
 ###### Value Proposition
+
+Many radiology practices suffer from a lack of breast-trained radiologists. Patients undergoing breast cancer screening at these sites may be *under-diagnosed* or *over-diagnosed* dependent upon the skill level of the interpreting radiologists. Because most of the studies are negative on screening mammography, non-breast radiologists may not have the breadth of experience required to identify nuanced differences that separate malignant from benign lesions. A tool that enables radiologists to specify a lesion of interest and enhance the lesion visualization with pathologic highlights would increase confidence in medical decisions and curb unnecessary recall imaging and biopsies.
 
 ###### Narrative
 
+A radiologist reviewing a case notices that masses and calcifications in the left breast but has not encountered this specific appearance before. The radiologist highlights the area of concern on the MG and our tool provides the appearing lesions that the radiologist, with little experience on breast, is able to understand. All of the appearing lesions were benign on pathology and the radiologist, therefore, determines that this lesion is of no concern.
+
 ###### Workflow Description
+
+A radiologist is viewing the screening MG, US, and MRI images. A potential abnormality is identified and the radiologist draws the lesion contours. The contours can be of any size or shape specified by the radiologist. This image is then processed and sent to our internal *database*. The radiologist will use this information to help guide their decision and can close the panel to continue with their regular workflow.
 
 ## Personas [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
