@@ -54,7 +54,7 @@ Our **Use Cases** are **Scenarios** where the use of our several [Prototypes](ht
 Furthermore, our **Use Cases** help radiologists and allied professionals by ensuring that our tools provide information that can be efficiently implemented into the daily workflow, and have the potential to improve the quality and efficiency of patient care. In this section, we follow the [instructions and examples](https://www.acrdsi.org/DSI-Services/Define-AI) from the [ACR Data Science Institute](https://www.acrdsi.org) of the [American College of Radiology (ACR)](https://www.acr.org/) organization. Also, we are following the information available on the [Radiology Use Cases](https://wiki.openmrs.org/display/docs/Radiology+Use+Cases) documentation from the [OpenMRS Wiki](https://wiki.openmrs.org/display/docs/Home).
 
 <a href="https://wiki.openmrs.org/display/docs/Radiology+Use+Cases" target="_blank">
-<img src="https://github.com/MIMBCD-UI/meta/blob/master/diagrams/stakeholders.png?raw=true" width="100%" alt="Diagram" />
+<img src="https://github.com/MIMBCD-UI/meta/blob/master/diagrams/uml/uml_high_level.png?raw=true" width="100%" alt="Diagram" />
 </a>
 
 #### Actors
