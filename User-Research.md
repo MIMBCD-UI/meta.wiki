@@ -89,9 +89,9 @@ Staff who schedule exams. The radiology scheduler role is responsible for insura
 
 ##### Actors
 
-###### Physician
-###### Oncologist
-###### Radiologist
+- Physician
+- Oncologist
+- Radiologist
 
 ##### Basic Flow
 
@@ -99,7 +99,7 @@ The first use case aims at describing how users will perform and use our tools i
 
 ##### Trigger
 
-###### Lesions
+- Lesions
 
 ##### Clinical Implementation
 
