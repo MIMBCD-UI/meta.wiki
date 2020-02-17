@@ -65,6 +65,10 @@ For the [Unified Modeling Language (UML)](https://en.wikipedia.org/wiki/Unified_
 
 Examine patients, obtain medical histories, diagnose illnesses, or prescribe and administer treatment for people suffering from injury or disease. A physician, medical practitioner, medical doctor, or simply a doctor, is a professional who practices medicine. Physicians are concerned with promoting, maintaining, or restoring health through the study, diagnosis, prognosis, and treatment of disease, injury, and other physical and mental impairments.
 
+##### Oncologist
+
+A physician who treats cancer and provides medical care for a person diagnosed with cancer. The field of oncology has three major areas: medical, surgical, and radiation. A medical oncologist treats cancer using chemotherapy or other medications, such as targeted therapy or immunotherapy.
+
 ##### Radiologist
 
 Is a physician who has specialized training in obtaining and interpreting medical images, which makes him or her an imaging expert. Radiologists are medical doctors that specialize in diagnosing and treating injuries and diseases using medical imaging (radiology) procedures (exams/tests) such as MG, US or MRI.
