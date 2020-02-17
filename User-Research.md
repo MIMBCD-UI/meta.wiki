@@ -183,7 +183,12 @@ Our **Personas** are fictional clinical characters, which we create based upon o
 
 #### Persona A [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
-<img src = "https://github.com/MIMBCD-UI/meta/blob/master/images/Personas/Persona1.png" width = "20%" />
+<table>
+<tr>
+<th><img src = "https://github.com/MIMBCD-UI/meta/blob/master/images/Personas/Persona1.png" width = "20%" /></th>
+<th>Company</th>
+</tr>
+</table>
 
 #### Persona B [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
