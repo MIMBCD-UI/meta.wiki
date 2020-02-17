@@ -185,13 +185,29 @@ Our **Personas** are fictional clinical characters, which we create based upon o
 
 <img src="https://github.com/MIMBCD-UI/meta/blob/master/images/Personas/Persona1.png" width="20%" align="left" />
 
+**Bio:** Henriques Oliveira is a 28-year-old Intern from the Department of Radiology now living in Lisbon. He likes to cycles to work. He is a bit of a "gadget geek". He is single and loves to travel.
 
+**Role:** Intern in Medical Radiology learning with Seniors regarding patients affected by, or at risk of, breast cancer. Mainly assesses and treats breast cancer inpatients but also sees patients in a specialist outpatient clinic.
 
-</br>
+**Location:** based at the Department of Radiology oh Hospital Fernando Fonseca in Sintra. He also holds a regional clinic in Cascais.
+
+**Goals:** To deliver an effective radiology service for his patients, contribute to medical literature, and keep abreast of breast cancer and diagnostic technological developments.
+
+**Frustrations/Fears:** Frustrated by limited staff in the Department of Radiology and the time people have to wait for a routine appt.
 
 #### Persona B [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
 <img src="https://github.com/MIMBCD-UI/meta/blob/master/images/Personas/Persona2.png" width="20%" align="left" />
+
+**Bio:** Henriques Oliveira is a 28-year-old Intern from the Department of Radiology now living in Lisbon. He likes to cycles to work. He is a bit of a "gadget geek". He is single and loves to travel.
+
+**Role:** Intern in Medical Radiology learning with Seniors regarding patients affected by, or at risk of, breast cancer. Mainly assesses and treats breast cancer inpatients but also sees patients in a specialist outpatient clinic.
+
+**Location:** based at the Department of Radiology oh Hospital Fernando Fonseca in Sintra. He also holds a regional clinic in Cascais.
+
+**Goals:** To deliver an effective radiology service for his patients, contribute to medical literature, and keep abreast of breast cancer and diagnostic technological developments.
+
+**Frustrations/Fears:** Frustrated by limited staff in the Department of Radiology and the time people have to wait for a routine appt.
 
 #### Persona C [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
@@ -201,10 +217,29 @@ Our **Personas** are fictional clinical characters, which we create based upon o
 
 <img src="https://github.com/MIMBCD-UI/meta/blob/master/images/Personas/Persona4.png" width="20%" align="left" />
 
+**Bio:** Henriques Oliveira is a 28-year-old Intern from the Department of Radiology now living in Lisbon. He likes to cycles to work. He is a bit of a "gadget geek". He is single and loves to travel.
+
+**Role:** Intern in Medical Radiology learning with Seniors regarding patients affected by, or at risk of, breast cancer. Mainly assesses and treats breast cancer inpatients but also sees patients in a specialist outpatient clinic.
+
+**Location:** based at the Department of Radiology oh Hospital Fernando Fonseca in Sintra. He also holds a regional clinic in Cascais.
+
+**Goals:** To deliver an effective radiology service for his patients, contribute to medical literature, and keep abreast of breast cancer and diagnostic technological developments.
+
+**Frustrations/Fears:** Frustrated by limited staff in the Department of Radiology and the time people have to wait for a routine appt.
+
 #### Persona E [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
 <img src="https://github.com/MIMBCD-UI/meta/blob/master/images/Personas/Persona5.png" width="20%" align="left" />
 
+**Bio:** Henriques Oliveira is a 28-year-old Intern from the Department of Radiology now living in Lisbon. He likes to cycles to work. He is a bit of a "gadget geek". He is single and loves to travel.
+
+**Role:** Intern in Medical Radiology learning with Seniors regarding patients affected by, or at risk of, breast cancer. Mainly assesses and treats breast cancer inpatients but also sees patients in a specialist outpatient clinic.
+
+**Location:** based at the Department of Radiology oh Hospital Fernando Fonseca in Sintra. He also holds a regional clinic in Cascais.
+
+**Goals:** To deliver an effective radiology service for his patients, contribute to medical literature, and keep abreast of breast cancer and diagnostic technological developments.
+
+**Frustrations/Fears:** Frustrated by limited staff in the Department of Radiology and the time people have to wait for a routine appt.
 
 ## User Stories [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
