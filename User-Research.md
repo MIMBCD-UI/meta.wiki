@@ -185,8 +185,8 @@ Our **Personas** are fictional clinical characters, which we create based upon o
 
 <table>
 <tr>
-<th><img src = "https://github.com/MIMBCD-UI/meta/blob/master/images/Personas/Persona1.png" width = "20%" /></th>
-<th>Company</th>
+<th height="20%"><img src = "https://github.com/MIMBCD-UI/meta/blob/master/images/Personas/Persona1.png" width = "20%" /></th>
+<th height="80%">Company</th>
 </tr>
 </table>
 
