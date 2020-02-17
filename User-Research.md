@@ -171,23 +171,23 @@ Our **Personas** are fictional clinical characters, which we create based upon o
 
 #### Persona A [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
-<img src = "https://github.com/MIMBCD-UI/meta/blob/master/images/Personas/Persona1.png" width = "15%" />
+<img src = "https://github.com/MIMBCD-UI/meta/blob/master/images/Personas/Persona1.png" width = "20%" />
 
 #### Persona B [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
-<img src = "https://github.com/MIMBCD-UI/meta/blob/master/images/Personas/Persona2.png" width = "15%" />
+<img src = "https://github.com/MIMBCD-UI/meta/blob/master/images/Personas/Persona2.png" width = "20%" />
 
 #### Persona C [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
-<img src = "https://github.com/MIMBCD-UI/meta/blob/master/images/Personas/Persona3.png" width = "15%" />
+<img src = "https://github.com/MIMBCD-UI/meta/blob/master/images/Personas/Persona3.png" width = "20%" />
 
 #### Persona D [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
-<img src = "https://github.com/MIMBCD-UI/meta/blob/master/images/Personas/Persona4.png" width = "15%" />
+<img src = "https://github.com/MIMBCD-UI/meta/blob/master/images/Personas/Persona4.png" width = "20%" />
 
 #### Persona E [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
-<img src = "https://github.com/MIMBCD-UI/meta/blob/master/images/Personas/Persona5.png" width = "15%" />
+<img src = "https://github.com/MIMBCD-UI/meta/blob/master/images/Personas/Persona5.png" width = "20%" />
 
 
 ## User Stories [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
