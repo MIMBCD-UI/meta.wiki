@@ -189,9 +189,9 @@ Our **Personas** are fictional clinical characters, which we create based upon o
 
 **Activities:** Henriques Oliveira is a 28-year-old Intern from the Department of Radiology now living in Lisbon. He likes to cycles to work.
 
-**Attitudes:** Based at the Department of Radiology oh Hospital Fernando Fonseca in Sintra. He also holds a regional clinic in Cascais.
+**Attitudes:** Mainly assesses and treats breast cancer inpatients but also sees patients in a specialist outpatient clinic.
 
-**Aptitudes:** Mainly assesses and treats breast cancer inpatients but also sees patients in a specialist outpatient clinic.
+**Aptitudes:** Works in both public and private institutions. Based at the Department of Radiology oh Hospital Fernando Fonseca in Sintra. He also works at a regional clinic in Cascais.
 
 **Skills:** Intern in Medical Radiology learning with Seniors regarding patients affected by, or at risk of, breast cancer.
 
