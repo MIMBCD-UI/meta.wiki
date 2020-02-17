@@ -59,27 +59,27 @@ Furthermore, our **Use Cases** help radiologists and allied professionals by ens
 
 #### Actors
 
-For the [Unified Modeling Language (UML)](https://en.wikipedia.org/wiki/Unified_Modeling_Language), an **[Actor](https://en.wikipedia.org/wiki/Actor_(UML))** specifies a role played by a user or any system that interacts with the subject. An **[Actor](https://en.wikipedia.org/wiki/Actor_(UML))** models a type of role played by an entity that interacts with the subject (*e.g.*, examining and diagnose patients), but which is external to the subject. **[Actor](https://en.wikipedia.org/wiki/Actor_(UML))** may represent roles played by human users, external hardware, or other subjects.
+For the [Unified Modeling Language (UML)](https://en.wikipedia.org/wiki/Unified_Modeling_Language), an **[Actor](https://en.wikipedia.org/wiki/Actor_(UML))** specifies a role played by a user or any system that interacts with the subject. An **[Actor](https://en.wikipedia.org/wiki/Actor_(UML))** models a type of role played by an entity that interacts with the subject (*e.g.*, examining and diagnose patients), but which is external to the subject. **[Actor](https://en.wikipedia.org/wiki/Actor_(UML))** may represent roles played by human users (*e.g.*, Physician, Radiologist, etc), external hardware (*e.g.*, [MG](https://en.wikipedia.org/wiki/Mammography), [US](https://en.wikipedia.org/wiki/Ultrasound), [MRI](https://en.wikipedia.org/wiki/Magnetic_resonance_imaging), etc), or other subjects (*e.g.*, Modality, etc).
 
 ##### Physician
 
-Examine patients, obtain medical histories, diagnose illnesses, or prescribe and administer treatment for people suffering from injury or disease.
+Examine patients, obtain medical histories, diagnose illnesses, or prescribe and administer treatment for people suffering from injury or disease. A physician, medical practitioner, medical doctor, or simply a doctor, is a professional who practices medicine. Physicians are concerned with promoting, maintaining, or restoring health through the study, diagnosis, prognosis, and treatment of disease, injury, and other physical and mental impairments.
 
 ##### Radiologist
 
-Is a physician who has specialized training in obtaining and interpreting medical images, which makes him or her an imaging expert.
+Is a physician who has specialized training in obtaining and interpreting medical images, which makes him or her an imaging expert. Radiologists are medical doctors that specialize in diagnosing and treating injuries and diseases using medical imaging (radiology) procedures (exams/tests) such as MG, US or MRI.
 
 ##### Radiographer
 
-Are medical professionals who create medical images of the human anatomy to aid radiologists and other doctors diagnose and treat illness and injury.
+Are medical professionals who create medical images of the human anatomy to aid radiologists and other doctors diagnose and treat illness and injury. Radiographers, also known as radiologic technologists, diagnostic radiographers, and medical radiation technologists are healthcare professionals who specialize in the imaging of human anatomy for the diagnosis and treatment of pathology.
 
 #### Modality
 
-Equipment or probes used to acquire images of the body (MG, US, and MRI).
+Equipment or probes used to acquire images of the body (MG, US, and MRI). The imaging modalities used in medicine are based on a variety of energy sources, including light, electrons, lasers, X-Rays, radionuclides, ultrasound and nuclear magnetic resonance.
 
 ##### Scheduler
 
-Staff who schedule exams.
+Staff who schedule exams. The radiology scheduler role is responsible for insurance, software, security, oncology, radiology, typing, scheduling, general, education, imaging. The scheduling department is generally the first contact so the scheduler must present a friendly, courteous and professional demeanor.
 
 #### Use Case 1
 
