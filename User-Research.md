@@ -73,7 +73,7 @@ Is a physician who has specialized training in obtaining and interpreting medica
 
 Are medical professionals who create medical images of the human anatomy to aid radiologists and other doctors diagnose and treat illness and injury. Radiographers, also known as radiologic technologists, diagnostic radiographers, and medical radiation technologists are healthcare professionals who specialize in the imaging of human anatomy for the diagnosis and treatment of pathology.
 
-#### Modality
+##### Modality
 
 Equipment or probes used to acquire images of the body (MG, US, and MRI). The imaging modalities used in medicine are based on a variety of energy sources, including light, electrons, lasers, X-Rays, radionuclides, ultrasound and nuclear magnetic resonance. In our work, we will focus just in three modalities: (1) [MammoGraphy (MG)](https://en.wikipedia.org/wiki/Mammography), on both [CranioCaudal (CC)](https://radiopaedia.org/articles/craniocaudal-view) and [MedioLateral Oblique (MLO)](https://radiopaedia.org/articles/mediolateral-oblique-view) views; (2) [UltraSound (US)](https://en.wikipedia.org/wiki/Ultrasound); and (3) [Magnetic Resonance Imaging (MRI)](https://en.wikipedia.org/wiki/Magnetic_resonance_imaging).
 
@@ -105,11 +105,13 @@ The primary **Use Case** would likely be the integration of multiple modalities 
 
 #### Use Case 2
 
+The second use case aims to provide information regarding how to highlight breast lesions. Here, we provide a type of image visualization for a highlighted lesion. Therefore, it will supply the radiologist with appearing visualization of lesions and their pathologic forms. The radiologist will use this information to help guide their decision.
+
 ##### Title: Breast Cancer Lesion Visualization Highlight
 
 ###### Purpose
 
-Provide a type of image visualization for a highlighted lesion to provide the radiologist with appearing lesions and their pathologic forms. With this **Use Case**, we aim at highlighting the visualization of contours from several breast cancer lesions. The breast cancer lesions are twofold: (a) masses; and (2) calcifications.
+Provide a type of image visualization for a highlighted lesion to supply the radiologist with appearing visualization of lesions and their pathologic forms. With this **Use Case**, we aim at highlighting the visualization of contours from several breast cancer lesions. The breast cancer lesions are twofold: (a) masses; and (2) calcifications.
 
 ###### Value Proposition
 
