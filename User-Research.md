@@ -191,7 +191,7 @@ Our **Personas** are fictional clinical characters, which we create based upon o
 
 **Attitudes:** Mainly assesses and treats breast cancer inpatients but also sees patients in a specialist outpatient clinic.
 
-**Aptitudes:** Works in both public and private institutions. Based at the Department of Radiology oh Hospital Fernando Fonseca in Sintra. He also works at a regional clinic in Cascais.
+**Aptitudes:** Based at the Department of Radiology oh Hospital Fernando Fonseca (Public) in Sintra. He also works at a regional Clinic (Private) in Cascais.
 
 **Skills:** Intern in Medical Radiology learning with Seniors regarding patients affected by, or at risk of, breast cancer.
 
