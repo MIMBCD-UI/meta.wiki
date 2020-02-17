@@ -85,27 +85,38 @@ Equipment or probes used to acquire images of the body (MG, US, and MRI). The im
 
 Staff who schedule exams. The radiology scheduler role is responsible for insurance, software, security, oncology, radiology, typing, scheduling, general, education, imaging. The scheduling department is generally the first contact so the scheduler must present a friendly, courteous and professional demeanor.
 
-#### Use Case 1
+#### Use Case 1 - Breast Cancer Medical Imaging Diagnosis Tool
+
+##### Actors
+
+* ###### Physician
+* ###### Oncologist
+* ###### Radiologist
+
+##### Basic Flow
 
 The first use case aims at describing how users will perform and use our tools in a general way. For that, in this use case, we define in what way our tools are contemplating a *Multimodality* strategy concerning the several used modalities of medical imaging technologies.
 
-##### Title: Breast Cancer Medical Imaging Diagnosis Tool
+##### Trigger
+
+* ###### Images
+* ###### Lesions
 
 ##### Clinical Implementation
 
-###### Purpose
+* ###### Purpose
 
 Our tool is a breast cancer medical imaging diagnostic tool, which allows health professionals to visualize medical images searching for invasive lesions on breast cancer over a period of time (*i.e.*, **Follow-up**). The tool uses medical images of women and data to support clinicians on the final diagnostic on a *Multimodality* strategy. As a definition, we consider *Multimodality* strategy as the use of the following modalities: (1) MG, on both CC and MLO views; (2) US; and (3) MRI.
 
-###### Value Proposition
+* ###### Value Proposition
 
 A *Multimodality* of medical imaging exams (*i.e.*, MG, US, and MRI) result in hundreds of images for radiologist review. Numerous acquired sequences require constant mental comparison and task switching during the process of interpretation. Such activity may result in medical error and operator exhaustion. The ability to accurately visualize such images could substantially improve the efficiency of interpretation for large imaging *datasets*. By collating sequences and time points together into a *Multimodality* strategy, annotated lesions or other inputs could be used to rapidly compare study series without shifting attention. Further, image attributes could be superimposed allowing image series to provide all information required for accurate interpretation. Such a method could also be applied for purposes of temporal comparison, both for identical and different modalities.
 
-###### Narrative
+* ###### Narrative
 
 *Multimodality* acquisition (*e.g.*, MG, US, and MRI) in the breast for lesion visualizations and characterization. Using a *Multimodality* strategy, all relevant lesion attributes are available on an overall visualization, allowing for rapid and accurate diagnosis.
 
-###### Workflow Description
+* ###### Workflow Description
 
 The primary **Use Case** would likely be the integration of multiple modalities in our tool. Image diagnosis could be composed of MG, US, and MRI exams acquired on a breast anatomic location. Digital data from standard MG, US, and MRI breast exams are sent to a server, which can be accessed by the tool. The clinician then analyzes the image data and dynamically generates breast information for the final interpretation.
 
