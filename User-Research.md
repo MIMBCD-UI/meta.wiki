@@ -67,7 +67,11 @@ Examine patients, obtain medical histories, diagnose illnesses, or prescribe and
 
 ##### Surgery
 
+A surgeon is a physician who performs surgery. The surgical profession is one of responsibility and leadership. The surgeon is responsible for the preoperative diagnosis of the patient, for performing the operation, and for providing the patient with postoperative surgical care and treatment. The surgeon is also looked upon as the leader of the surgical team.
+
 ##### Gynecologist
+
+A gynecologist deals with the health of the female reproductive system. Outside medicine, the term means "the science of women". Its counterpart is andrology, which deals with medical issues specific to the male reproductive system.
 
 ##### Oncologist
 
