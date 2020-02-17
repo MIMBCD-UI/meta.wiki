@@ -75,13 +75,15 @@ Are medical professionals who create medical images of the human anatomy to aid 
 
 #### Modality
 
-Equipment or probes used to acquire images of the body (MG, US, and MRI). The imaging modalities used in medicine are based on a variety of energy sources, including light, electrons, lasers, X-Rays, radionuclides, ultrasound and nuclear magnetic resonance.
+Equipment or probes used to acquire images of the body (MG, US, and MRI). The imaging modalities used in medicine are based on a variety of energy sources, including light, electrons, lasers, X-Rays, radionuclides, ultrasound and nuclear magnetic resonance. In our work, we will focus just in three modalities: (1) [MammoGraphy (MG)](https://en.wikipedia.org/wiki/Mammography), on both [CranioCaudal (CC)](https://radiopaedia.org/articles/craniocaudal-view) and [MedioLateral Oblique (MLO)](https://radiopaedia.org/articles/mediolateral-oblique-view) views; [UltraSound (US)](https://en.wikipedia.org/wiki/Ultrasound); and (3) [Magnetic Resonance Imaging (MRI)](https://en.wikipedia.org/wiki/Magnetic_resonance_imaging).
 
 ##### Scheduler
 
 Staff who schedule exams. The radiology scheduler role is responsible for insurance, software, security, oncology, radiology, typing, scheduling, general, education, imaging. The scheduling department is generally the first contact so the scheduler must present a friendly, courteous and professional demeanor.
 
 #### Use Case 1
+
+The first use case aims at describing how users will perform and use our tools in a general way. For that, in this use case, we define in what way our tools are contemplating a *Multimodality* strategy concerning the several used modalities of medical imaging technologies.
 
 ##### Title: Breast Cancer Medical Imaging Diagnosis Tool
 
