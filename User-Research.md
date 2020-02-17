@@ -75,7 +75,7 @@ Are medical professionals who create medical images of the human anatomy to aid 
 
 #### Modality
 
-Equipment or probes used to acquire images of the body (MG, US, and MRI). The imaging modalities used in medicine are based on a variety of energy sources, including light, electrons, lasers, X-Rays, radionuclides, ultrasound and nuclear magnetic resonance. In our work, we will focus just in three modalities: (1) [MammoGraphy (MG)](https://en.wikipedia.org/wiki/Mammography), on both [CranioCaudal (CC)](https://radiopaedia.org/articles/craniocaudal-view) and [MedioLateral Oblique (MLO)](https://radiopaedia.org/articles/mediolateral-oblique-view) views; [UltraSound (US)](https://en.wikipedia.org/wiki/Ultrasound); and (3) [Magnetic Resonance Imaging (MRI)](https://en.wikipedia.org/wiki/Magnetic_resonance_imaging).
+Equipment or probes used to acquire images of the body (MG, US, and MRI). The imaging modalities used in medicine are based on a variety of energy sources, including light, electrons, lasers, X-Rays, radionuclides, ultrasound and nuclear magnetic resonance. In our work, we will focus just in three modalities: (1) [MammoGraphy (MG)](https://en.wikipedia.org/wiki/Mammography), on both [CranioCaudal (CC)](https://radiopaedia.org/articles/craniocaudal-view) and [MedioLateral Oblique (MLO)](https://radiopaedia.org/articles/mediolateral-oblique-view) views; (2) [UltraSound (US)](https://en.wikipedia.org/wiki/Ultrasound); and (3) [Magnetic Resonance Imaging (MRI)](https://en.wikipedia.org/wiki/Magnetic_resonance_imaging).
 
 ##### Scheduler
 
@@ -89,7 +89,7 @@ The first use case aims at describing how users will perform and use our tools i
 
 ###### Purpose
 
-Our tool is a breast cancer medical imaging diagnostic tool, which allows health professionals to visualize medical images searching for invasive lesions on breast cancer over a period of time (*i.e.*, **Follow-up**). The tool uses medical images of women and data to support clinicians on the final diagnostic on a *Multimodality* strategy. As a definition, we consider *Multimodality* strategy as the use of the following modalities: (1) MammoGraphy (MG), on both CranioCaudal (CC) and MedioLateral Oblique (MLO) views; UltraSound (US); and (3) Magnetic Resonance Imaging (MRI).
+Our tool is a breast cancer medical imaging diagnostic tool, which allows health professionals to visualize medical images searching for invasive lesions on breast cancer over a period of time (*i.e.*, **Follow-up**). The tool uses medical images of women and data to support clinicians on the final diagnostic on a *Multimodality* strategy. As a definition, we consider *Multimodality* strategy as the use of the following modalities: (1) MG, on both CC and MLO views; (2) US; and (3) MRI.
 
 ###### Value Proposition
 
