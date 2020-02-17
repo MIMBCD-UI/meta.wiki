@@ -134,7 +134,7 @@ The second use case aims to provide information regarding how to highlight breas
 ##### Trigger
 
 * ###### Lesions
-* ###### AI lesion identification with severity
+* ###### AI lesion identification with BI-RADS severity
 
 ##### Clinical Implementation
 
