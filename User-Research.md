@@ -185,7 +185,7 @@ Our **Personas** are fictional clinical characters, which we create based upon o
 
 <img src="https://github.com/MIMBCD-UI/meta/blob/master/images/Personas/Persona1.png" width="25%" align="left" />
 
-**Goals:** To deliver an effective radiology service for his patients, contribute to medical literature, and keep abreast of breast cancer and diagnostic technological developments.
+**Goals:** To deliver an effective radiology service for his patients, contribute to medical literature, and keep abreast of technological developments.
 
 **Activities:** Henriques Oliveira is a 28-year-old Intern from the Department of Radiology now living in Lisbon. He likes to cycles to work.
 
