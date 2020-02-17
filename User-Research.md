@@ -53,7 +53,9 @@ When choosing a methodology for our project, there comes a point in which we nee
 Our **Use Cases** are **Scenarios** where the use of our several [Prototypes](https://github.com/MIMBCD-UI/meta/wiki/Prototypes) may help improve medical imaging care. They were created to empower researchers to produce solutions that are clinically relevant, ethical, and effective. Each **Use Case** provides narrative descriptions and flow charts that specify the healthcare goal of the solution, the required clinical input, how it should integrate into the clinical workflow and how it will interface with users and tools.
 Furthermore, our **Use Cases** help radiologists and allied professionals by ensuring that our tools provide information that can be efficiently implemented into the daily workflow, and have the potential to improve the quality and efficiency of patient care. In this section, we follow the [instructions and examples](https://www.acrdsi.org/DSI-Services/Define-AI) from the [ACR Data Science Institute](https://www.acrdsi.org) of the [American College of Radiology (ACR)](https://www.acr.org/) organization. we are also following the information available on the [Radiology Use Cases](https://wiki.openmrs.org/display/docs/Radiology+Use+Cases) documentation from the [OpenMRS Wiki](https://wiki.openmrs.org/display/docs/Home).
 
-<img src="https://github.com/MIMBCD-UI/meta/blob/master/diagrams/stakeholders.png?raw=true" width="100%" />
+<a href="https://wiki.openmrs.org/display/docs/Radiology+Use+Cases" target="_blank">
+<img src="https://github.com/MIMBCD-UI/meta/blob/master/diagrams/stakeholders.png?raw=true" width="100%" alt="Diagram" />
+</a>
 
 #### Actors
 
