@@ -85,9 +85,13 @@ Are medical professionals who create medical images of the human anatomy to aid 
 
 Equipment or probes used to acquire images of the body (MG, US, and MRI). The imaging modalities used in medicine are based on a variety of energy sources, including light, electrons, lasers, X-Rays, radionuclides, ultrasound and nuclear magnetic resonance. In our work, we will focus just in three modalities: (1) [MammoGraphy (MG)](https://en.wikipedia.org/wiki/Mammography), on both [CranioCaudal (CC)](https://radiopaedia.org/articles/craniocaudal-view) and [MedioLateral Oblique (MLO)](https://radiopaedia.org/articles/mediolateral-oblique-view) views; (2) [UltraSound (US)](https://en.wikipedia.org/wiki/Ultrasound); and (3) [Magnetic Resonance Imaging (MRI)](https://en.wikipedia.org/wiki/Magnetic_resonance_imaging).
 
-##### Scheduler
+##### Staff
 
-Staff who schedule exams. The radiology scheduler role is responsible for insurance, software, security, oncology, radiology, typing, scheduling, general, education, imaging. The scheduling department is generally the first contact so the scheduler must present a friendly, courteous and professional demeanor.
+Staff who schedule, prepare and acquire exams. The radiology staff role is responsible for insurance, software, security, oncology, radiology, typing, scheduling, general, education, imaging. This department is generally the first contact so the staff must present a friendly, courteous and professional demeanor.
+
+##### Patients
+
+A patient is any recipient of health care services performed by healthcare professionals. The patient is most often ill or injured and in need of treatment by a physician, nurse, psychologist, dentist, veterinarian, or other health care provider.
 
 #### Use Case 1
 
