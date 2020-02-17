@@ -65,7 +65,7 @@ For the [Unified Modeling Language (UML)](https://en.wikipedia.org/wiki/Unified_
 
 Examine patients, obtain medical histories, diagnose illnesses, or prescribe and administer treatment for people suffering from injury or disease. A physician, medical practitioner, medical doctor, or simply a doctor, is a professional who practices medicine. Physicians are concerned with promoting, maintaining, or restoring health through the study, diagnosis, prognosis, and treatment of disease, injury, and other physical and mental impairments.
 
-##### Surgery
+##### Surgeon
 
 A surgeon is a physician who performs surgery. The surgical profession is one of responsibility and leadership. The surgeon is responsible for the preoperative diagnosis of the patient, for performing the operation, and for providing the patient with postoperative surgical care and treatment. The surgeon is also looked upon as the leader of the surgical team.
 
