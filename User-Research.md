@@ -59,6 +59,8 @@ Furthermore, our **Use Cases** help radiologists and allied professionals by ens
 
 #### Actors
 
+For the [Unified Modeling Language (UML)](https://en.wikipedia.org/wiki/Unified_Modeling_Language), an **[Actor](https://en.wikipedia.org/wiki/Actor_(UML))** specifies a role played by a user or any system that interacts with the subject. An **[Actor](https://en.wikipedia.org/wiki/Actor_(UML))** models a type of role played by an entity that interacts with the subject (*e.g.*, examining and diagnose patients), but which is external to the subject. **[Actor](https://en.wikipedia.org/wiki/Actor_(UML))** may represent roles played by human users, external hardware, or other subjects.
+
 ##### Physician
 
 Examine patients, obtain medical histories, diagnose illnesses, or prescribe and administer treatment for people suffering from injury or disease.
