@@ -99,3 +99,5 @@ For the [MIMBCD-UI](https://mimbcd-ui.github.io/) Project we have several Append
 - [Annoptation System Toolbar](https://www.lucidchart.com/invitations/accept/c56e3776-64b3-4227-b177-9dd698e68465) (View)
 
 - [Workshops & Focus Groups Basic Numbers](https://www.lucidchart.com/invitations/accept/c340faaf-e800-4871-8e7b-3ac5b310197b) (View)
+
+- [MIMBCD-UI: System Components Schematic Demonstration](https://drive.google.com/file/d/1S_t0x1T5kWMqDMsqPxds9U6upnaaJiiY/view?usp=sharing) (View)
