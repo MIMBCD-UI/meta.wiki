@@ -93,3 +93,9 @@ For the [MIMBCD-UI](https://mimbcd-ui.github.io/) Project we have several Append
 - [BreastScreening Segmentation Comparisons: Option 3 (Heatmaps)](https://www.lucidchart.com/invitations/accept/512c8bf7-aed2-41d0-8e2f-38b835b1a120)
 
 - [BreastScreening Segmentation Comparisons: Option 4 (Binary Images)](https://www.lucidchart.com/invitations/accept/73fa948d-4ad7-4fcd-93a4-87f8f2a50488)
+
+## Invention Proposals
+
+- [Annoptation System Toolbar](https://www.lucidchart.com/invitations/accept/c56e3776-64b3-4227-b177-9dd698e68465) (View)
+
+- [Workshops & Focus Groups Basic Numbers](https://www.lucidchart.com/invitations/accept/c340faaf-e800-4871-8e7b-3ac5b310197b) (View)
