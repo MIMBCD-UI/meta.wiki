@@ -101,3 +101,5 @@ For the [MIMBCD-UI](https://mimbcd-ui.github.io/) Project we have several Append
 - [Workshops & Focus Groups Basic Numbers](https://www.lucidchart.com/invitations/accept/c340faaf-e800-4871-8e7b-3ac5b310197b) (View)
 
 - [MIMBCD-UI: System Components Schematic Demonstration](https://drive.google.com/file/d/1S_t0x1T5kWMqDMsqPxds9U6upnaaJiiY/view?usp=sharing) (View)
+
+- [MIMBCD-UI: Clinicians Annotating JSON Files Flow Diagram](https://drive.google.com/file/d/1s0Z1JRGa4cZw3IHmEyt8Ngs6yfwjZFVE/view?usp=sharing) (View)
