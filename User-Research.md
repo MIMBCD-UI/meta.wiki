@@ -57,6 +57,13 @@ Furthermore, our **Use Cases** help radiologists and allied professionals by ens
 <img src="https://github.com/MIMBCD-UI/meta/blob/master/diagrams/uml/uml_high_level.png?raw=true" width="100%" alt="Diagram" />
 </a>
 
+<details>
+  <summary>UML User Cases one depth bellow</summary>
+  
+  <img src="https://github.com/MIMBCD-UI/meta/blob/master/diagrams/uml/uml_medium_level_simple1.png?raw=true" width="100%" alt="Diagram" />
+  <img src="https://github.com/MIMBCD-UI/meta/blob/master/diagrams/uml/uml_medium_level_simple2.png?raw=true" width="100%" alt="Diagram" />
+</details>
+
 #### Actors
 
 For the [Unified Modeling Language (UML)](https://en.wikipedia.org/wiki/Unified_Modeling_Language), an **[Actor](https://en.wikipedia.org/wiki/Actor_(UML))** specifies a role played by a user or any system that interacts with the subject. An **[Actor](https://en.wikipedia.org/wiki/Actor_(UML))** models a type of role played by an entity that interacts with the subject (*e.g.*, examining and diagnose patients), but which is external to the subject. **[Actor](https://en.wikipedia.org/wiki/Actor_(UML))** may represent roles played by human users (*e.g.*, Physician, Radiologist, etc), external hardware (*e.g.*, [MG](https://en.wikipedia.org/wiki/Mammography), [US](https://en.wikipedia.org/wiki/Ultrasound), [MRI](https://en.wikipedia.org/wiki/Magnetic_resonance_imaging), etc), or other subjects (*e.g.*, Modality, etc).
