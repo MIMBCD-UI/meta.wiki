@@ -350,6 +350,8 @@ List of User Test Evaluations resources:
 
 ## Test 4: Single-Modality vs Multi-Modality [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
+- [Breast Screening Prototype Wiki: Single-Modality vs Multi-Modality](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research#test-4-single-modality-vs-multi-modality-) (Private)
+
 - [Testing Guide](https://github.com/MIMBCD-UI/testing-guide-breast/tree/master/samples/test_4)
 
 - [Radiology Room Workflow Report](https://github.com/MIMBCD-UI/research-reports/tree/master/hospital-meetings/report_5)
