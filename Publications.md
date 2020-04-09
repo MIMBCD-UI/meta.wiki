@@ -118,7 +118,7 @@ GitHub: https://github.com/MIMBCD-UI/master-xai-vis
 
 [Hugo Lencastre](https://www.researchgate.net/profile/Hugo_Lencastre)
 
-DOI: [10.13140/RG.2.2.35800.24329/5](https://doi.org/10.13140/RG.2.2.35800.24329/5)
+DOI: [10.13140/RG.2.2.35800.24329/5](https://doi.org/10.13140/RG.2.2.35800.24329/4)
 
 GitHub: https://github.com/MIMBCD-UI/ScalableInteractions
 
