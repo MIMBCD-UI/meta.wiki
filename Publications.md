@@ -106,7 +106,7 @@ As our work is inserted into the academic roots of the scientific community, we 
 
 [Nádia Mourão](https://www.researchgate.net/profile/Nadia_Mourao)
 
-DOI: [10.13140/RG.2.2.31605.93928/4](https://doi.org/10.13140/RG.2.2.31605.93928/4)
+DOI: [10.13140/RG.2.2.31605.93928/3](https://doi.org/10.13140/RG.2.2.31605.93928/3)
 
 GitHub: https://github.com/MIMBCD-UI/master-xai-vis
 
@@ -118,7 +118,7 @@ GitHub: https://github.com/MIMBCD-UI/master-xai-vis
 
 [Hugo Lencastre](https://www.researchgate.net/profile/Hugo_Lencastre)
 
-DOI: [10.13140/RG.2.2.35800.24329/5](https://doi.org/10.13140/RG.2.2.35800.24329/4)
+DOI: [10.13140/RG.2.2.35800.24329/4](https://doi.org/10.13140/RG.2.2.35800.24329/4)
 
 GitHub: https://github.com/MIMBCD-UI/ScalableInteractions
 
