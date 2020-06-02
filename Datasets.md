@@ -46,6 +46,8 @@ The following items are part of our list of [Human-Computer Interaction](https:/
 
 - [Rates (BIRADS) Dataset of UTA4](https://github.com/MIMBCD-UI/dataset-uta4-rates)
 
+- [Severity (BIRADS) & Pathology Dataset of UTA4](https://github.com/MIMBCD-UI/dataset-uta4-classifications)
+
 - [Medical Imaging DICOM Files Dataset of UTA4](https://github.com/MIMBCD-UI/dataset-uta4-dicom)
 
 - [System Usability Scale (SUS) Dataset of UTA7](https://github.com/MIMBCD-UI/dataset-uta7-sus)
