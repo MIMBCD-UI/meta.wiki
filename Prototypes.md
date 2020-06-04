@@ -6,6 +6,8 @@ The presented [Prototypes Wiki](https://github.com/MIMBCD-UI/meta/wiki/Prototype
 
 - [Appendix](https://github.com/MIMBCD-UI/meta/wiki/Appendix)
 
+- [Channels](https://github.com/MIMBCD-UI/meta/wiki/Channels)
+
 - [Datasets](https://github.com/MIMBCD-UI/meta/wiki/Datasets)
 
 - [Essentials](https://github.com/MIMBCD-UI/meta/wiki/Essentials)
@@ -23,8 +25,6 @@ The presented [Prototypes Wiki](https://github.com/MIMBCD-UI/meta/wiki/Prototype
 - [Tools](https://github.com/MIMBCD-UI/meta/wiki/Tools)
 
 - [User Research](https://github.com/MIMBCD-UI/meta/wiki/User-Research)
-
-- [Video Channel](https://github.com/MIMBCD-UI/meta/wiki/Video-Channel)
 
 # List of High-Fidelity Prototypes
 
