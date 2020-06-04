@@ -364,10 +364,6 @@ List of User Test Evaluations resources:
 
 - [New Classifier System Report](https://github.com/mida-project/meeting-reports/tree/master/advisorship/report_2)
 
-- [BIRADS Questionnaires](https://docs.google.com/forms/d/1fjX_xz_Hii30JbyAebQ5rsOE1h6Yjdue8DiL5-OI0p0/edit?usp=sharing) (Edit)
-
-- [Consent Form 2](https://docs.google.com/document/d/1P11uCoYTTGVjq7T9ON_oicH71a9DwacX46Bca_2noXI/edit?usp=sharing) (View)
-
 - [[Kaggle] UTA4: Single-Modality vs Multi-Modality](https://www.kaggle.com/MIMBCD-UI/uta4-sm-vs-mm-sheets)
 
 - [[Kaggle] UTA4: Single-Modality vs Multi-Modality (Nameless)](https://www.kaggle.com/MIMBCD-UI/uta4-sm-vs-mm-sheets-nameless)
@@ -375,8 +371,6 @@ List of User Test Evaluations resources:
 ## Test 4: Assistant (CHI2019) [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
 - [Testing Guide](https://github.com/mida-project/testing-guide-breast/tree/master/samples/test_4_assistant)
-
-- [Assistant Image Source](https://www.lucidchart.com/invitations/accept/571dbe62-4f13-445a-b699-2496fa445ea5) (View)
 
 - [Multi-Modality Prototype](https://github.com/MIMBCD-UI/prototype-multi-modality) ([v1.0.1-alpha](https://github.com/MIMBCD-UI/prototype-multi-modality/releases/tag/v1.0.1-alpha))
 
@@ -400,15 +394,11 @@ List of User Test Evaluations resources:
 
 - [Tobii Eye Tracker 4C Naïve Solution](https://github.com/mida-project/eye-tracker-naive)
 
-- [Meeting Advisors for Future Work and CHI2020 Introduction Presentation](https://docs.google.com/presentation/d/1AcIc-DvHzmPQVsVWu5LYdqwfC4NAPoARLS1aGlSwQXc/edit?usp=sharing) (View)
-
 - [NASA-TLX Survey](https://github.com/MIMBCD-UI/nasa-tlx)
 
 - [SUS Survey](https://github.com/MIMBCD-UI/sus)
 
 - [DOTS Survey](https://github.com/mida-project/dots)
-
-- [[SMMM] Q3: User Characterization Form](https://docs.google.com/forms/d/e/1FAIpQLSdlBqmAMcI0khoPpFQyPBrt7utr8ADJrVjA_azcwp2EZDIPjw/viewform?usp=sf_link)
 
 ## Test 8: Demographic & Domain Study [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
@@ -421,8 +411,6 @@ List of User Test Evaluations resources:
 - [Master Thesis: Breast Cancer Multimodality Scalable Interactions](https://github.com/MIMBCD-UI/ScalableInteractions/tree/master/master_thesis)
 
 - [Extended Abstract: Breast Cancer Multimodality Scalable Interactions](https://github.com/MIMBCD-UI/ScalableInteractions/tree/master/extended_abstract)
-
-- [Temporal Comparison Dataset: Syntectic & Curated Cases](https://github.com/MIMBCD-UI/dataset-tc/tree/master/syntectic/curated)
 
 - [Tobii Eye Tracker 4C Naïve Solution](https://github.com/mida-project/eye-tracker-naive)
 
