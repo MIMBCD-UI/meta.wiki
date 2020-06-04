@@ -6,6 +6,8 @@ The mission of our tools is to meet the needs of medical and biomedical imaging 
 
 - [Appendix](https://github.com/MIMBCD-UI/meta/wiki/Appendix)
 
+- [Channels](https://github.com/MIMBCD-UI/meta/wiki/Channels)
+
 - [Datasets](https://github.com/MIMBCD-UI/meta/wiki/Datasets)
 
 - [Essentials](https://github.com/MIMBCD-UI/meta/wiki/Essentials)
@@ -23,5 +25,3 @@ The mission of our tools is to meet the needs of medical and biomedical imaging 
 - [Tools](https://github.com/MIMBCD-UI/meta/wiki/Tools)
 
 - [User Research](https://github.com/MIMBCD-UI/meta/wiki/User-Research)
-
-- [Video Channel](https://github.com/MIMBCD-UI/meta/wiki/Video-Channel)
