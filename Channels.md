@@ -6,6 +6,8 @@ We are using a [YouTube Channel](https://www.youtube.com/channel/UCPz4aTIVHekHXT
 
 - [Appendix](https://github.com/MIMBCD-UI/meta/wiki/Appendix)
 
+- [Channels](https://github.com/MIMBCD-UI/meta/wiki/Channels)
+
 - [Datasets](https://github.com/MIMBCD-UI/meta/wiki/Datasets)
 
 - [Essentials](https://github.com/MIMBCD-UI/meta/wiki/Essentials)
@@ -23,8 +25,6 @@ We are using a [YouTube Channel](https://www.youtube.com/channel/UCPz4aTIVHekHXT
 - [Tools](https://github.com/MIMBCD-UI/meta/wiki/Tools)
 
 - [User Research](https://github.com/MIMBCD-UI/meta/wiki/User-Research)
-
-- [Video Channel](https://github.com/MIMBCD-UI/meta/wiki/Channels)
 
 ## Tags
 
