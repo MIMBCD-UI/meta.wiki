@@ -6,6 +6,8 @@ For each [prototype](https://github.com/MIMBCD-UI/meta/wiki/Prototypes), we foll
 
 - [Appendix](https://github.com/MIMBCD-UI/meta/wiki/Appendix)
 
+- [Channels](https://github.com/MIMBCD-UI/meta/wiki/Channels)
+
 - [Datasets](https://github.com/MIMBCD-UI/meta/wiki/Datasets)
 
 - [Essentials](https://github.com/MIMBCD-UI/meta/wiki/Essentials)
@@ -39,8 +41,6 @@ For each [prototype](https://github.com/MIMBCD-UI/meta/wiki/Prototypes), we foll
   - [Tracking Users](https://github.com/MIMBCD-UI/meta/wiki/User-Research#tracking-users-)
 
   - [User Test Evaluations](https://github.com/MIMBCD-UI/meta/wiki/User-Research#user-test-evaluations-)
-
-- [Video Channel](https://github.com/MIMBCD-UI/meta/wiki/Video-Channel)
 
 # Methodology [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
