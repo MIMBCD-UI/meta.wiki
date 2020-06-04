@@ -410,15 +410,9 @@ List of User Test Evaluations resources:
 
 - [[SMMM] Q3: User Characterization Form](https://docs.google.com/forms/d/e/1FAIpQLSdlBqmAMcI0khoPpFQyPBrt7utr8ADJrVjA_azcwp2EZDIPjw/viewform?usp=sf_link)
 
-## Test 8: Explainability & Co-Variables List (CHI2021) [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
+## Test 8: Demographic & Domain Study [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
-- [Tobii Eye Tracker 4C Naïve Solution](https://github.com/mida-project/eye-tracker-naive)
-
-- [NASA-TLX Survey](https://github.com/MIMBCD-UI/nasa-tlx)
-
-- [SUS Survey](https://github.com/MIMBCD-UI/sus)
-
-- [DOTS Survey](https://github.com/mida-project/dots)
+- [Testing Guide](https://github.com/mida-project/testing-guide-breast/tree/master/samples/test_8)
 
 ## Test 9 (Pre-Master Thesis) [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
@@ -429,12 +423,6 @@ List of User Test Evaluations resources:
 - [Extended Abstract: Breast Cancer Multimodality Scalable Interactions](https://github.com/MIMBCD-UI/ScalableInteractions/tree/master/extended_abstract)
 
 - [Temporal Comparison Dataset: Syntectic & Curated Cases](https://github.com/MIMBCD-UI/dataset-tc/tree/master/syntectic/curated)
-
-- [Breast DICOM Images: UTA9 Anonymized Unzipped Cases](https://github.com/MIMBCD-UI/dicom-images-breast/tree/master/user-tests/test_9)
-
-- [MIMBCD-UI Breast Screening Prototype](https://github.com/MIMBCD-UI/prototype-breast-screening) ([v1.3.0-beta](https://github.com/MIMBCD-UI/prototype-breast-screening/releases/tag/v1.3.0-beta))
-
-- [Scalable Interactions Prototype](https://github.com/MIMBCD-UI/prototype-scalable-interactions)
 
 - [Tobii Eye Tracker 4C Naïve Solution](https://github.com/mida-project/eye-tracker-naive)
 
