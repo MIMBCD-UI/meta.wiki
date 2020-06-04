@@ -10,6 +10,8 @@ In this page, it is intended to be used as a reference for the concepts of the p
 
 - [Appendix](https://github.com/MIMBCD-UI/meta/wiki/Appendix)
 
+- [Channels](https://github.com/MIMBCD-UI/meta/wiki/Channels)
+
 - [Datasets](https://github.com/MIMBCD-UI/meta/wiki/Datasets)
 
 - [Essentials](https://github.com/MIMBCD-UI/meta/wiki/Essentials)
@@ -27,8 +29,6 @@ In this page, it is intended to be used as a reference for the concepts of the p
 - [Tools](https://github.com/MIMBCD-UI/meta/wiki/Tools)
 
 - [User Research](https://github.com/MIMBCD-UI/meta/wiki/User-Research)
-
-- [Video Channel](https://github.com/MIMBCD-UI/meta/wiki/Video-Channel)
 
 # Configurations
 
