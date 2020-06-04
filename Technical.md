@@ -6,6 +6,8 @@ Among our several repositories, we provide instructions for the technical issues
 
 - [Appendix](https://github.com/MIMBCD-UI/meta/wiki/Appendix)
 
+- [Channels](https://github.com/MIMBCD-UI/meta/wiki/Channels)
+
 - [Datasets](https://github.com/MIMBCD-UI/meta/wiki/Datasets)
 
 - [Essentials](https://github.com/MIMBCD-UI/meta/wiki/Essentials)
@@ -23,8 +25,6 @@ Among our several repositories, we provide instructions for the technical issues
 - [Tools](https://github.com/MIMBCD-UI/meta/wiki/Tools)
 
 - [User Research](https://github.com/MIMBCD-UI/meta/wiki/User-Research)
-
-- [Video Channel](https://github.com/MIMBCD-UI/meta/wiki/Video-Channel)
 
 # Dependencies
 
