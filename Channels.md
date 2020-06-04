@@ -24,7 +24,7 @@ We are using a [YouTube Channel](https://www.youtube.com/channel/UCPz4aTIVHekHXT
 
 - [User Research](https://github.com/MIMBCD-UI/meta/wiki/User-Research)
 
-- [Video Channel](https://github.com/MIMBCD-UI/meta/wiki/Video-Channel)
+- [Video Channel](https://github.com/MIMBCD-UI/meta/wiki/Channels)
 
 ## Tags
 
