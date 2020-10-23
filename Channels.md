@@ -28,13 +28,14 @@ We are using a [YouTube Channel](https://www.youtube.com/channel/UCPz4aTIVHekHXT
 
 ## Tags
 
+### Option 1
+
 ```
-breast, screening, mimbcd-ui, mimbcd, mida, mida-project,
-instituto, superior, técnico, ist, ulisboa,
-universidade, de, lisboa, portugal, isr-lisboa, larsys, sipg, isr, inescid,
-inesc-id, m-iti, computer, aided, diagnosis, detection, cad, cadx,
-pacs, picture, archiving, and, communication, system, dicom, medical, imaging,
-healthcare, health, informatics, human, computer, interaction, hci,
-user, centered, centred, design, ucd, bioinformatics, hospital, cancer,
-european, union, dicom
+breast, screening, mimbcd-ui, mimbcd, mida, mida-project, instituto, superior, técnico, ist, ulisboa, universidade, de, lisboa, portugal, isr-lisboa, larsys, sipg, isr, inescid, inesc-id, m-iti, computer, aided, diagnosis, detection, cad, cadx, pacs, picture, archiving, and, communication, system, dicom, medical, imaging, healthcare, health, informatics, human, computer, interaction, hci, user, centered, centred, design, ucd, bioinformatics, hospital, cancer, european, union, dicom
+```
+
+### Option 2
+
+```
+breast,cancer,artificial,intelligence,mammography,ultrasound,magnetic,resonance,medical,imaging,annotation,annotations,healthcare,clinical,decision,making,system,systems,support,framework,data,dataset,datasets,human-computer interation,user-centered design,user research,user,research,human,computer,interaction,centered,design,experience,user experience,user interface,doctoral,clinician,clinicians,physician,physicians,doctor,doctors,computer science,multimodality
 ```
