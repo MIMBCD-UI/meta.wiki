@@ -96,6 +96,8 @@ For the [MIMBCD-UI](https://mimbcd-ui.github.io/) Project we have several Append
 
 - [BreastScreening Segmentation Comparisons: Option 4 (Binary Images)](https://www.lucidchart.com/invitations/accept/73fa948d-4ad7-4fcd-93a4-87f8f2a50488)
 
+- [Radiomics Automatic Lesion Segmentation](https://drive.google.com/file/d/1dXp13YbIycRj6BZgWmGp3beIu-gGZ-Ew/view?usp=sharing) (View)
+
 ## Invention Proposals
 
 - [Annoptation System Toolbar](https://www.lucidchart.com/invitations/accept/c56e3776-64b3-4227-b177-9dd698e68465) (View)
