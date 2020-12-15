@@ -98,6 +98,8 @@ For the [MIMBCD-UI](https://mimbcd-ui.github.io/) Project we have several Append
 
 - [Radiomics Automatic Lesion Segmentation](https://drive.google.com/file/d/1dXp13YbIycRj6BZgWmGp3beIu-gGZ-Ew/view?usp=sharing) (View)
 
+- [THCDIAMID: Thesis Proposal Resumed Problems and Contributions](https://drive.google.com/file/d/1kaCrJ6MIgHKT56dPEQdloZdx1rO95nLk/view?usp=sharing) (View)
+
 ## Invention Proposals
 
 - [Annoptation System Toolbar](https://www.lucidchart.com/invitations/accept/c56e3776-64b3-4227-b177-9dd698e68465) (View)
