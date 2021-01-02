@@ -58,6 +58,8 @@ The following items are part of our list of [Human-Computer Interaction](https:/
 
 - [Rates (BIRADS) Dataset of UTA7](https://github.com/MIMBCD-UI/dataset-uta7-rates)
 
+- [Medical Imaging DICOM Files Dataset of UTA7](https://github.com/MIMBCD-UI/dataset-uta7-dicom)
+
 # List of Tools
 
 The following items are part of our list of tools:
