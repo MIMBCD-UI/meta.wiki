@@ -336,7 +336,7 @@ When reporting results from a user test, we should focus primarily on our findin
 
 List of User Test Evaluations resources:
 
-## Test 1 (ISS2017) [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
+## Test 1 [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
 - [Testing Guide](https://github.com/MIMBCD-UI/testing-guide-brain)
 
@@ -368,7 +368,7 @@ List of User Test Evaluations resources:
 
 - [[Kaggle] UTA4: Single-Modality vs Multi-Modality (Nameless)](https://www.kaggle.com/MIMBCD-UI/uta4-sm-vs-mm-sheets-nameless)
 
-## Test 4: Assistant (CHI2019) [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
+## Test 4: Assistant [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
 - [Testing Guide](https://github.com/mida-project/testing-guide-breast/tree/master/samples/test_4_assistant)
 
@@ -384,7 +384,7 @@ List of User Test Evaluations resources:
 
 - [Co-Variables Multi-Classifier Prototype](https://github.com/mida-project/prototype-multi-classifier)
 
-## Test 7: Multi-Modality vs Assistant (CHI2020) [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
+## Test 7: Multi-Modality vs Assistant [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
 - [Testing Guide](https://github.com/mida-project/testing-guide-breast/tree/master/samples/test_7)
 
