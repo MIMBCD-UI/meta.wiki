@@ -132,7 +132,7 @@ GitHub: https://github.com/MIMBCD-UI/ScalableInteractions
 
 [Master Dissertation](https://fenix.tecnico.ulisboa.pt/disciplinas/DMEICom26/2016-2017/2-semestre) to obtain a [Master Degree](https://tecnico.ulisboa.pt/en/education/courses/masters-programmes/) in [Information Systems and Computer Engineering](https://fenix.tecnico.ulisboa.pt/cursos/meic-a) by the [Department of Computer Science and Engineering](https://fenix.tecnico.ulisboa.pt/departamentos/dei) at [Instituto Superior Técnico](https://tecnico.ulisboa.pt/en/) - [University of Lisbon](https://www.ulisboa.pt/)
 
-[Francisco Maria Calisto](https://www.researchgate.net/profile/Hugo_Lencastre)
+[Francisco Maria Calisto](https://www.researchgate.net/profile/Francisco_Maria_Calisto)
 
 DOI: [10.13140/RG.2.2.15187.02084](https://doi.org/10.13140/RG.2.2.15187.02084)
 
