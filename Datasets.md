@@ -50,6 +50,16 @@ The following items are part of our list of [Human-Computer Interaction](https:/
 
 - [Time-on-Task Dataset of UTA7](https://github.com/MIMBCD-UI/dataset-uta7-time)
 
+- [System Usability Scale (SUS) Dataset of UTA7](https://github.com/MIMBCD-UI/dataset-uta10-sus)
+
+- [NASA Task Load Index (NASA-TLX) Dataset of UTA10](https://github.com/MIMBCD-UI/dataset-uta10-nasa-tlx)
+
+- [Dimensions Of Trust Scale (DOTS) Dataset of UTA10](https://github.com/MIMBCD-UI/dataset-uta10-dots)
+
+- [Time Dataset of UTA10](https://github.com/MIMBCD-UI/dataset-uta10-time)
+
+- [Classification for Hypotheses for the Highlight of the Lesion Dataset of UTA10](https://github.com/MIMBCD-UI/dataset-uta10-time)
+
 # List of Medical Imaging Datasets
 
 The following items are part of our list of [Medical Imaging](https://www.sciencedirect.com/topics/computer-science/medical-imaging) datasets:
@@ -63,6 +73,16 @@ The following items are part of our list of [Medical Imaging](https://www.scienc
 - [Rates (BIRADS) Dataset of UTA7](https://github.com/MIMBCD-UI/dataset-uta7-rates)
 
 - [Medical Imaging DICOM Files Dataset of UTA7](https://github.com/MIMBCD-UI/dataset-uta7-dicom)
+
+- [Rates (BIRADS) Dataset of UTA10](https://github.com/MIMBCD-UI/dataset-uta10-rates)
+
+- [Medical Imaging DICOM Files Dataset of UTA10](https://github.com/MIMBCD-UI/dataset-uta10-dicom)
+
+- [Annotations Dataset of UTA10](https://github.com/MIMBCD-UI/dataset-uta10-annotations)
+
+- [Messages Dataset of UTA10](https://github.com/MIMBCD-UI/dataset-uta10-messages)
+
+- [Patients Classification Dataset of UTA10](https://github.com/MIMBCD-UI/dataset-uta10-classifications)
 
 # List of Tools
 
