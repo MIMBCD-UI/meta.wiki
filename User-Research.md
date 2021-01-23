@@ -188,6 +188,8 @@ A radiologist is viewing the screening MG, US, and MRI images. A potential abnor
 
 Our **Personas** are fictional clinical characters, which we create based upon our research to represent the different user types that might similarly use our system. For the presented information, we follow the article titled as "*[Personas – A Simple Introduction](https://www.interaction-design.org/literature/article/personas-why-and-how-you-should-use-them)*" from [Interaction Design Foundation](https://www.interaction-design.org). However, two other scientific publications were also important to perform this **Personas** idea. One paper titled as "*[Developing Mobile Clinical Decision Support for Nursing Home Staff Assessment of Urinary Tract Infection using Goal-Directed Design](https://www.ncbi.nlm.nih.gov/pubmed/28636060)*", from Jones et al. who describe and applied **Personas** to their work.
 
+***
+
 #### Persona A [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
 <img src="https://github.com/MIMBCD-UI/meta/blob/master/images/Personas/Persona1.png" width="25%" align="left" />
