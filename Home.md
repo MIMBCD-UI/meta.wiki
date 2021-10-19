@@ -52,7 +52,35 @@ A significant number of technologies under development and in prototype or clini
 
 ### What is the state of progress in developing the solution?
 
-Our solution is being used in more than nine public and private health institutions [1] in Portugal. We are currently scaling our services and solutions outside Portugal, where we already have the collaboration of more than 300 international physicians. From our networking of physicians, many belong to excellent radiology associations and institutions, such as the American College of Radiology (ACR) with collaboration with this project. Within the ACR (among other institutions), we will be able to further validate and promote our solution. Nevertheless, we already have an invention [2] registered as a national patent, with the number 116801 and reference DP/01/2021/74923, as well as, registered internationally, as the number PCT/PT2021/050029.
+Our solution is being used in more than nine public and private health institutions [1] in Portugal. We are currently scaling our services and solutions outside Portugal, where we already have the collaboration of more than 300 international physicians. From our networking of physicians, many belong to excellent radiology associations and institutions, such as the [American College of Radiology (ACR)](https://www.acr.org/) with collaboration with this project. Within the [ACR](https://www.acr.org/) (among other institutions), we will be able to further validate and promote our solution. Nevertheless, we already have an invention [2] registered as a national patent, with the number 116801 and reference DP/01/2021/74923, as well as, registered internationally, as the number PCT/PT2021/050029.
+
+### Potential in terms of partnerships with the industry?
+
+As already mentioned, we are scaling our services and solutions outside Portugal, where we already have the collaboration of more than 300 international doctors. Of these physicians, many belong to excellent radiology associations and institutions, such as the [ACR](https://www.acr.org/). Within the [ACR](https://www.acr.org/) (among other institutions), we will be able to further validate and promote our solution.
+
+## Scope
+
+An approach of using AI to simulate clinical trials before human trials have also been seen, leaving plenty of scope available for what AI can create. From medical recommendations and lesion detection, to experimental clinical trials, the scope of this technology is rapidly expanding.
+
+### What impact your project could have in the area of ​​Health?
+
+Our AI system has been shown to reduce errors in human observation, as well as being as good as expert radiologists in the process of detecting cancer. The solution represents a breakthrough in early detection of breast cancer. Thus, saving many lives or reducing costs for the patient by developing an AI system able to identify cancers with a degree of precision similar to radiologists. Specifically, AI can lead clinicians to reduce the number of False-Positives and False-Negatives.
+
+## Intellectual Property
+
+As the influence and value of this technology grows, so too does the importance of developing effective patent strategies for AI inventions. In this project, we need to address the key questions faced by us in this space of intellectual property. Moreover, we need to undrstand the best strategies and considerations for protecting AI-implemented inventions for healthcare products and services.
+
+### Current State and Future Perspectives
+
+At the moment, we have a registered patent at national and international level. However, this only represents a tiny slice of the potential inventions in our laboratory. For now, we will be present at the next edition of Lab2Market organized by the [Technology Transfer Area](https://tt.tecnico.ulisboa.pt/en/) at [​​Instituto Superior Técnico](https://tecnico.ulisboa.pt). Our aim is to develop and register more patents, as well as further to create an organization that promotes services and products aimed at these solutions.
+
+## Evidence
+
+Getting real-world evidence concerning AI to be paid for, we need data that shows our solution is making a difference. Hence, our project provides evidence from our findings [1] to support the argument that AI can improve the medical imaging workflow.
+
+### What evidence do we have regarding the search for our solution?
+
+Every year, about 30% to 50% of diagnosed cases result in False Positives [2]. The vast majority of these numbers are translated into biopsies resulting in an enormous cost to the national health system, as well as physically and psychologically harming the patient. Other than that, about 8% to 10% of diagnosed cases are False-Negatives, which often cause the patient's death. To improve both False Positives and False Negatives, we are able to reduce costs and improve doctors' lives [1], bringing better healthcare to patients. Further, [AI will become a $2 billion industry worldwide](http://signifyresearch.net/medical-imaging/ai-medical-imaging-top-2-billion-202326). Making it essential to have a solution, as proposed in this invention.
 
 # References
 
