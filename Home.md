@@ -72,7 +72,7 @@ As the influence and value of this technology grows, so too does the importance 
 
 ### Current State and Future Perspectives
 
-At the moment, we have a registered patent at national and international level. However, this only represents a tiny slice of the potential inventions in our laboratory. For now, we will be present at the next edition of Lab2Market organized by the [Technology Transfer Area](https://tt.tecnico.ulisboa.pt/en/) at [​​Instituto Superior Técnico](https://tecnico.ulisboa.pt). Our aim is to develop and register more patents, as well as further to create an organization that promotes services and products aimed at these solutions.
+At the moment, we have a registered patent at national and international level. However, this only represents a tiny slice of the potential inventions in our laboratory. For now, we will be present at the next edition of [Lab2Market](https://tt.tecnico.ulisboa.pt/en/innovators/lab2markettecnico/) organized by the [Technology Transfer Area](https://tt.tecnico.ulisboa.pt/en/) at [​​Instituto Superior Técnico](https://tecnico.ulisboa.pt). Our aim is to develop and register more patents, as well as further to create an organization that promotes services and products aimed at these solutions.
 
 ## Evidence
 
