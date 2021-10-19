@@ -84,7 +84,7 @@ Currently, our research work follows a TRL6, meaning that the system prototype w
 
 ### What has been accomplished in developing our solution so far?
 
-By using the [Innovation Maturity Level (IML)](https://www.cimit.org/about), defined by [CIMIT](https://www.cimit.org/), will be applied as a matrix system to measure the maturity of four domains: Technology, Regulatory, Marketing/Business, and Clinical. Curently, we have fully completed the invention cycle and are dealing with translation. For the translation cylce, we already surpassed the IML 5 (Proof of Value), as we already studied and demonstrated the potential of the solution to work and create value for all stakeholders. Now, we are resolving the IML 6 (Initial Clinical Trials), as we surpassing the regulated production of the prototypes and collection of clinical, as well as economic data.
+By using the [Innovation Maturity Level (IML)](https://www.cimit.org/about), defined by [CIMIT](https://www.cimit.org/), will be applied as a matrix system to measure the maturity of four domains: Technology, Regulatory, Marketing/Business, and Clinical. Currently, we have fully completed the invention cycle and are dealing with translation. For the translation cycle, we already surpassed the IML 5 (Proof of Value), as we already studied and demonstrated the potential of the solution to work and create value for all stakeholders. Now, we are resolving the IML 6 (Initial Clinical Trials), as we are surpassing the regulated production of the prototypes and collection of clinical, as well as economic data.
 
 ### Current State and Future Perspectives
 
