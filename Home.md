@@ -70,6 +70,10 @@ Our AI system has been shown to reduce errors in human observation, as well as b
 
 As the influence and value of this technology grows, so too does the importance of developing effective patent strategies for AI inventions. In this project, we need to address the key questions faced by us in this space of intellectual property. Moreover, we need to undrstand the best strategies and considerations for protecting AI-implemented inventions for healthcare products and services.
 
+###  What is the Maturity level of product/solution that you are validating?
+
+Currently, our research work follows a TRL6, meaning that the system prototype was already demonstrated in a relevant environment. In fact, we already studied our solution with 45 clinicians recruited on a volunteer basis from nine clinical institutions in Portugal.
+
 ### Current State and Future Perspectives
 
 At the moment, we have a registered patent at national and international level. However, this only represents a tiny slice of the potential inventions in our laboratory. For now, we will be present at the next edition of [Lab2Market](https://tt.tecnico.ulisboa.pt/en/innovators/lab2markettecnico/) organized by the [Technology Transfer Area](https://tt.tecnico.ulisboa.pt/en/) at [​​Instituto Superior Técnico](https://tecnico.ulisboa.pt). Our aim is to develop and register more patents, as well as further to create an organization that promotes services and products aimed at these solutions.
