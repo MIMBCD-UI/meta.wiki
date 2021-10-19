@@ -46,9 +46,13 @@ Our goal is to provide AI solutions for radiology. We bring radiology experts an
 
 The aim of this project is to develop a system supported by intelligent agents for diagnosing medical images in the field of breast cancer. To address the effects of lack of clarity in AI results, we provide a service where our intelligent agents are applied to the breast cancer domain at different levels of medical expertise and multiple clinical workflows. Despite the promise of assisting clinicians in the decision-making process, there are two initial challenges that our services aim to address: (i) the lack of available and cured medical data to be consumed by AI algorithms; and (ii) the fact that medical professionals often find it difficult to understand how an AI system turns its outcome into a final medical decision. The goal is to develop a disruptive platform with the introduction of various AI techniques using an intelligent agent to communicate with the various physicians in an interpretable way. Specifically, focusing on how the multimodality and assistance of an AI model can add value to the medical workflow.
 
+### What is our solution?
+
+In our solution, we need to consider several factors when making decisions about how to add AI to medical practice. For instance, bias is a familiar concept for clinicians, who are already trained to practice evidence-based medicine. Our solution was designed concerning the interaction of clinicians and AI in a real-world setting. Hence, we provide several explainability techniques supported by summarizing the reasons of the AI behavior, gaining the user's trust, or producing insights about the decision-making causes. These explainability techniques were verified at top scientific publications, where evidence of effectiveness and efficiency was demonstrated. A key factor to our solution is pairing control functionalities across the AI outputs with several visual explainability techniques that empower the clinicians' choice and sense of control.
+
 ### Why is our solution unique and novel or better than the existing solutions?
 
-In our solution, we need to consider several factors when making decisions about how to add AI to medical practice. For instance, bias is a familiar concept for clinicians, who are already trained to practice evidence-based medicine. Our solution was designed concerning the interaction of clinicians and AI in a real-world setting. Hence, we provide several explainability techniques supported by summarizing the reasons of the AI behavior, gaining the user's trust, or producing insights about the decision-making causes. Our explanibility techniques were verified at top scientific publications, where evidence of effectivess and efficiency was demonstrated. A key factor to our solution is pairing control functionalities across the AI outputs with several visual explainability techniques that empower the clinicians' choice and sense of control.
+With this solution, clinicians reduced by 32% the medical error. Specifically, the developed solution provides a decrease of 31% for False-Positives and a decrease of 1% for False-Negatives. Moreover, this solution is reducing by 34.93\% the time of clinicians to fully diagnose a patient. Due to these results, we are providing evidence of an immense reduction of healthcare costs for governments and private institutions.
 
 ## Development Stage
 
@@ -77,6 +81,10 @@ As the influence and value of this technology grows, so too does the importance 
 ###  What is the Maturity level of product/solution that you are validating?
 
 Currently, our research work follows a TRL6, meaning that the system prototype was already demonstrated in a relevant environment. In fact, we already studied our solution with 45 clinicians recruited on a volunteer basis from nine clinical institutions in Portugal.
+
+### What has been accomplished in developing our solution so far?
+
+By using the [Innovation Maturity Level (IML)](https://www.cimit.org/about), defined by [CIMIT](https://www.cimit.org/), will be applied as a matrix system to measure the maturity of four domains: Technology, Regulatory, Marketing/Business, and Clinical. Curently, we have fully completed the invention cycle and are dealing with translation. For the translation cylce, we already surpassed the IML 5 (Proof of Value), as we already studied and demonstrated the potential of the solution to work and create value for all stakeholders. Now, we are resolving the IML 6 (Initial Clinical Trials), as we surpassing the regulated production of the prototypes and collection of clinical, as well as economic data.
 
 ### Current State and Future Perspectives
 
