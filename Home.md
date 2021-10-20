@@ -56,11 +56,11 @@ With this solution, clinicians reduced by 32% the medical error. Specifically, t
 
 ## Development Stage
 
-A significant number of technologies under development and in prototype or clinical trials, suggest that AI-powered diagnostic departments will feature in many future clinical institutions [2]. Diagnostic institutions are leveraging pattern recognition and DL to reduce diagnosis turnabout time, and improve pathology workflow accuracy and efficiency of the diagnostic.
+A significant number of technologies under development and in prototype or clinical trials, suggest that AI-powered diagnostic departments will feature in many future clinical institutions [2]. Diagnostic institutions are leveraging pattern recognition and DL to reduce diagnosis turnabout time [4], and improve pathology workflow accuracy and efficiency of the diagnostic.
 
 ### What is the state of progress in developing the solution?
 
-Our solution is being used in more than nine public and private health institutions [1] in Portugal. We are currently scaling our services and solutions outside Portugal, where we already have the collaboration of more than 300 international physicians. From our networking of physicians, many belong to excellent radiology associations and institutions, such as the [American College of Radiology (ACR)](https://www.acr.org/) with collaboration with this project. Within the [ACR](https://www.acr.org/) (among other institutions), we will be able to further validate and promote our solution. Nevertheless, we already have an invention [2] registered as a national patent, with the number 116801 and reference DP/01/2021/74923, as well as, registered internationally, as the number PCT/PT2021/050029.
+Our solution is being used in more than nine public and private health institutions [1] in Portugal. We are currently scaling our services and solutions outside Portugal, where we already have the collaboration of more than 300 international physicians. From our networking of physicians, many belong to excellent radiology associations and institutions, such as the [American College of Radiology (ACR)](https://www.acr.org/) with collaboration with this project. Within the [ACR](https://www.acr.org/) (among other institutions), we will be able to further validate and promote our solution. Nevertheless, we already have an invention [2, 3] registered as a national patent, with the number 116801 and reference DP/01/2021/74923, as well as, registered internationally, as the number PCT/PT2021/050029.
 
 ### Potential in terms of partnerships with the industry?
 
@@ -70,7 +70,7 @@ As already mentioned, we are scaling our services and solutions outside Portugal
 
 An approach of using AI to simulate clinical trials before human trials have also been seen, leaving plenty of scope available for what AI can create. From medical recommendations and lesion detection, to experimental clinical trials, the scope of this technology is rapidly expanding.
 
-### What impact your project could have in the area of ​​Health?
+### What impact our project could have in the area of ​​Health?
 
 Our AI system has been shown to reduce errors in human observation, as well as being as good as expert radiologists in the process of detecting cancer. The solution represents a breakthrough in early detection of breast cancer. Thus, saving many lives or reducing costs for the patient by developing an AI system able to identify cancers with a degree of precision similar to radiologists. Specifically, AI can lead clinicians to reduce the number of False-Positives and False-Negatives.
 
@@ -78,7 +78,7 @@ Our AI system has been shown to reduce errors in human observation, as well as b
 
 As the influence and value of this technology grows, so too does the importance of developing effective patent strategies for AI inventions. In this project, we need to address the key questions faced by us in this space of intellectual property. Moreover, we need to undrstand the best strategies and considerations for protecting AI-implemented inventions for healthcare products and services.
 
-###  What is the Maturity level of product/solution that you are validating?
+###  What is the Maturity level of product/solution that we are validating?
 
 Currently, our research work follows a TRL6, meaning that the system prototype was already demonstrated in a relevant environment. In fact, we already studied our solution with 45 clinicians recruited on a volunteer basis from nine clinical institutions in Portugal.
 
@@ -104,4 +104,6 @@ Every year, about 30% to 50% of diagnosed cases result in False Positives [2]. T
 
 [2] Calisto, F. M. (2020). Breast Cancer Medical Imaging Multimodality Lesion Contours Annotating Method. Instituto Superior Técnico. https://doi.org/10.13140/RG.2.2.14792.55049
 
-[3] Francisco Maria Calisto, Carlos Santiago, Nuno Nunes, Jacinto C. Nascimento, Introduction of human-centric AI assistant to aid radiologists for multimodal breast image classification, International Journal of Human-Computer Studies, Volume 150, 2021, 102607, ISSN 1071-5819, https://doi.org/10.1016/j.ijhcs.2021.102607
+[3] Francisco Maria Calisto, Nuno Nunes, and Jacinto C. Nascimento. 2020. BreastScreening: On the Use of Multi-Modality in Medical Imaging Diagnosis. In Proceedings of the International Conference on Advanced Visual Interfaces (AVI '20). Association for Computing Machinery, New York, NY, USA, Article 49, 1–5. DOI:https://doi.org/10.1145/3399715.3399744
+
+[4] Francisco M. Calisto, Alfredo Ferreira, Jacinto C. Nascimento, and Daniel Gonçalves. 2017. Towards Touch-Based Medical Image Diagnosis Annotation. In Proceedings of the 2017 ACM International Conference on Interactive Surfaces and Spaces (ISS '17). Association for Computing Machinery, New York, NY, USA, 390–395. DOI:https://doi.org/10.1145/3132272.3134111
