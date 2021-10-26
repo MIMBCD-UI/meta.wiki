@@ -406,6 +406,8 @@ List of User Test Evaluations resources:
 
 - [Testing Guide](https://github.com/mida-project/testing-guide-breast/tree/master/samples/test_8)
 
+- [[Trello] UTA8: Focus Group (Affinity Diagram)](https://trello.com/b/ZN6TMh9e/uta8-focus-group-affinity-diagram)
+
 ## Test 9 (Pre-Master Thesis) [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
 - [Master Project: Breast Cancer Multimodality Scalable Interactions](https://github.com/MIMBCD-UI/ScalableInteractions/tree/master/master_project)
@@ -420,6 +422,8 @@ List of User Test Evaluations resources:
 
 - [SUS Survey](https://github.com/MIMBCD-UI/sus)
 
+- [[Trello] UTA9: Focus Group (Affinity Diagram)](https://trello.com/b/IX3hQ0Si/uta9-focus-group-affinity-diagram)
+
 ## Test 10 (Pre-Master Thesis) [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
 - [Tobii Eye Tracker 4C Naïve Solution](https://github.com/mida-project/eye-tracker-naive)
@@ -429,3 +433,9 @@ List of User Test Evaluations resources:
 - [SUS Survey](https://github.com/MIMBCD-UI/sus)
 
 - [DOTS Survey](https://github.com/mida-project/dots)
+
+- [[Trello] UTA10: Focus Group (Affinity Diagram)](https://trello.com/b/K5ZTBLnk/uta10-focus-group-affinity-diagram)
+
+## Test 11 (Pre-Master Thesis) [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
+
+- [[Trello] UTA11: Focus Group (Affinity Diagram)](https://trello.com/b/DAJyAdBg/uta11-focus-group-affinity-diagram)
