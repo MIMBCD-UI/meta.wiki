@@ -260,6 +260,8 @@ Our **Personas** are fictional clinical characters, which we create based upon o
 
 **Skills:** Intern in Medical Radiology learning with Seniors regarding patients affected by, or at risk of, breast cancer.
 
+<br/>
+
 ## User Stories [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
 Our **User Stories** are short statements that identify the user, as well as their needs and goals. It determines *who are the users*, *what they need* and *why they need it*. There is usually one **User Story** per each **Persona**. As we above present, there are multiple **Personas**.
