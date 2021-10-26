@@ -190,6 +190,8 @@ Our **Personas** are fictional clinical characters, which we create based upon o
 
 ***
 
+<br/>
+
 #### Persona A [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
 <img src="https://github.com/MIMBCD-UI/meta/blob/master/images/Personas/Persona1.png" width="25%" align="left" />
@@ -203,6 +205,8 @@ Our **Personas** are fictional clinical characters, which we create based upon o
 **Aptitudes:** From the Department of Radiology oh Hospital Central (Public) in Sintra. He also works at a regional Clinic (Private) in Cascais.
 
 **Skills:** Intern in Medical Radiology learning with Seniors regarding patients affected by, or at risk of, breast cancer.
+
+<br/>
 
 #### Persona B [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
@@ -218,6 +222,8 @@ Our **Personas** are fictional clinical characters, which we create based upon o
 
 **Skills:** Intern in Medical Radiology learning with Seniors regarding patients affected by, or at risk of, breast cancer.
 
+<br/>
+
 #### Persona C [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
 <img src="https://github.com/MIMBCD-UI/meta/blob/master/images/Personas/Persona3.png" width="25%" align="left" />
@@ -231,6 +237,8 @@ Our **Personas** are fictional clinical characters, which we create based upon o
 **Aptitudes:** From the Department of Radiology oh Hospital Central (Public) in Sintra. He also works at a regional Clinic (Private) in Cascais.
 
 **Skills:** Intern in Medical Radiology learning with Seniors regarding patients affected by, or at risk of, breast cancer.
+
+<br/>
 
 #### Persona D [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
@@ -246,6 +254,8 @@ Our **Personas** are fictional clinical characters, which we create based upon o
 
 **Skills:** Intern in Medical Radiology learning with Seniors regarding patients affected by, or at risk of, breast cancer.
 
+<br/>
+
 #### Persona E [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
 <img src="https://github.com/MIMBCD-UI/meta/blob/master/images/Personas/Persona5.png" width="25%" align="left" />
@@ -259,6 +269,8 @@ Our **Personas** are fictional clinical characters, which we create based upon o
 **Aptitudes:** From the Department of Radiology oh Hospital Central (Public) in Sintra. He also works at a regional Clinic (Private) in Cascais.
 
 **Skills:** Intern in Medical Radiology learning with Seniors regarding patients affected by, or at risk of, breast cancer.
+
+<br/>
 
 <br/>
 
