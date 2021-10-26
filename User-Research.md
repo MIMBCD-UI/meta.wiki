@@ -386,7 +386,7 @@ List of User Test Evaluations resources:
 
 - [Co-Variables Multi-Classifier Prototype](https://github.com/mida-project/prototype-multi-classifier)
 
-## Test 7: Multi-Modality vs Assistant [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
+## Test 7: Multi-Modality *vs* Assistant [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
 - [Testing Guide](https://github.com/mida-project/testing-guide-breast/tree/master/samples/test_7)
 
@@ -424,7 +424,7 @@ List of User Test Evaluations resources:
 
 - [[Trello] UTA9: Focus Group (Affinity Diagram)](https://trello.com/b/IX3hQ0Si/uta9-focus-group-affinity-diagram)
 
-## Test 10 (Pre-Master Thesis) [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
+## Test 10: Lesion Bounding Boxes *vs* Real Lesion Contours (Pre-Master Thesis) [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
 - [Tobii Eye Tracker 4C Naïve Solution](https://github.com/mida-project/eye-tracker-naive)
 
@@ -436,6 +436,10 @@ List of User Test Evaluations resources:
 
 - [[Trello] UTA10: Focus Group (Affinity Diagram)](https://trello.com/b/K5ZTBLnk/uta10-focus-group-affinity-diagram)
 
-## Test 11 (Pre-Master Thesis) [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
+- [Lesion Bounding Boxes (BBs) Prototype](https://github.com/MIMBCD-UI/prototype-lesion-bbs)
+
+- [Real Lesion Contours (RLC) Prototype](https://github.com/MIMBCD-UI/prototype-rlc)
+
+## Test 11: Assertiveness-based Assistant (Pre-Master Thesis) [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
 - [[Trello] UTA11: Focus Group (Affinity Diagram)](https://trello.com/b/DAJyAdBg/uta11-focus-group-affinity-diagram)
