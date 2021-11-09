@@ -42,9 +42,13 @@ In short, [Medical Imaging (MI)](https://en.wikipedia.org/wiki/Medical_imaging) 
 
 For the project purpose, we are using both [CornerstoneJS](https://cornerstonejs.org/) and [Orthanc](https://www.orthanc-server.com/) to support our MI interactions. On one hand, [CornerstoneJS](https://cornerstonejs.org/) provides an easy way to build interactive MI web applications. On the other hand, [Orthanc](https://www.orthanc-server.com/) in an *Open Source*, lightweight DICOM server for MI technologies.
 
+#### Who are our competitors?
+
+Several competitors are listed by the [Food and Drug Administration (FDA)](https://www.fda.gov/) page, namely "[Artificial Intelligence and Machine Learning (AI/ML)-Enabled Medical Devices](https://www.fda.gov/medical-devices/software-medical-device-samd/artificial-intelligence-and-machine-learning-aiml-enabled-medical-devices)", where a full list of AI/ML devices can be found [here](https://www.fda.gov/medical-devices/software-medical-device-samd/artificial-intelligence-and-machine-learning-aiml-enabled-medical-devices). The [FDA](https://www.fda.gov/) is a U.S.A. organization responsible for protecting the public health by ensuring the safety, efficacy, and security of human and veterinary drugs, biological products, and medical devices; and by ensuring the safety of our nation's food supply, cosmetics, and products that emit radiation.
+
 ## Platform
 
-Our platform is assembled by a set of tools. Some tools are complex for nature and may bring some questions together. Those questions should be answered and, therefore, we will answer them here regarding the platform related topics.
+Our platform is assembled by a set of tools. Some tools are complex by nature and may bring some questions together. Those questions should be answered and, therefore, we will answer them here regarding the platform related topics.
 
 #### How to save information from Freehand ROI drawing annotations to a file?
 
