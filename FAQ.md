@@ -56,7 +56,7 @@ List of potential partners:
 
 - [TeraRecon](https://www.terarecon.com/news/envoyai-made-available-to-over-200-uk-healthcare-locations)
 
-#### Why is this project a potential business?
+#### Why is this project a viable business?
 
 In medical imaging, the growth of the market will be driven primarily by increasing demand for cost-effective solutions. The value of the medical imaging sector is [expected to swell to $21.14 billion by 2027](https://www.mpo-mag.com/contents/view_breaking-news/2021-02-10/refurbished-medical-imaging-equipment-market-to-be-worth-2114-billion-by-2027/), according to data from [Polaris Market Research](http://www.polarismarketresearch.com/).
 
