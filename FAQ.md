@@ -46,6 +46,20 @@ For the project purpose, we are using both [CornerstoneJS](https://cornerstonejs
 
 Several competitors are listed by the [Food and Drug Administration (FDA)](https://www.fda.gov/) page, namely "[Artificial Intelligence and Machine Learning (AI/ML)-Enabled Medical Devices](https://www.fda.gov/medical-devices/software-medical-device-samd/artificial-intelligence-and-machine-learning-aiml-enabled-medical-devices)", where a full list of AI/ML devices can be found [here](https://www.fda.gov/medical-devices/software-medical-device-samd/artificial-intelligence-and-machine-learning-aiml-enabled-medical-devices). The [FDA](https://www.fda.gov/) is a U.S.A. organization responsible for protecting the public health by ensuring the safety, efficacy, and security of human and veterinary drugs, biological products, and medical devices; and by ensuring the safety of our nation's food supply, cosmetics, and products that emit radiation.
 
+#### Who are our potential partners?
+
+List of potential partners:
+
+- [Beacon International](https://www.beaconequip.com/)
+
+- [Aiforia](https://www.aiforia.com/)
+
+- [TeraRecon](https://www.terarecon.com/news/envoyai-made-available-to-over-200-uk-healthcare-locations)
+
+#### Why is this project a potential business?
+
+In medical imaging, the growth of the market will be driven primarily by increasing demand for cost-effective solutions. The value of the medical imaging sector is [expected to swell to $21.14 billion by 2027](https://www.mpo-mag.com/contents/view_breaking-news/2021-02-10/refurbished-medical-imaging-equipment-market-to-be-worth-2114-billion-by-2027/), according to data from [Polaris Market Research](http://www.polarismarketresearch.com/).
+
 ## Platform
 
 Our platform is assembled by a set of tools. Some tools are complex by nature and may bring some questions together. Those questions should be answered and, therefore, we will answer them here regarding the platform related topics.
