@@ -107,3 +107,69 @@ Or in a single and horizontal format:
 ```
 <ref>{{cite conference | url = https://dl.acm.org/citation.cfm?id=3134111 | title = Towards Touch-Based Medical Image Diagnosis Annotation | last1 = Calisto | first1 = Francisco Maria | last2 = Ferreira | first2 = Alfredo | last3 = C. Nascimento | first3 = Jacinto | last4 = Gonçalves | first4 = Daniel | date = 17 October 2017 | publisher = ACM | pages = 390-395 | location = Brighton, United Kingdom | conference = ISS '17 Proceedings of the 2017 ACM International Conference on Interactive Surfaces and Spaces | isbn = 978-1-4503-4691-7 | doi = 10.1145/3132272.3134111 }}</ref>
 ```
+
+# Companies
+
+#### Where should I apply after finishing my studies?
+
+##### List of Companies
+
+Also, here:
+
+https://www.medicalstartups.org/top/radiology/
+
+- [Google Research](https://research.google)
+
+- [Microsoft Research](https://www.microsoft.com/en-us/research/) [ [Project InnerEye](https://www.microsoft.com/en-us/research/project/medical-image-analysis/) | [Health Intelligence](https://www.microsoft.com/en-us/research/theme/health-intelligence/) ]
+
+- [Radical Imaging LLC](https://radicalimaging.com/) [ [LinkedIn](https://www.linkedin.com/company/radical-imaging/) ]
+
+- [Osimis](https://www.osimis.io) [ [LinkedIn](https://www.linkedin.com/company/osimis/) ]
+
+- [Viz.ai](https://www.viz.ai/) [ [LinkedIn](https://www.linkedin.com/company/viz.ai/) ]
+
+- [Zebra-Med](https://www.zebra-med.com/) [ [LinkedIn](https://www.linkedin.com/company/zebra-medical-vision-ltd/) ]
+
+- [NucleusHealth](https://nucleushealth.io/) [ [LinkedIn](https://www.linkedin.com/company/nucleushealth/) ]
+
+- [Fruto Studio](https://frutostudio.co.uk/) [ [LinkedIn](https://www.linkedin.com/company/frutostudio/) ]
+
+- [Sectra](https://sectra.com/) [ [LinkedIn](https://www.linkedin.com/company/sectra/) ]
+
+- [MONAI](https://monai.io)
+
+- [Advantis Medical Imaging](https://advantis.io/) [ [LinkedIn](https://www.linkedin.com/company/advantis-medical-imaging/) ]
+
+- [icometrix](https://icometrix.com/) [ [LinkedIn](https://www.linkedin.com/company/icometrix/) ]
+
+- [Rology](https://rology.health/) [ [LinkedIn](https://www.linkedin.com/company/rology/) ]
+
+- [Collective Minds Radiology](https://www.cmrad.com/) [ [LinkedIn](https://www.linkedin.com/company/cmrad/) ]
+
+- [Kheiron](https://www.kheironmed.com/) [ [LinkedIn](https://www.linkedin.com/company/kheironmedical/) ]
+
+- [MedSeg](https://www.medseg.ai/) [ [LinkedIn](https://www.linkedin.com/company/medicalsegmentation) ]
+
+- [GE Healthcare](https://www.gehealthcare.com/)
+
+- [Lunit](https://www.lunit.io) [ [LinkedIn](https://www.linkedin.com/company/lunit-inc-/) ]
+
+- [Biospiel](https://biospiel.com/) [ [LinkedIn](https://www.linkedin.com/company/biospiel/) ]
+
+- [Therapixel](https://www.therapixel.com/) [ [LinkedIn](https://www.linkedin.com/company/therapixel/) ]
+
+- [INOBITEC](https://inobitec.com)
+
+###### Scotland
+
+- [Canon Medical Research Europe](https://research.eu.medical.canon/) [ [LinkedIn](https://www.linkedin.com/company/canon-medical-research-europe-ltd/) | [Recruitment](https://www.cloudonlinerecruitment.co.uk/CanonMedicalEdinburgh/Vacancy.aspx?MenuID=6Dqy3cKIDOg=) ]
+
+- [Toshiba Medical Visualization Systems](http://www.tmvse.com/) [ [LinkedIn](https://www.linkedin.com/company/toshiba-medical-visualization-systems-europe-ltd/) ]
+
+- [DYSIS Medical](https://dysismedical.com/) [ [LinkedIn](https://www.linkedin.com/company/dysis-medical-ltd-/) ]
+
+- [Optos](https://www.optos.com/) [ [LinkedIn](https://www.linkedin.com/company/optos/) ]
+
+- [Blackford Analysis](https://www.blackfordanalysis.com/) [ [LinkedIn](https://www.linkedin.com/company/blackford-analysis-ltd/) ]
+
+- [Holoxica Limited](https://www.holoxica.com/) [ [LinkedIn](https://www.linkedin.com/company/holoxica/) ]
