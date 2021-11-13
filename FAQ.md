@@ -114,7 +114,7 @@ Companies can support academia research by helping to introduce meaningful innov
 
 #### Where should I apply after finishing my studies?
 
-Completing your research studies may be a great thing you have achieved in your path. It is so all-encompassing. Indeed, you might find yourself wrestling with one surprising question when you are finally done: '*what do I do with myself now?*' While you will eventually join the workforce in academia, industry, or government, if you find yourself in this position, here are several opportunities you can do while you move toward whatever’s coming next.
+Completing your research studies may be a great thing you have achieved in your path. It is so all-encompassing. Indeed, you might find yourself wrestling with one surprising question when you are finally done: '*what do I do with myself now?*' While you will eventually join the workforce in academia, industry, or government, if you find yourself in this position, here are several opportunities you can do while you move toward whatever is coming next.
 
 ##### List of Companies
 
