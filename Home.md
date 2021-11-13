@@ -38,7 +38,7 @@ Medical imaging diagnosis is a routine effort performed by radiologists to help 
 
 With the hype of new Artificial Intelligence (AI) methods such as Machine Learning (ML) and Deep Learning (DL) algorithms, automated agents (assisted by AI) are closer to the radiology room than ever before. This proximity becomes highly relevant for the medical community, which is interested in solutions to support clinical diagnosis. Greater stakeholder engagement requires sufficient validation and continuously monitored emerging AI tools as well as available breast cancer screening data. That said, national health systems are increasingly in need of methods, such as our solutions, for ongoing clinical diagnostic support to support medical decision-making.
 
-## Solutions
+## Solution
 
 Our goal is to provide AI solutions for radiology. We bring radiology experts and software engineers together to optimize healthcare professionals workload through the development of high-performance AI tools.
 
@@ -53,6 +53,10 @@ In our solution, we need to consider several factors when making decisions about
 ### Why is our solution unique and novel or better than the existing solutions?
 
 With this solution, clinicians reduced about 20% of the medical error. Specifically, the developed solution provides an approximate decrease of 20% for False-Positives and a decrease of 2% for False-Negatives. Moreover, this solution is reducing 35\% of the time for clinicians to fully diagnose a patient. Due to these results, we are providing evidence [1] of an immense reduction of healthcare costs for governments and private institutions.
+
+### Briefing
+
+For radiologists who need an immediate second reader, BreastScreening-AI is a product that uses AI to aid breast cancer diagnosis, mitigating the clinical error and offering improvements in terms of clinical performance. Unlike the market alternatives, our product differentiates itself by using a user-centered approach, analyzing characteristics of medical behavior so that the assistant can promote better decision-making and trust from clinicians. An example of this is our developed explainability and intelligibility techniques, in which our assistant is summarizing the reasons of the AI suggestions visually. In this work, we are developing a system that communicates the suggestive recommendation depending on medical characteristics or accuracy of the AI model.
 
 ## Development Stage
 
