@@ -110,13 +110,17 @@ Or in a single and horizontal format:
 
 # Companies
 
+Companies can support academia research by helping to introduce meaningful innovations into real clinical scenarios. These companies can provide technology transfer options for integrating innovation in the area of health and well-being, targeted at both developed and emerging markets. Positioned at the front of the innovation process, business solutions can work on everything, from spotting trends and ideation to proof-of-concept and product development. Our project, not only provides research challenges to the contributors of the project, but also important knowledge to the medical imaging market. Hence, several companies can provide an important opportunity to integrate the achieved knowledge into the market, so that your research can solve real problems.
+
 #### Where should I apply after finishing my studies?
+
+Completing your research studies may be a great thing you have achieved in your path. It is so all-encompassing. Indeed, you might find yourself wrestling with one surprising question when you are finally done: '*what do I do with myself now?*' While you will eventually join the workforce in academia, industry, or government, if you find yourself in this position, here are several opportunities you can do while you move toward whatever’s coming next.
 
 ##### List of Companies
 
-A list of the top radiology and medical imaging startups can be found on the [MedicalStartups](https://www.medicalstartups.org/top/radiology/) page with the title "*[Top 51 Radiology and medical imaging startups](https://www.medicalstartups.org/top/radiology/)*", where radiology startups develop new mostly AI-based technologies to automate detecting and diagnosis of cancer.
+A list of the top radiology and medical imaging startups can be found on the [MedicalStartups](https://www.medicalstartups.org/top/radiology/) page with the title "*[Top 51 Radiology and medical imaging startups](https://www.medicalstartups.org/top/radiology/)*", where radiology startups develop new mostly AI-based technologies to automate detecting and diagnosis of cancer. Moreover, another look at the top AI-powered radiology startups to keep an eye on in 2021, shows the "*[Top 10 AI-powered Radiology Startups to Watch Out for in 2021](https://industrywired.com/top-10-ai-powered-radiology-startups-to-watch-out-for-in-2021/)*" by [IndustryWired](https://industrywired.com).
 
-Also, the following list of interesting companies arise:
+The following list of interesting companies arise:
 
 - [Google Research](https://research.google)
 
