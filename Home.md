@@ -52,7 +52,7 @@ In our solution, we need to consider several factors when making decisions about
 
 ### Why is our solution unique and novel or better than the existing solutions?
 
-With this solution, clinicians reduced by 32% the medical error. Specifically, the developed solution provides a decrease of 31% for False-Positives and a decrease of 1% for False-Negatives. Moreover, this solution is reducing by 34.93\% the time of clinicians to fully diagnose a patient. Due to these results, we are providing evidence of an immense reduction of healthcare costs for governments and private institutions.
+With this solution, clinicians reduced about 20% of the medical error. Specifically, the developed solution provides a decrease of more than 20% for False-Positives and a decrease of 2% for False-Negatives. Moreover, this solution is reducing 34.93\% of the time (*i.e.*, about 3min/patient) for clinicians to fully diagnose a patient. Due to these results, we are providing evidence of an immense reduction of healthcare costs for governments and private institutions.
 
 ## Development Stage
 
