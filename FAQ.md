@@ -114,9 +114,9 @@ Or in a single and horizontal format:
 
 ##### List of Companies
 
-Also, here:
+A list of the top radiology and medical imaging startups can be found on the [MedicalStartups](https://www.medicalstartups.org/top/radiology/) page with the title "*[Top 51 Radiology and medical imaging startups](https://www.medicalstartups.org/top/radiology/)*", where radiology startups develop new mostly AI-based technologies to automate detecting and diagnosis of cancer.
 
-https://www.medicalstartups.org/top/radiology/
+Also, the following list of interesting companies arise:
 
 - [Google Research](https://research.google)
 
@@ -146,7 +146,7 @@ https://www.medicalstartups.org/top/radiology/
 
 - [Collective Minds Radiology](https://www.cmrad.com/) [ [LinkedIn](https://www.linkedin.com/company/cmrad/) ]
 
-- [Kheiron](https://www.kheironmed.com/) [ [LinkedIn](https://www.linkedin.com/company/kheironmedical/) ]
+- [Kheiron Medical](https://www.kheironmed.com) [ [LinkedIn](https://www.linkedin.com/company/kheironmedical/) | [Twitter](https://twitter.com/KheironMedical) ]
 
 - [MedSeg](https://www.medseg.ai/) [ [LinkedIn](https://www.linkedin.com/company/medicalsegmentation) ]
 
