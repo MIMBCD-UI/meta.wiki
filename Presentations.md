@@ -28,9 +28,13 @@ A presentation is a communication of the work done. We think about it as a visua
 
 # Main
 
-This section represents the main list of our presented communications. The communications were done among the various opportunities that we receive to spread, along with our findings, information regarding both, the projects and each system/prototype.
+This section represents the main list of our presented communications. Communications were done among the various opportunities that we receive to spread, along with our findings, information regarding both project and research.
 
 List of communications and presentations:
+
+- [[BreastScreening] StartHealth@ULisboa 2021 Business Pitch Deck](https://docs.google.com/presentation/d/1YVIgvivxqPuLdKiMHyg9x0ikt_3PlbjUY5oaIS6bkjw/edit?usp=sharing)
+
+- [[BreastScreening] StartHealth@ULisboa 2021 Blue Ocean Strategy](https://docs.google.com/presentation/d/1334-ht5d2oz7RADyRhj03Hi97v_X3EhIsdwxgdm4Qd4/edit?usp=sharing)
 
 - [[MIMBCD-UI] Project Presentation](https://docs.google.com/presentation/d/1wkgPnpHRUImqC3OGmX9SpHy4d23OUuXB4mevTsf1qfM/edit?usp=sharing)
 
