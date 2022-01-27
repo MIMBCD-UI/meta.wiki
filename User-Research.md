@@ -457,3 +457,7 @@ List of User Test Evaluations resources:
 ## Test 11: Assertiveness-based Assistant (Pre-Master Thesis) [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
 - [[Trello] UTA11: Focus Group (Affinity Diagram)](https://trello.com/b/DAJyAdBg/uta11-focus-group-affinity-diagram)
+
+## Test 12: Lexical Annotating Tool (Pre-Master Thesis) [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
+
+- [[Trello] UTA12: Focus Group (Affinity Diagram)](https://trello.com/b/rpL8XnBv/uta12-focus-group-affinity-diagram)
