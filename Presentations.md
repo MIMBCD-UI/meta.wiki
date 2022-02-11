@@ -49,3 +49,7 @@ List of communications and presentations:
 - [[BreastScreening] LARSyS Workshop 2018](https://docs.google.com/presentation/d/1Wlgusm1T3eFYdh2Fo_rIKV6SuIV145VO3PEDjf9eDbg/edit?usp=sharing) (Presentation III)
 
 - [[BreastScreening] Workshop Introduction](https://docs.google.com/presentation/d/137DedXUc2QjeFqpcF3jRjJRxM2lp1LHvlzUm5K_dqXk/edit?usp=sharing)
+
+# Pitch
+
+- [StartHealth@ULisboa 2021](https://www.youtube.com/watch?v=o1yeU2jStdg&t=1380s) ([Page](https://www.ulisboa.pt/evento/3a-edicao-do-starthealthulisboa))
