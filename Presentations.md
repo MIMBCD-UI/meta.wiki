@@ -32,10 +32,6 @@ This section represents the main list of our presented communications. Communica
 
 List of communications and presentations:
 
-- [[BreastScreening] StartHealth@ULisboa 2021 Business Pitch Deck](https://docs.google.com/presentation/d/1YVIgvivxqPuLdKiMHyg9x0ikt_3PlbjUY5oaIS6bkjw/edit?usp=sharing)
-
-- [[BreastScreening] StartHealth@ULisboa 2021 Blue Ocean Strategy](https://docs.google.com/presentation/d/1334-ht5d2oz7RADyRhj03Hi97v_X3EhIsdwxgdm4Qd4/edit?usp=sharing)
-
 - [[MIMBCD-UI] Project Presentation](https://docs.google.com/presentation/d/1wkgPnpHRUImqC3OGmX9SpHy4d23OUuXB4mevTsf1qfM/edit?usp=sharing)
 
 - [[MIMBCD-UI] Demo: v1.2.0-beta](https://docs.google.com/presentation/d/14gjeQJnLLAcPukIYU9dmZMCK_y8IhR8GKRY2yzIAqwo/edit?usp=sharing)
@@ -53,3 +49,7 @@ List of communications and presentations:
 # Pitch
 
 - [StartHealth@ULisboa 2021](https://www.youtube.com/watch?v=o1yeU2jStdg&t=1380s) ([Page](https://www.ulisboa.pt/evento/3a-edicao-do-starthealthulisboa))
+
+- [[BreastScreening] StartHealth@ULisboa 2021 Business Pitch Deck](https://docs.google.com/presentation/d/1YVIgvivxqPuLdKiMHyg9x0ikt_3PlbjUY5oaIS6bkjw/edit?usp=sharing)
+
+- [[BreastScreening] StartHealth@ULisboa 2021 Blue Ocean Strategy](https://docs.google.com/presentation/d/1334-ht5d2oz7RADyRhj03Hi97v_X3EhIsdwxgdm4Qd4/edit?usp=sharing)
