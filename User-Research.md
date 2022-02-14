@@ -1,6 +1,6 @@
 <img src="https://github.com/BreastScreening/meta/blob/master/banners/user_research_800x200.png?raw=true" width="100%" />
 
-For each [prototype](https://github.com/MIMBCD-UI/meta/wiki/Prototypes), we follow a specific user testing methodology and retrieved user data that will be of chief importance to our research project. Therefore, it is important to follow the **User Research** sections of each [prototype](https://github.com/MIMBCD-UI/meta/wiki/Prototypes). Please, be free to find them on our repositories and inside each **Wiki**. One example of this is the [`prototype-breast-screening`](https://github.com/MIMBCD-UI/prototype-breast-screening) repository. Here, you will find the **[User Research](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research)** section of the repository **[Wiki](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki)**. However, on this page, we will describe our theoretical methods for the chosen **User Research** approach. As well as, the data acquired for this user exploration. Concerning research items promoted by this work, we have more information on our [ResearchGate](https://www.researchgate.net/project/Medical-Imaging-Multimodality-Breast-Cancer-Diagnosis-User-Interface) page.
+For each [prototype](https://github.com/MIMBCD-UI/meta/wiki/Prototypes), we follow a specific user testing methodology and retrieved user data that will be of chief importance to our research project. Therefore, it is important to follow the **User Research** sections of each [prototype](https://github.com/MIMBCD-UI/meta/wiki/Prototypes). Be free to find them on our repositories and inside each **Wiki**. One example of this is the [`prototype-breast-screening`](https://github.com/MIMBCD-UI/prototype-breast-screening) repository. Here, you will find the **[User Research](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research)** section of the repository **[Wiki](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki)**. However, on this page, we will describe our theoretical methods for the chosen **User Research** approach. As well as, the data acquired for this user exploration. Additionally, our research is supported by a [list of clinical contacts](https://docs.google.com/spreadsheets/d/1WB7vJ6rc_c-gqbirVz2Rj3E0sehmGlYnvNH6Z4LsY1M). Concerning research items promoted by this work, we have additional information on our [ResearchGate](https://www.researchgate.net/project/Medical-Imaging-Multimodality-Breast-Cancer-Diagnosis-User-Interface) page.
 
 # Index
 
@@ -346,11 +346,11 @@ For some further customization of our tracking code, the [JavaScript Tracking Cl
 
 # User Test Evaluations [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
-When reporting results from a user test, we should focus primarily on our findings and recommendations that are differentiated by levels of severity. Including the pertinent information from the test plan and presenting just enough details so that the method is identifiable. By keeping the sections short, we shell use tables to display the metrics and use visual examples to demonstrate problem areas, when possible. The following list is presenting the resources of our [User Test Evaluations](https://github.com/MIMBCD-UI/meta/wiki/User-Research#user-test-evaluations), formally named as **User Testing and Analysis (UTA)** under this reaserch work. In our research works, we use the term **UTA** to denominate the several iterations of our user studies. For example, the following *Test 1*, *Test 2*, etc, are instances of *UTA1*, *UTA2*, etc, respectively. Another important external piece of information, yet more complete, is the one presented on both [`meta-private`](https://github.com/MIMBCD-UI/meta-private/wiki/User-Research) and [`prototype-breast-screening`](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research#user-test-evaluations-) repositories. Unfortunately, some of this information is private.
+When reporting results from a user test, we should focus primarily on our findings and recommendations that are differentiated by levels of severity. Including the pertinent information from the test plan and presenting just enough details so that the method is identifiable. By keeping the sections short, we should use tables to display the metrics and use visual examples to demonstrate problem areas, when possible. The following list is presenting the resources of our [User Test Evaluations](https://github.com/MIMBCD-UI/meta/wiki/User-Research#user-test-evaluations), formally named as **User Testing and Analysis (UTA)** under this research work. In our research works, we use the term **UTA** to denominate the several iterations of our user studies. For example, the following *Test 1*, *Test 2*, etc., are instances of *UTA1*, *UTA2*, etc., respectively. Another important external piece of information, yet more complete, is the one presented on both [`meta-private`](https://github.com/MIMBCD-UI/meta-private/wiki/User-Research) and [`prototype-breast-screening`](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research#user-test-evaluations-) repositories. Unfortunately, some of this information is private.
 
 <img src="https://assets.usertesting.com/assets/ut_marketing/global/UT-Logo-2018.png" />
 
-List of User Test Evaluations resources:
+List of user test evaluations resources:
 
 ## Test 1 [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
@@ -438,6 +438,8 @@ List of User Test Evaluations resources:
 
 - [[Trello] UTA9: Focus Group (Affinity Diagram)](https://trello.com/b/IX3hQ0Si/uta9-focus-group-affinity-diagram)
 
+- [[Sheet] UTA9: Anonymize Clinicians](https://docs.google.com/spreadsheets/d/1cOXLUShc7-qVTpE9r9unHKDnh4KCfKKbqLrevByCX6k)
+
 ## Test 10: Lesion Bounding Boxes *vs* Real Lesion Contours (Pre-Master Thesis) [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
 - [Tobii Eye Tracker 4C Naïve Solution](https://github.com/mida-project/eye-tracker-naive)
@@ -453,6 +455,8 @@ List of User Test Evaluations resources:
 - [Lesion Bounding Boxes (BBs) Prototype](https://github.com/MIMBCD-UI/prototype-lesion-bbs)
 
 - [Real Lesion Contours (RLC) Prototype](https://github.com/MIMBCD-UI/prototype-rlc)
+
+- [[Sheet] UTA10: Anonymization & Order of Patients](https://docs.google.com/spreadsheets/d/1BpES35vPs69PnBsqH_FQUtYPB9WiCZP02tKKyjQ5ya0)
 
 ## Test 11: Assertiveness-based Assistant (Pre-Master Thesis) [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
