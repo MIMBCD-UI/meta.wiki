@@ -356,13 +356,17 @@ List of user test evaluations resources:
 
 - [Testing Guide](https://github.com/MIMBCD-UI/testing-guide-brain)
 
-## Test 2 (Pre-Master Thesis) [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
+- [[Sheet] UTA1: ISS 2017 Paper User Results](https://docs.google.com/spreadsheets/d/1Bl40HBTDyVWLSAbriMrOC2cjCHujF0nWkzSeqZAOKF4)
+
+## Test 2 (Pre-Master Thesis of Francisco Maria Calisto) [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
 - [Testing Guide](https://github.com/MIMBCD-UI/testing-guide-breast/tree/master/samples/test_2)
 
 ## Test 3 (Post-Master Thesis) [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
 - [Testing Guide](https://github.com/MIMBCD-UI/testing-guide-breast/tree/master/samples/test_3)
+
+- [[Sheet] UTA3: User Results](https://docs.google.com/spreadsheets/d/1WwbvDO5Iz39Jr6H2ZzPth1o9DqhmpQz10Vtao7rvjfQ)
 
 ## Test 4: Single-Modality vs Multi-Modality [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
@@ -373,6 +377,20 @@ List of user test evaluations resources:
 - [Radiology Room Workflow Report](https://github.com/MIMBCD-UI/research-reports/tree/master/hospital-meetings/report_5)
 
 - [BIRADS Survey](https://github.com/MIMBCD-UI/survey-birads/tree/master/samples/test_4) ([ResearchGate](https://www.researchgate.net/publication/325154275_In_Breast_Cancer_Diagnosis_the_BIRADS_Survey_document_is_a_simple_seven-item_breast_severity_scale_This_document_aims_to_measure_the_severity_and_findings_of_the_mammogram_screening_into_well-defined_?showFulltext=1&linkId=5afb0463458515c00b6cb793))
+
+- [[Sheet] UTA4: Clinicians](https://docs.google.com/spreadsheets/d/1J0weAdaNzkzm8C8ogjwOg1UZW1Zq5HqQpcLECQzn6IY)
+
+- [[Sheet] UTA4: User Results](https://docs.google.com/spreadsheets/d/1CoPLONnINdBWryGs7SBRuPZA-DnQ0t_yzx3u8ym0UoI)
+
+- [[Sheet] UTA4: Main Results](https://docs.google.com/spreadsheets/d/1VUDbCpADAQtRxCN--YvxLrhK-UGf5Lo-hXQtyBhamek)
+
+- [[Sheet] UTA4: Dataset Format](https://docs.google.com/spreadsheets/d/1YaOugDtaTZ1kTFgx2RKt-EkeHDzg5BH_plYmC7E1MT0)
+
+- [[Sheet] UTA4: Classifications](https://docs.google.com/spreadsheets/d/1_mOSkwtsMKon6wUoDwy1lNruVDIQm1-SbQrjhGD3Kis)
+
+- [[Sheet] UTA4: NASA-TLX User Results](https://docs.google.com/spreadsheets/d/1K1kzaqBYtaz6_SF5FpLxjZsNL-J3U0wRwXokVcW-v2Q)
+
+- [[Sheet] UTA4: Survey Responses](https://docs.google.com/spreadsheets/d/1MctQedR-YEB4ufLBSR-AcKFdH1iNYU7T2AaB9i5ugYc)
 
 - [Single-Modality Prototype](https://github.com/MIMBCD-UI/prototype-single-modality)
 
@@ -416,19 +434,49 @@ List of user test evaluations resources:
 
 - [DOTS Survey](https://github.com/mida-project/dots)
 
+- [[Sheet] UTA7: Patient ID & BIRADS Data](https://docs.google.com/spreadsheets/d/1C0nUIrQBN6GfJZt-JACqXuawg47GrSKu3XgrOBZGA28)
+
+- [[Sheet] UTA7: User Results](https://docs.google.com/spreadsheets/d/1jgUcxQj5dt1ftaoc73sYkdWlrlvTvhyEeYUEifEaEik)
+
+- [[Sheet] UTA7: User Results Normalized (AAMID Paper)](https://docs.google.com/spreadsheets/d/1MTSW9PQfuYgrVPEYVFl6SVrjdowd1xprymKx0r7ZNMI)
+
+- [[Sheet] UTA7: User Results Curated](https://docs.google.com/spreadsheets/d/1Bnjqj8VfJWg2tw-0NZ2oYDf8C9zj5MlwxXjTDtnTL0c)
+
+- [[Sheet] UTA7: Anonymous Patient ID & Conversion Data](https://docs.google.com/spreadsheets/d/1afV9srs525IVaHlLsJUrFuzyVBxby1wp9Q2v5Fg7UNE)
+
+- [[Sheet] UTA7: Full List of Clinicians](https://docs.google.com/spreadsheets/d/15afHTj5QcNnnwc3E8ifySS0MWxP6nYqxgW6jN9nO9_8)
+
+- [[Sheet] UTA7: Diagnostic Performance](https://docs.google.com/spreadsheets/d/1Xu8QtDGA4FYKI2zy00pFYYpd131dW-H-lO7op3zGwWg)
+
+- [[Sheet] UTA7: User Results for Recall & Precision](https://docs.google.com/spreadsheets/d/1Ex50p4wkqxmgZ84aXaNPLmWtoux0NC55OBXsro4PmVM)
+
+- [[Sheet] UTA7: Anonymized Demographics (MMAI Paper)](https://docs.google.com/spreadsheets/d/1oH1JzuRiXbvMI51uGzHMtacdhvWEUloKud8Kijx1B48)
+
+- [[Sheet] UTA7: False-Positives & False-Negatives](https://docs.google.com/spreadsheets/d/13OkF3lT8ECfuVo8J8Si8q2hea7GAPmbgTiJwCYGnMUU)
+
 ## Test 8: Demographic & Domain Study [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
-- [Testing Guide](https://github.com/mida-project/testing-guide-breast/tree/master/samples/test_8)
+- [[GitHub] UTA8: Testing Guide](https://github.com/mida-project/testing-guide-breast/tree/master/samples/test_8)
 
 - [[Trello] UTA8: Focus Group (Affinity Diagram)](https://trello.com/b/ZN6TMh9e/uta8-focus-group-affinity-diagram)
 
-## Test 9 (Pre-Master Thesis) [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
+- [[Sheet] UTA8: Summary Hypotheses Test](https://docs.google.com/spreadsheets/d/1AHcCDWVFsDPtUZGhORTNi42ywqqzkCrZ6T0QRfu-bKE)
 
-- [Master Project: Breast Cancer Multimodality Scalable Interactions](https://github.com/MIMBCD-UI/ScalableInteractions/tree/master/master_project)
+- [[Sheet] UTA8: Measurement Model](https://docs.google.com/spreadsheets/d/1WHBsCZX81NlSHInMkobqAG3AuAHDQWzwm26vkPg1_Bc)
 
-- [Master Thesis: Breast Cancer Multimodality Scalable Interactions](https://github.com/MIMBCD-UI/ScalableInteractions/tree/master/master_thesis)
+- [[Sheet] UTA8: Survey Results](https://docs.google.com/spreadsheets/d/1dSAuP4WUZUZBagtZkP4Sw54PiFtWzmz_XFeZPNY0vDc)
 
-- [Extended Abstract: Breast Cancer Multimodality Scalable Interactions](https://github.com/MIMBCD-UI/ScalableInteractions/tree/master/extended_abstract)
+- [[Sheet] UTA8: Explainable Data Samples](https://docs.google.com/spreadsheets/d/11AmUlXZ80Z_7gZ9ZTeR0IlMqdl2qEXqpMt3h95_wL6A) (IDLE)
+
+- [[Sheet] UTA8: Clinicians Anonymization](https://docs.google.com/spreadsheets/d/1T6YaADkifsIu_LN1bXCUhqN6NWrefqHmhUA5poGGZ2g)
+
+## Test 9: Scalable Interactions (Pre-Master Thesis of Hugo Lencastre) [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
+
+- [[GitHub] Master Project: Breast Cancer Multimodality Scalable Interactions](https://github.com/MIMBCD-UI/ScalableInteractions/tree/master/master_project)
+
+- [[GitHub] Master Thesis: Breast Cancer Multimodality Scalable Interactions](https://github.com/MIMBCD-UI/ScalableInteractions/tree/master/master_thesis)
+
+- [[GitHub] Extended Abstract: Breast Cancer Multimodality Scalable Interactions](https://github.com/MIMBCD-UI/ScalableInteractions/tree/master/extended_abstract)
 
 - [Tobii Eye Tracker 4C Naïve Solution](https://github.com/mida-project/eye-tracker-naive)
 
@@ -438,9 +486,19 @@ List of user test evaluations resources:
 
 - [[Trello] UTA9: Focus Group (Affinity Diagram)](https://trello.com/b/IX3hQ0Si/uta9-focus-group-affinity-diagram)
 
+- [[Sheet] UTA9: Patients](https://docs.google.com/spreadsheets/d/1x3LpM2sa2r1vjJX5H2ZO-E4ODWN1I6r6GBw4owfY0fQ)
+
 - [[Sheet] UTA9: Anonymize Clinicians](https://docs.google.com/spreadsheets/d/1cOXLUShc7-qVTpE9r9unHKDnh4KCfKKbqLrevByCX6k)
 
-## Test 10: Lesion Bounding Boxes *vs* Real Lesion Contours (Pre-Master Thesis) [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
+- [[Sheet] UTA9: Anonymize Clinicians (Other)](https://docs.google.com/spreadsheets/d/1_M9xVqmUOL69il2wkwjjuPEwDuWfIlIwVjS_JfSmn9c)
+
+- [[Sheet] UTA9&10: Test Companion](https://docs.google.com/spreadsheets/d/1HZDjU6v8d5xylhiM3HNU_oYJVA6b3VOZLpMGTxs_Qjw)
+
+- [[Sheet] UTA9: Interactive Tools](https://docs.google.com/spreadsheets/d/1hArx0bVGdlJSXyxSsd9o8KfbuAx9PyREvo9hhX3ExJk)
+
+- [[Sheet] UTA9: NASA-TLX Results](https://docs.google.com/spreadsheets/d/1l-RWz8-CBZ_apbR6TsFT7zuqW2ZKG6q_v-0_93xy3RY)
+
+## Test 10: Lesion Bounding Boxes *vs* Real Lesion Contours (Pre-Master Thesis of Nádia Mourão) [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
 - [Tobii Eye Tracker 4C Naïve Solution](https://github.com/mida-project/eye-tracker-naive)
 
@@ -458,10 +516,48 @@ List of user test evaluations resources:
 
 - [[Sheet] UTA10: Anonymization & Order of Patients](https://docs.google.com/spreadsheets/d/1BpES35vPs69PnBsqH_FQUtYPB9WiCZP02tKKyjQ5ya0)
 
-## Test 11: Assertiveness-based Assistant (Pre-Master Thesis) [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
+- [[Sheet] UTA9&10: Test Companion](https://docs.google.com/spreadsheets/d/1HZDjU6v8d5xylhiM3HNU_oYJVA6b3VOZLpMGTxs_Qjw)
+
+- [[Sheet] UTA10: Option Validation Responses](https://docs.google.com/spreadsheets/d/1_hpcAe4sWa6OTw2ev9jXLsT-1bALZ7Ml4e6Nu5_lVfw)
+
+- [[Sheet] UTA10: Demographic Data](https://docs.google.com/spreadsheets/d/1X4gDdf2ciGlrxGpALsTFGvwniVXLH1LbfRTUa4HRgsM)
+
+- [[Sheet] UTA10: Highlight of the Lesion in Breast Cancer Diagnosis](https://docs.google.com/spreadsheets/d/11Q-XoJxofQowxSHJCsmWfvJLN8iKcK3EMXkRcb5iJn8)
+
+- [[Sheet] UTA10: Anonymous Clinicians](https://docs.google.com/spreadsheets/d/1C-z2l-IN7vmw0sP5yZKQs_HtGRShmOJovx5NHn4Gg7Q)
+
+- [[Sheet] UTA10: 2D Breast Cancer Diagnosis Explainable Visualizations](https://docs.google.com/spreadsheets/d/1x_vRek9GD49bo5LK72QE81HvrwBTb36k8-uzjx0hk9Q)
+
+# TODO
+
+https://docs.google.com/spreadsheets/d/1xaH5TNi_QzBY9VPb49OsU1t9YlW4biJmEBlSNqxzBW0/edit#gid=1263646091
+
+https://docs.google.com/spreadsheets/d/1fFvbvNMfrzZEy_ZGZvkX2yMJFNDVq47SFkYLht8SW88/edit#gid=0
+
+https://docs.google.com/spreadsheets/d/1IC5kE8QRKxP0sx9HxTcSn5ILoI5_ekyu6khCInyoYuc/edit#gid=1851976068
+
+https://docs.google.com/spreadsheets/d/10AmXI7WvcgjirxIYk0LQ5t3SOTWfXwTScsHocPV_4eY/edit#gid=23408915
+
+https://docs.google.com/spreadsheets/d/1dkNkFRYKBh24W8zOqQTTPUAYvhSpCVjPUICcdrE3GoI/edit#gid=600381002
+
+https://docs.google.com/spreadsheets/d/1iBcPf7tUS2q6oJOui-YZ0rBpLiecW5B8C0Ak6u-Oz_8/edit#gid=0
+
+https://docs.google.com/spreadsheets/d/1h-4neEo3RbYsJs3JHBGvogHCvz3UFnMvsmoernfCuDU/edit#gid=1506014386
+
+https://docs.google.com/spreadsheets/d/11z2cikMtV7UoTBW9flhXr7D5g50ggsTyQC1gg3GMIA4/edit#gid=0
+
+https://docs.google.com/spreadsheets/d/1oed_Zws5fqPCNNPwOvmEx10uSMmRz38td0hWhZUV90s/edit#gid=600381002
+
+## Test 11: Assertiveness-based Assistant (Pre-Master Thesis of João Fernandes) [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
+
+- [[Overleaf] UTA11: Testing Guide](https://www.overleaf.com/project/61792f7145e335606e1b0b49)
+
+- [[GitHub] UTA11: Testing Guide](https://github.com/mida-project/testing-guide-breast/tree/master/samples/test_11) (TODO)
 
 - [[Trello] UTA11: Focus Group (Affinity Diagram)](https://trello.com/b/DAJyAdBg/uta11-focus-group-affinity-diagram)
 
-## Test 12: Lexical Annotating Tool (Pre-Master Thesis) [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
+## Test 12: Lexical Annotating Tool (Pre-Master Thesis of Miguel Bastos) [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
+
+- [[GitHub] UTA12: Testing Guide](https://github.com/mida-project/testing-guide-breast/tree/master/samples/test_12) (TODO)
 
 - [[Trello] UTA12: Focus Group (Affinity Diagram)](https://trello.com/b/rpL8XnBv/uta12-focus-group-affinity-diagram)
