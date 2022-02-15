@@ -374,6 +374,10 @@ List of user test evaluations resources:
 
 - [[Sheet] UTA3: User Results](https://docs.google.com/spreadsheets/d/1WwbvDO5Iz39Jr6H2ZzPth1o9DqhmpQz10Vtao7rvjfQ)
 
+- [[Sheet] Clinical Annotators Share](https://docs.google.com/spreadsheets/d/11z2cikMtV7UoTBW9flhXr7D5g50ggsTyQC1gg3GMIA4)
+
+- [[Sheet] Clinical Annotators Management](https://docs.google.com/spreadsheets/d/1oed_Zws5fqPCNNPwOvmEx10uSMmRz38td0hWhZUV90s)
+
 ## Test 4: Single-Modality vs Multi-Modality [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
 - [Breast Screening Prototype Wiki: Single-Modality vs Multi-Modality](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research#test-4-single-modality-vs-multi-modality-) (Private)
@@ -423,6 +427,10 @@ List of user test evaluations resources:
 ## Test 6: First Functional Co-Variables Classifier [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
 - [Co-Variables Multi-Classifier Prototype](https://github.com/mida-project/prototype-multi-classifier)
+
+- [[Sheet] Clinical Co-Variables Management](https://docs.google.com/spreadsheets/d/1dkNkFRYKBh24W8zOqQTTPUAYvhSpCVjPUICcdrE3GoI)
+
+- [[Sheet] Clinical Co-Variables Share](https://docs.google.com/spreadsheets/d/1iBcPf7tUS2q6oJOui-YZ0rBpLiecW5B8C0Ak6u-Oz_8)
 
 ## Test 7: Multi-Modality *vs* Assistant [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
