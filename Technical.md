@@ -46,6 +46,14 @@ The easiest [DICOM server](https://github.com/MIMBCD-UI/meta/wiki/Essentials#dic
 
 # Deployment
 
+## Main Server
+
 | Connection | URL                                                        | Ports      |
 | :--------: | :--------------------------------------------------------: | :--------: |
 | Server     | [breastscreening.arditi.pt](breastscreening.arditi.pt)     | 8000:8999  |
+
+## Folder Structure
+
+```
+/srv/projects/breastscreening
+```
