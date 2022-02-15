@@ -43,3 +43,9 @@ Our entire source was tested on [Unix](https://en.wikipedia.org/wiki/Unix) syste
 First of all, please see [this page](https://github.com/chafey/cornerstone/wiki/architecture) for general architecture information regarding the [`cornerstone`](https://github.com/chafey/cornerstone) library. It is also important to follow the specific details regarding the [`cornerstoneTools`](https://github.com/cornerstonejs/cornerstoneTools) dependency, as well as the respective **[Architecture](https://github.com/cornerstonejs/cornerstoneTools/wiki/Architecture)**. Also, the tools are currently being designed and can be found in [this page](https://github.com/cornerstonejs/cornerstoneTools/wiki/ToolsDesignGoalsandStatus) which captures a list of notes on the design goals and issues.
 
 The easiest [DICOM server](https://github.com/MIMBCD-UI/meta/wiki/Essentials#dicom-server) to set up is [Orthanc](http://www.orthanc-server.com/), which can be installed on your local machine. The packages in this repository are designed to use [Web Access to DICOM Objects (WADO) Service](http://dicom.nema.org/Dicom/2011/11_18pu.pdf) requests and are therefore capable of connecting to many types of [DICOM server](https://github.com/MIMBCD-UI/meta/wiki/Essentials#dicom-server). This application has been successfully tested with [Orthanc](http://www.orthanc-server.com/).
+
+# Deployment
+
+| Connection | URL                                                        | Ports      |
+| :--------: | :--------------------------------------------------------: | :--------: |
+| Server     | [breastscreening.arditi.pt](breastscreening.arditi.pt)     | 8000:8999  |
