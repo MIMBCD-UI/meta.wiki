@@ -1,6 +1,6 @@
 <img src="https://github.com/BreastScreening/meta/blob/master/banners/user_research_800x200.png?raw=true" width="100%" />
 
-For each [prototype](https://github.com/MIMBCD-UI/meta/wiki/Prototypes), we follow a specific user testing methodology and retrieved user data that will be of chief importance to our research project. Therefore, it is important to follow the **User Research** sections of each [prototype](https://github.com/MIMBCD-UI/meta/wiki/Prototypes). Be free to find them on our repositories and inside each **Wiki**. One example of this is the [`prototype-breast-screening`](https://github.com/MIMBCD-UI/prototype-breast-screening) repository. Here, you will find the **[User Research](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research)** section of the repository **[Wiki](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki)**. However, on this page, we will describe our theoretical methods for the chosen **User Research** approach. As well as, the data acquired for this user exploration. Additionally, our research is supported by a [list of clinical contacts](https://docs.google.com/spreadsheets/d/1WB7vJ6rc_c-gqbirVz2Rj3E0sehmGlYnvNH6Z4LsY1M). Concerning research items promoted by this work, we have additional information on our [ResearchGate](https://www.researchgate.net/project/Medical-Imaging-Multimodality-Breast-Cancer-Diagnosis-User-Interface) page.
+For each [prototype](https://github.com/MIMBCD-UI/meta/wiki/Prototypes), we follow a specific user testing methodology and retrieved user data that will be of chief importance to our research project. Therefore, it is important to follow the **User Research** sections of each [prototype](https://github.com/MIMBCD-UI/meta/wiki/Prototypes). Be free to find them on our repositories and inside each **Wiki**. One example of this is the [`prototype-breast-screening`](https://github.com/MIMBCD-UI/prototype-breast-screening) repository. Here, you will find the **[User Research](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research)** section of the repository **[Wiki](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki)**. However, on this page, we will describe our theoretical methods for the chosen **User Research** approach. As well as, the data acquired for this user exploration. Additionally, our research is supported by a [list of clinical contacts](https://docs.google.com/spreadsheets/d/1WB7vJ6rc_c-gqbirVz2Rj3E0sehmGlYnvNH6Z4LsY1M) and [list of patients](https://docs.google.com/spreadsheets/d/1xaH5TNi_QzBY9VPb49OsU1t9YlW4biJmEBlSNqxzBW0). Concerning research items promoted by this work, we have additional information on our [ResearchGate](https://www.researchgate.net/project/Medical-Imaging-Multimodality-Breast-Cancer-Diagnosis-User-Interface) page.
 
 # Index
 
@@ -358,13 +358,19 @@ List of user test evaluations resources:
 
 - [[Sheet] UTA1: ISS 2017 Paper User Results](https://docs.google.com/spreadsheets/d/1Bl40HBTDyVWLSAbriMrOC2cjCHujF0nWkzSeqZAOKF4)
 
+- [[Sheet] UTA1: Survey Results](https://docs.google.com/spreadsheets/d/10AmXI7WvcgjirxIYk0LQ5t3SOTWfXwTScsHocPV_4eY)
+
 ## Test 2 (Pre-Master Thesis of Francisco Maria Calisto) [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
 - [Testing Guide](https://github.com/MIMBCD-UI/testing-guide-breast/tree/master/samples/test_2)
 
+- [[Sheet] UTA2: Survey Results](https://docs.google.com/spreadsheets/d/1h-4neEo3RbYsJs3JHBGvogHCvz3UFnMvsmoernfCuDU> )
+
 ## Test 3 (Post-Master Thesis) [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
 - [Testing Guide](https://github.com/MIMBCD-UI/testing-guide-breast/tree/master/samples/test_3)
+
+- [[Sheet] UTA3: Survey Results](https://docs.google.com/spreadsheets/d/1IC5kE8QRKxP0sx9HxTcSn5ILoI5_ekyu6khCInyoYuc)
 
 - [[Sheet] UTA3: User Results](https://docs.google.com/spreadsheets/d/1WwbvDO5Iz39Jr6H2ZzPth1o9DqhmpQz10Vtao7rvjfQ)
 
@@ -528,25 +534,7 @@ List of user test evaluations resources:
 
 - [[Sheet] UTA10: 2D Breast Cancer Diagnosis Explainable Visualizations](https://docs.google.com/spreadsheets/d/1x_vRek9GD49bo5LK72QE81HvrwBTb36k8-uzjx0hk9Q)
 
-# TODO
-
-https://docs.google.com/spreadsheets/d/1xaH5TNi_QzBY9VPb49OsU1t9YlW4biJmEBlSNqxzBW0/edit#gid=1263646091
-
-https://docs.google.com/spreadsheets/d/1fFvbvNMfrzZEy_ZGZvkX2yMJFNDVq47SFkYLht8SW88/edit#gid=0
-
-https://docs.google.com/spreadsheets/d/1IC5kE8QRKxP0sx9HxTcSn5ILoI5_ekyu6khCInyoYuc/edit#gid=1851976068
-
-https://docs.google.com/spreadsheets/d/10AmXI7WvcgjirxIYk0LQ5t3SOTWfXwTScsHocPV_4eY/edit#gid=23408915
-
-https://docs.google.com/spreadsheets/d/1dkNkFRYKBh24W8zOqQTTPUAYvhSpCVjPUICcdrE3GoI/edit#gid=600381002
-
-https://docs.google.com/spreadsheets/d/1iBcPf7tUS2q6oJOui-YZ0rBpLiecW5B8C0Ak6u-Oz_8/edit#gid=0
-
-https://docs.google.com/spreadsheets/d/1h-4neEo3RbYsJs3JHBGvogHCvz3UFnMvsmoernfCuDU/edit#gid=1506014386
-
-https://docs.google.com/spreadsheets/d/11z2cikMtV7UoTBW9flhXr7D5g50ggsTyQC1gg3GMIA4/edit#gid=0
-
-https://docs.google.com/spreadsheets/d/1oed_Zws5fqPCNNPwOvmEx10uSMmRz38td0hWhZUV90s/edit#gid=600381002
+- [[Sheet] UTA10: Study Ordering](https://docs.google.com/spreadsheets/d/1fFvbvNMfrzZEy_ZGZvkX2yMJFNDVq47SFkYLht8SW88)
 
 ## Test 11: Assertiveness-based Assistant (Pre-Master Thesis of João Fernandes) [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
