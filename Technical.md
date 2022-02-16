@@ -46,11 +46,11 @@ The easiest [DICOM server](https://github.com/MIMBCD-UI/meta/wiki/Essentials#dic
 
 # Deployment
 
-## Main Server
+## Main Infrastructure
 
-| Connection | URL                                                        | Ports      |
-| :--------: | :--------------------------------------------------------: | :--------: |
-| Server     | [breastscreening.arditi.pt](breastscreening.arditi.pt)     | 8000:8999  |
+| Infrastructure | URL                                                        | Ports      |
+| :------------: | :--------------------------------------------------------: | :--------: |
+| ARDITI         | [breastscreening.arditi.pt](breastscreening.arditi.pt)     | 8000:8999  |
 
 ## Folder Structure
 
