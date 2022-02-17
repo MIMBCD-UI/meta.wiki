@@ -50,7 +50,7 @@ The easiest [DICOM server](https://github.com/MIMBCD-UI/meta/wiki/Essentials#dic
 
 | Infrastructure | URL                                                        | Ports      |
 | :------------: | :--------------------------------------------------------: | :--------: |
-| ARDITI         | [breastscreening.arditi.pt](breastscreening.arditi.pt)     | 8000:8999  |
+| ARDITI         | [breastscreening.arditi.pt](http://breastscreening.arditi.pt/)     | 8000:8999  |
 
 ## Folder Structure
 
