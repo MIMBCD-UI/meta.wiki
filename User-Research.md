@@ -582,6 +582,12 @@ List of user test evaluations resources:
 
 - [[Trello] UTA11: Focus Group (Affinity Diagram)](https://trello.com/b/DAJyAdBg/uta11-focus-group-affinity-diagram)
 
+- [[Sheet] UTA11: List of Patients](https://docs.google.com/spreadsheets/d/1Va0xsKzdrpYihKOPHKBuFnFd3p9rBsWseFzPTUek1mU)
+
+- [[Sheet] UTA11: TODO](https://docs.google.com/spreadsheets/d/1XPULV4zSad8CnwgKrL7DDRa0vHrXb-5b2llYMJldA1E)
+
+- [[Sheet] UTA11: TODO](https://docs.google.com/spreadsheets/d/18Hze7VPS0RlhXrvWVPb63pnWLHBERlIeMWeu_1S5FdI)
+
 ## Test 12: Lexical Annotating Tool (Pre-Master Thesis of Miguel Bastos) [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
 - [[GitHub] UTA12: Testing Guide](https://github.com/mida-project/testing-guide-breast/tree/master/samples/test_12) (TODO)
