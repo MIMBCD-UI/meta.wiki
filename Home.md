@@ -1,6 +1,6 @@
 <img src="https://github.com/MIMBCD-UI/meta/blob/master/banners/breastcancer_banner_800x200.png?raw=true" width="100%"/>
 
-This wiki is intended to be used as a reference for the concepts and instructions of the project. If you are new for the project and *Framework*, it is important that you follow this wiki with attention. Although it is an important piece of information documentation, this wiki is not supposed to replace the official documentation of each [tool](https://github.com/MIMBCD-UI/meta/wiki/Tools), [prototype](https://github.com/MIMBCD-UI/meta/wiki/Prototypes) or used [library](https://github.com/MIMBCD-UI/meta/wiki/Technical#dependencies).
+In this public wiki, we forge the scientific community to use it as a reference for the concepts and instructions of the project. If you are new to the project and *framework*, you must follow this wiki with attention. Although it is an important piece of documentation, this wiki is not supposed to replace the official documentation of each [tool](https://github.com/MIMBCD-UI/meta/wiki/Tools), [prototype](https://github.com/MIMBCD-UI/meta/wiki/Prototypes) or used [library](https://github.com/MIMBCD-UI/meta/wiki/Technical#dependencies). Moreover, we also provide a [private wiki](https://github.com/MIMBCD-UI/meta-private/tree/master/wiki) on the [`meta-private`](https://github.com/MIMBCD-UI/meta-private) repository for team usage.
 
 # Index
 
