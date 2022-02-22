@@ -46,6 +46,10 @@ The easiest [DICOM server](https://github.com/MIMBCD-UI/meta/wiki/Essentials#dic
 
 # Deployment
 
+[TODO] Inspiration:
+
+https://aws.amazon.com/blogs/industries/how-to-build-a-global-scalable-low-latency-and-secure-machine-learning-medical-imaging-analysis-platform-on-aws/
+
 ## Main Infrastructure
 
 | Infrastructure | URL                                                        | Ports      |
