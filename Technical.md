@@ -52,9 +52,9 @@ https://aws.amazon.com/blogs/industries/how-to-build-a-global-scalable-low-laten
 
 ## Main Infrastructure
 
-| Infrastructure | URL                                                        | Ports      |
-| :------------: | :--------------------------------------------------------: | :--------: |
-| ARDITI         | [breastscreening.arditi.pt](http://breastscreening.arditi.pt/)     | 8000:8999  |
+| Infrastructure | URL                                                            | Ports      |
+| :------------: | :------------------------------------------------------------: | :--------: |
+| ARDITI         | [breastscreening.arditi.pt](http://breastscreening.arditi.pt/) | 8000:8999  |
 
 ## Folder Structure
 
