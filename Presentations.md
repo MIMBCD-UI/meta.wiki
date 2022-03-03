@@ -50,6 +50,8 @@ List of communications and presentations:
 
 - [StartHealth@ULisboa 2021](https://www.youtube.com/watch?v=o1yeU2jStdg&t=1380s) ([Page](https://www.ulisboa.pt/evento/3a-edicao-do-starthealthulisboa))
 
-- [[BreastScreening] StartHealth@ULisboa 2021 Business Pitch Deck](https://docs.google.com/presentation/d/1YVIgvivxqPuLdKiMHyg9x0ikt_3PlbjUY5oaIS6bkjw/edit?usp=sharing)
+- [[BreastScreening] StartHealth@ULisboa 2021 Business Pitch Deck](https://docs.google.com/presentation/d/1YVIgvivxqPuLdKiMHyg9x0ikt_3PlbjUY5oaIS6bkjw) (Slides)
 
-- [[BreastScreening] StartHealth@ULisboa 2021 Blue Ocean Strategy](https://docs.google.com/presentation/d/1334-ht5d2oz7RADyRhj03Hi97v_X3EhIsdwxgdm4Qd4/edit?usp=sharing)
+- [[BreastScreening] StartHealth@ULisboa 2021 Blue Ocean Strategy](https://docs.google.com/presentation/d/1334-ht5d2oz7RADyRhj03Hi97v_X3EhIsdwxgdm4Qd4) (Slides)
+
+- [[BreastScreening] StartHealth@ULisboa 2021 Presentation Home Video](https://youtu.be/s-om1BCcrHw) (YouTube)
