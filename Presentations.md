@@ -55,3 +55,5 @@ List of communications and presentations:
 - [[BreastScreening] StartHealth@ULisboa 2021 Blue Ocean Strategy](https://docs.google.com/presentation/d/1334-ht5d2oz7RADyRhj03Hi97v_X3EhIsdwxgdm4Qd4) (Slides)
 
 - [[BreastScreening] StartHealth@ULisboa 2021 Presentation Home Video](https://youtu.be/s-om1BCcrHw) (YouTube)
+
+- [[BreastScreening] Lab2Market@Tecnico 2022 Business Pitch Small](https://docs.google.com/presentation/d/1YU9cXNkLASVz0Gp_NGuTNAdOzn3-e9fCsc96xP1A3P4) (Slides)
