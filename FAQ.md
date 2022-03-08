@@ -122,13 +122,11 @@ A list of the top radiology and medical imaging startups can be found on the [Me
 
 The following list of interesting companies arise:
 
+### World
+
 - [Google Research](https://research.google)
 
 - [Microsoft Research](https://www.microsoft.com/en-us/research/) [ [Project InnerEye](https://www.microsoft.com/en-us/research/project/medical-image-analysis/) | [Health Intelligence](https://www.microsoft.com/en-us/research/theme/health-intelligence/) ]
-
-- [Radical Imaging LLC](https://radicalimaging.com/) [ [LinkedIn](https://www.linkedin.com/company/radical-imaging/) ]
-
-- [Osimis](https://www.osimis.io) [ [LinkedIn](https://www.linkedin.com/company/osimis/) ]
 
 - [Viz.ai](https://www.viz.ai/) [ [LinkedIn](https://www.linkedin.com/company/viz.ai/) ]
 
@@ -156,15 +154,29 @@ The following list of interesting companies arise:
 
 - [GE Healthcare](https://www.gehealthcare.com/)
 
-- [Lunit](https://www.lunit.io) [ [LinkedIn](https://www.linkedin.com/company/lunit-inc-/) ]
+- [INOBITEC](https://inobitec.com)
+
+#### Asia
 
 - [Biospiel](https://biospiel.com/) [ [LinkedIn](https://www.linkedin.com/company/biospiel/) ]
 
-- [Therapixel](https://www.therapixel.com/) [ [LinkedIn](https://www.linkedin.com/company/therapixel/) ]
-
-- [INOBITEC](https://inobitec.com)
+##### India
 
 - [CARPL.ai](https://carpl.ai/) [ [LinkedIn](https://www.linkedin.com/company/carpl-ai/) | [Twitter](https://twitter.com/CARPLai) | [YouTube](https://www.youtube.com/channel/UCKCiu0wtg-u6T_DmG9x5ncA) ]
+
+##### South Korea
+
+- [Lunit](https://www.lunit.io) [ [LinkedIn](https://www.linkedin.com/company/lunit-inc-/) ]
+
+#### Europe
+
+##### Belgium
+
+- [Osimis](https://www.osimis.io) [ [LinkedIn](https://www.linkedin.com/company/osimis/) ]
+
+##### France
+
+- [Therapixel](https://www.therapixel.com/) [ [LinkedIn](https://www.linkedin.com/company/therapixel/) ]
 
 ###### Scotland
 
@@ -179,3 +191,7 @@ The following list of interesting companies arise:
 - [Blackford Analysis](https://www.blackfordanalysis.com/) [ [LinkedIn](https://www.linkedin.com/company/blackford-analysis-ltd/) ]
 
 - [Holoxica Limited](https://www.holoxica.com/) [ [LinkedIn](https://www.linkedin.com/company/holoxica/) ]
+
+#### United States of America
+
+- [Radical Imaging LLC](https://radicalimaging.com/) [ [LinkedIn](https://www.linkedin.com/company/radical-imaging/) ]
