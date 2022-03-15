@@ -28,7 +28,31 @@ In this public wiki, we forge the scientific community to use it as a reference 
 
 # Introduction
 
-MIMBCD-UI project deals with the use of a recently proposed technique in literature: Deep Convolutional Neural Networks (CNNs). These deep networks will incorporate information from several modes: magnetic resonance imaging volumes (MRI), ultrasound images, mammographic images (both views CC and MLO) and text. The proposed algorithm, called for multimodality CNNs (MMCNNs) will have the ability to process multimodal information at a unified and sustained manner. This methodology needs to "learn" what are the masses and calcifications. So that is necessary to collect the ground-truth or notes of the masses and calcifications provided by medical experts. For the collection of these notes, the design and development of an interface is necessary to allow users (in this case, medical specialists) to display various types of image (i.e., ultrasound, MRI and mammography), and that also allows for user interaction, particularly in providing the notes of the masses and calcifications. For these reasons, it is crucial for the development of this project, cooperation with experts providing the above notes.
+MIMBCD-UI project deals with the use of a recently proposed technique in literature: Deep Convolutional Neural Networks (CNNs). These deep networks will incorporate information from several modes: Magnetic Resonance Imaging (MRI) volumes, UltraSound (US) images, MammoGraphic (MG) images (both views CC and MLO) and text. The proposed algorithm, called for multimodality CNNs (MMCNNs) will have the ability to process multimodal information in a unified and sustained manner. This methodology needs to "learn" what are the masses and calcifications. So, that is necessary to collect the ground-truth or notes of the masses and calcifications provided by medical experts. For the collection of these notes, the design, and development of an interface is necessary. The purpose of this interface is to allow users (in this case, medical specialists) to display various types of image (*i.e.*, MG, US, and MRI). Moreover, the interface allows the clinician for user interaction, particularly in providing the notes of the masses and calcifications. For these reasons, it is crucial for the development of this project, cooperation with experts providing the above notes.
+
+## Motivation
+
+Involved in medical imaging analysis, our research team is using specific Machine Learning (ML) frameworks to perform the classification and lesion detection of breast cancer. One of the problems that are common in the medical imaging field, is that the number of images (*i.e.*, exams) is exponentially growing while the number of radiologists remains the same. This is a common scenario in current clinical setups. The consequence is that the radiologists have to perform the examination in numerous exams that are constantly growing, making their task cumbersome, painful, and time-consuming. One way to alleviate this is to provide a "second reader" to speed up their work. This second reader can be obtained by an automatic means, *i.e.*, an Artificial Intelligence (AI) agent.
+
+The difficulty of breast cancer is one of such challenges that fulfills the above scenario. A research topic that we are involved since 2015.
+
+To accomplish these, three steps were mandatory:
+
+1 - To collect a large amount of multimodal breast data;
+2 - To implement new AI models for detection, classification, and segmentation of breast lesions;
+3 - To develop new interfaces and put this problem in an HCI context, given that the radiologist interaction is of primordial importance;
+
+From (1) it is possible to have a larger number of images required to train Deep Neural Networks (DNNs), to perform classification or the lesion detection. Indeed, the team has been collecting data since 2015, and now we already have about 700 classified (by a radiologist) exams. This is a slow process because each exam needs to have a BIRADS classification score. Furthermore, a multimodal dataset must be built. This embraces MG, US, and MRI. Due to the current clinical setups, the radiologist performs a sort of "loop inspection" [1] within these three modalities - where radiologist cannot see some lesions in MG (specially in dense breast), but the lesions are visible in US or MRI modalities. Thus, cross inspection is mandatory. As such, our intelligent system should also work under this multimodal condition.
+
+For (2), the implementation of new AI models is therefore important and related with the (1) first step. We build on a growing interest in studying and implementing novel AI methods, such as aspects of model transparency, and conduct a deep exploration of these issues within the domain of decision-making in medical imaging. For that, we incorporate human feedback in the model training process to create better ML models.
+
+In (3) and since this classification is possible to be automatically obtained, it is mandatory to confront these classification  results to the medical team for two primary reasons:
+
+(a) The problem of black-boxes raised in the context of deep neural networks.
+
+(b) To ascertain if indeed the classification results conform with the perceived classification of radiologists.
+
+We have noticed how radiologists are resistant to the introduction of such intelligent agents in their workflow. As such, (a) must be addressed. In (b), we expect to overcome this "roadblock" of trust in (a), by confronting the high accuracies in DNN classification results with the radiologists. We observed that these two issues are interconnected, and have to be jointly addressed.
 
 ## What specific problem are we dealing with?
 
