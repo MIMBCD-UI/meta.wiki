@@ -39,7 +39,9 @@ The difficulty of breast cancer is one of such challenges that fulfills the abov
 To accomplish these, three steps were mandatory:
 
 1 - To collect a large amount of multimodal breast data;
+
 2 - To implement new AI models for detection, classification, and segmentation of breast lesions;
+
 3 - To develop new interfaces and put this problem in an HCI context, given that the radiologist interaction is of primordial importance;
 
 From (1) it is possible to have a larger number of images required to train Deep Neural Networks (DNNs), to perform classification or the lesion detection. Indeed, the team has been collecting data since 2015, and now we already have about 700 classified (by a radiologist) exams. This is a slow process because each exam needs to have a BIRADS classification score. Furthermore, a multimodal dataset must be built. This embraces MG, US, and MRI. Due to the current clinical setups, the radiologist performs a sort of "loop inspection" [1] within these three modalities - where radiologist cannot see some lesions in MG (specially in dense breast), but the lesions are visible in US or MRI modalities. Thus, cross inspection is mandatory. As such, our intelligent system should also work under this multimodal condition.
