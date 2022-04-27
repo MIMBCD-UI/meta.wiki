@@ -98,7 +98,7 @@ As already mentioned, we are scaling our services and solutions outside Portugal
 
 ## Scope
 
-An approach of using AI to simulate clinical trials before human trials have also been seen, leaving plenty of scope available for what AI can create. From medical recommendations and lesion detection, to experimental clinical trials, the scope of this technology is rapidly expanding.
+An approach of using AI to simulate clinical trials before human trials have also been seen, leaving plenty of scope available for what AI can create. From medical recommendations and lesion detection, to experimental clinical trials, the scope of this technology is rapidly expanding. Additionally, we aim to integrate our solution into the scope of the [AI Portugal 2030](https://www.incode2030.gov.pt/en/ai-portugal-2030) initiative, one of the main strategies of the [INCoDe.2030](https://www.incode2030.gov.pt) program.
 
 ### What impact our project could have in the area of ​​Health?
 
