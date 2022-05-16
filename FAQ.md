@@ -178,6 +178,10 @@ The following list of interesting companies arise:
 
 - [Therapixel](https://www.therapixel.com/) [ [LinkedIn](https://www.linkedin.com/company/therapixel/) ]
 
+##### Germany
+
+- [Vara](https://www.vara.ai/)
+
 ###### Scotland
 
 - [Canon Medical Research Europe](https://research.eu.medical.canon/) [ [LinkedIn](https://www.linkedin.com/company/canon-medical-research-europe-ltd/) | [Recruitment](https://www.cloudonlinerecruitment.co.uk/CanonMedicalEdinburgh/Vacancy.aspx?MenuID=6Dqy3cKIDOg=) ]
