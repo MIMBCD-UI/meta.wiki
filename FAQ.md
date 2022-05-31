@@ -174,6 +174,10 @@ The following list of interesting companies arise:
 
 - [Osimis](https://www.osimis.io) [ [LinkedIn](https://www.linkedin.com/company/osimis/) ]
 
+##### Czech Republic
+
+- [carebot](https://www.carebot.com/en/) [ [LinkedIn](https://www.linkedin.com/company/carebot-cz/) | [Facebook](https://www.facebook.com/carebotsro/) ]
+
 ##### France
 
 - [Therapixel](https://www.therapixel.com/) [ [LinkedIn](https://www.linkedin.com/company/therapixel/) ]
