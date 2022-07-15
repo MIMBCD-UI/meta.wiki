@@ -32,13 +32,17 @@ The purpose of this section is to provide answers regarding several aspects of t
 
 ## Medical Imaging
 
-Below, we will find answers to all of your Medical Imaging (MI) questions. Bookmark this page and check back often, as it is updated with new questions.
+Below, we will find answers to all of your medical imaging questions. Bookmark this page and check back often, as it is updated with new questions.
 
-#### What should I know about Medical Imaging (MI) before we start?
+#### What should I know about medical imaging before we start?
 
-In short, [Medical Imaging (MI)](https://en.wikipedia.org/wiki/Medical_imaging) is a vast and complex area, with a bunch of information. In the [MIMBCD-UI](https://github.com/MIMBCD-UI) project we just approach the breast cancer domain, therefore we will just focus on MI for a breast cancer perspective. On the [BreastScreening](https://github.com/BreastScreening) project [FAQ](https://github.com/BreastScreening/meta/wiki/FAQ) page we [address this topic](https://github.com/BreastScreening/meta/wiki/FAQ#medical-imaging). Please be free to follow your questions/answers there regarding the [MI issues](https://github.com/BreastScreening/meta/wiki/FAQ#medical-imaging).
+In short, [medical imaging](https://en.wikipedia.org/wiki/Medical_imaging) is a vast and complex area, with a bunch of information. In the [MIMBCD-UI](https://github.com/MIMBCD-UI) project we just approach the breast cancer domain, therefore we will just focus on MI for a breast cancer perspective. On the [BreastScreening](https://github.com/BreastScreening) project [FAQ](https://github.com/BreastScreening/meta/wiki/FAQ) page we [address this topic](https://github.com/BreastScreening/meta/wiki/FAQ#medical-imaging). Please be free to follow your questions/answers there regarding the [MI issues](https://github.com/BreastScreening/meta/wiki/FAQ#medical-imaging).
 
-#### What tools are we using to interact with our Medical Imaging (MI) projects?
+#### Where should I start learning about medical imaging topics?
+
+There are many available contents concerning where to start, but if you are here on this platform, the best way is to start by the [`deep-learning-drizzle`](https://github.com/kmario23/deep-learning-drizzle#movie_camera-medical-imaging-camera-video_camera) repository. Additionally, you have a great the "*[AI for Medicine Specialization](https://www.coursera.org/specializations/ai-for-medicine)*" on [Coursera](https://www.coursera.org) offered by [DeepLearning.AI](https://www.deeplearning.ai/courses/ai-for-medicine-specialization/).
+
+#### What tools are we using to interact with our medical imaging projects?
 
 For the project purpose, we are using both [CornerstoneJS](https://cornerstonejs.org/) and [Orthanc](https://www.orthanc-server.com/) to support our MI interactions. On one hand, [CornerstoneJS](https://cornerstonejs.org/) provides an easy way to build interactive MI web applications. On the other hand, [Orthanc](https://www.orthanc-server.com/) in an *Open Source*, lightweight DICOM server for MI technologies.
 
