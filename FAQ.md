@@ -44,7 +44,11 @@ There are many available contents concerning where to start, but if you are here
 
 #### What tools are we using to interact with our medical imaging projects?
 
-For the project purpose, we are using both [CornerstoneJS](https://cornerstonejs.org/) and [Orthanc](https://www.orthanc-server.com/) to support our MI interactions. On one hand, [CornerstoneJS](https://cornerstonejs.org/) provides an easy way to build interactive MI web applications. On the other hand, [Orthanc](https://www.orthanc-server.com/) in an *Open Source*, lightweight DICOM server for MI technologies.
+For the project purpose, we are using both [CornerstoneJS](https://cornerstonejs.org/) and [Orthanc](https://www.orthanc-server.com/) to support our medical imaging interactions. On one hand, [CornerstoneJS](https://cornerstonejs.org/) provides an easy way to build interactive medical imaging web applications. On the other hand, [Orthanc](https://www.orthanc-server.com/) in an *Open Source*, lightweight DICOM server for medical imaging technologies.
+
+#### What is the DICOM format?
+
+The DICOM format stands for [Digital Imaging and Communications in Medicine (DICOM)](https://www.dicomstandard.org/) and is the standard for the communication and management of medical imaging information and related data. The [mission of the DICOM format](https://www.techtarget.com/searchhealthit/definition/DICOM-Digital-Imaging-and-Communications-in-Medicine) is to ensure the [interoperability](https://www.techtarget.com/searchapparchitecture/definition/interoperability) of systems used to manipulate medical images, as well as to manage related workflows. A good point to start is the article [DICOM File Format Basics](https://www.vladsiv.com/dicom-file-format-basics/) where it describes how does it work.
 
 #### Who are our competitors?
 
