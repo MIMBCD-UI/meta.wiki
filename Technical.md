@@ -50,6 +50,16 @@ The easiest [DICOM server](https://github.com/MIMBCD-UI/meta/wiki/Essentials#dic
 
 https://aws.amazon.com/blogs/industries/how-to-build-a-global-scalable-low-latency-and-secure-machine-learning-medical-imaging-analysis-platform-on-aws/
 
+https://docs.aws.amazon.com/sagemaker/latest/dg/serverless-endpoints.html
+
+https://aws.amazon.com/sagemaker/pricing/
+
+https://explore.skillbuilder.aws/learn
+
+https://aws.amazon.com/sagemaker/studio-lab/
+
+https://studiolab.sagemaker.aws/
+
 ## Main Infrastructure
 
 | Infrastructure | URL                                                            | Ports      |
