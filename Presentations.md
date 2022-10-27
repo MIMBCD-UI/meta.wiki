@@ -59,3 +59,7 @@ List of communications and presentations:
 - [[BreastScreening] Lab2Market@Tecnico 2022 Business Pitch Small](https://docs.google.com/presentation/d/1YU9cXNkLASVz0Gp_NGuTNAdOzn3-e9fCsc96xP1A3P4) (Slides)
 
 - [[BreastScreening-AI] Lab2Market@Tecnico 2022 One Pager Business Workflow Annotating System](https://lucid.app/lucidchart/517cc549-3a2d-4c4d-8a50-931f3ab5ab5e/edit?invitationId=inv_4c8a5018-7bee-4839-9239-5d99f6560ac8) (View)
+
+# Medical
+
+- [Stanford University Neuroradiology Talks: Personalizing and Customizing AI Explanations for Clinicians](https://docs.google.com/presentation/d/12dqJR13QFIvmLVtuVwSu3hhjM_Akq0VcHdMO3Oym-6o) (View)
