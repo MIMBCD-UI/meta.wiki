@@ -211,3 +211,15 @@ The following list of interesting companies arise:
 #### United States of America
 
 - [Radical Imaging LLC](https://radicalimaging.com/) [ [LinkedIn](https://www.linkedin.com/company/radical-imaging/) ]
+
+# People
+
+People to follow if you want to be aware of Human-AI interaction works:
+
+- [Carrie J. Cai](https://sites.google.com/view/carriecai/home) [ [Google Scholar](https://scholar.google.com/citations?user=cMgNn94AAAAJ) ]
+
+- [Qian Yang](https://qianyang.co/) [ [Google Scholar](https://scholar.google.com/citations?user=yaSMILkAAAAJ) | [Twitter](https://twitter.com/fabulousQian) ]
+
+- [Xiang 'Anthony' Chen](https://xac.is/) [ [Google Scholar](https://scholar.google.com/citations?hl=en&user=I2W13z0AAAAJ) | [Twitter](https://twitter.com/_xiang_chen_)]
+
+- [Edith Law](https://edithlaw.ca/) [ [Google Scholar](https://scholar.google.com/citations?user=OOssnq8AAAAJ) ]
