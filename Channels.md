@@ -48,3 +48,11 @@ dataset,datasets,human-computer interation,user-centered design,user research,us
 computer,interaction,centered,design,experience,user experience,user interface,doctoral,clinician,
 clinicians,physician,physicians,doctor,doctors,computer science,multimodality
 ```
+
+## Hashtags
+
+### Option 1
+
+```
+#Breast #Cancer #BreastCancer #Artificial #Intelligence #ArtificialIntelligence #AI #MammoGraphy #MG #UltraSound #US #Magnetic #Resonance #MagneticResonanceImaging #MRI #Medical #Imaging #Annotation #Annotations #Healthcare #Clinical #Decision #Making #System #Systems #Support #Framework #Data #Dataset #Datasets #HumanComputerInteraction #HCI #UserCenteredDesign #UCD #UserResearch #User #Research #Human #Computer #Interaction #Centered #Design #eXperience #UsereXperience #UX #UserInterface #UI #Doctor #Doctors #Clinician #Clinicians #Physician #Physicians #ComputerScience #Multimodality #DeepLearning #DL #MachineLearning #ML
+```
