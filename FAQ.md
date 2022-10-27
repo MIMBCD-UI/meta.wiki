@@ -223,3 +223,5 @@ People to follow if you want to be aware of Human-AI interaction works:
 - [Xiang 'Anthony' Chen](https://xac.is/) [ [Google Scholar](https://scholar.google.com/citations?hl=en&user=I2W13z0AAAAJ) | [Twitter](https://twitter.com/_xiang_chen_)]
 
 - [Edith Law](https://edithlaw.ca/) [ [Google Scholar](https://scholar.google.com/citations?user=OOssnq8AAAAJ) ]
+
+- [Mike Schaekermann](https://mikeshake.me/) [ [Google Scholar](https://scholar.google.com/citations?user=mwj_ldQAAAAJ) | [Twitter](https://twitter.com/hardyshakerman) | [GitHub](https://github.com/mikeschaekermann) ]
