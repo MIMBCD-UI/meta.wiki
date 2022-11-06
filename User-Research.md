@@ -593,3 +593,9 @@ List of user test evaluations resources:
 - [[GitHub] UTA12: Testing Guide](https://github.com/mida-project/testing-guide-breast/tree/master/samples/test_12) (TODO)
 
 - [[Trello] UTA12: Focus Group (Affinity Diagram)](https://trello.com/b/rpL8XnBv/uta12-focus-group-affinity-diagram)
+
+## Test 13: Ambiguity-aware (Pre-Master Thesis) [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
+
+## Test 14: Assertiveness-based Researchers (CMU | HCII) [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
+
+For more information, please follow the [private information](https://github.com/MIMBCD-UI/meta-private/blob/master/wiki/User-Research.md#test-14-assertiveness-based-researchers-cmu--hcii-) concerning this section inside the [wiki](https://github.com/MIMBCD-UI/meta-private/blob/master/wiki) of the [`meta-private`](https://github.com/MIMBCD-UI/meta-private) repository. Unfortunately, you need to be a member of our team to access the restricted information.
