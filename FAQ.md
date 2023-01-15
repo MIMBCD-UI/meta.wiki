@@ -212,6 +212,8 @@ The following list of interesting companies arise:
 
 - [Radical Imaging LLC](https://radicalimaging.com/) [ [LinkedIn](https://www.linkedin.com/company/radical-imaging/) ]
 
+- [iCardio.ai](https://www.icardio.ai/) [ [LinkedIn](https://www.linkedin.com/company/icardio-ai/) ]
+
 # People
 
 People to follow if you want to be aware of Human-AI interaction works:
