@@ -576,6 +576,8 @@ List of user test evaluations resources:
 
 ## Test 11: Assertiveness-based Assistant (Pre-Master Thesis of João Fernandes) [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
+- [[ResearchGate] UTA11: Testing Guide](http://dx.doi.org/10.13140/RG.2.2.22989.92645/1)
+
 - [[Overleaf] UTA11: Testing Guide](https://www.overleaf.com/project/61792f7145e335606e1b0b49)
 
 - [[GitHub] UTA11: Testing Guide](https://github.com/mida-project/testing-guide-breast/tree/master/samples/test_11) (TODO)
@@ -584,9 +586,9 @@ List of user test evaluations resources:
 
 - [[Sheet] UTA11: List of Patients](https://docs.google.com/spreadsheets/d/1Va0xsKzdrpYihKOPHKBuFnFd3p9rBsWseFzPTUek1mU)
 
-- [[Sheet] UTA11: TODO](https://docs.google.com/spreadsheets/d/1XPULV4zSad8CnwgKrL7DDRa0vHrXb-5b2llYMJldA1E)
+- [[Sheet] UTA11: List of Clinicins](https://docs.google.com/spreadsheets/d/1XPULV4zSad8CnwgKrL7DDRa0vHrXb-5b2llYMJldA1E)
 
-- [[Sheet] UTA11: TODO](https://docs.google.com/spreadsheets/d/18Hze7VPS0RlhXrvWVPb63pnWLHBERlIeMWeu_1S5FdI)
+- [[Sheet] UTA11: List of Scenarios](https://docs.google.com/spreadsheets/d/18Hze7VPS0RlhXrvWVPb63pnWLHBERlIeMWeu_1S5FdI)
 
 ## Test 12: Lexical Annotating Tool (Pre-Master Thesis of Miguel Bastos) [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
@@ -594,7 +596,7 @@ List of user test evaluations resources:
 
 - [[Trello] UTA12: Focus Group (Affinity Diagram)](https://trello.com/b/rpL8XnBv/uta12-focus-group-affinity-diagram)
 
-## Test 13: Ambiguity-aware (Pre-Master Thesis) [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
+## Test 13: AI-based Recommendations (Pre-Master Thesis of Vicente Sobral) [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
 ## Test 14: Assertiveness-based Researchers (CMU | HCII) [&#x2191;](https://github.com/MIMBCD-UI/meta/wiki/User-Research#index)
 
