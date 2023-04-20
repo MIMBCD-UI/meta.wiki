@@ -30,7 +30,11 @@ We are using a [YouTube Channel](https://www.youtube.com/channel/UCPz4aTIVHekHXT
 
 ### CHI 2023
 
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://youtu.be/4z_lDXk-iPk)
+<div align="center">
+<a href="https://www.youtube.com/watch?v=4z_lDXk-iPk">
+<img src="https://img.youtube.com/vi/4z_lDXk-iPk/0.jpg" alt="IMAGE ALT TEXT">
+</a>
+</div>
 
 ## Tags
 
