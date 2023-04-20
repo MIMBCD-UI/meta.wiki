@@ -32,7 +32,7 @@ We are using a [YouTube Channel](https://www.youtube.com/channel/UCPz4aTIVHekHXT
 
 <div align="center">
 <a href="https://www.youtube.com/watch?v=4z_lDXk-iPk" target="_blank">
-<img src="https://img.youtube.com/vi/4z_lDXk-iPk/0.jpg" alt="IMAGE ALT TEXT">
+<img src="https://img.youtube.com/vi/4z_lDXk-iPk/0.jpg" alt="IMAGE ALT TEXT" target="_blank">
 </a>
 </div>
 
