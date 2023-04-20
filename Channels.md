@@ -32,6 +32,10 @@ We are using a [YouTube Channel](https://www.youtube.com/channel/UCPz4aTIVHekHXT
 
 #### Video Preview
 
+For the video preview of our published paper at the [#CHI2023](https://chi2023.acm.org/) conference, there are two versions available on [YouTube](https://www.youtube.com/). First, there is a [version on our YouTube channel of the MIMBCD-UI project](https://youtu.be/eBFA5uCVFO0), where we also provide further information on the description about the GitHub repositories associated to this work. Second, there is another [version on the YouTube channel of the ACM SIGCHI](https://youtu.be/4z_lDXk-iPk).
+
+You can follow this last video preview version here:
+
 <div align="center">
 <a href="https://www.youtube.com/watch?v=4z_lDXk-iPk">
 <img src="https://img.youtube.com/vi/4z_lDXk-iPk/0.jpg" alt="Video Preview">
@@ -40,6 +44,10 @@ We are using a [YouTube Channel](https://www.youtube.com/channel/UCPz4aTIVHekHXT
 
 #### Video Figure
 
+For the video figure, there is only one version available on [YouTube](https://www.youtube.com/). You can find this [version on our YouTube channel of the MIMBCD-UI project](https://youtu.be/HDdq-__jNkY). However, there is another version available if you follow the link for our paper, titled as "*[Assertiveness-based Agent Communication for a Personalized Medicine on Medical Imaging Diagnosis](https://doi.org/10.1145/3544548.3580682)*" ([10.1145/3544548.3580682](https://doi.org/10.1145/3544548.3580682)) and published across the "[AI for Health](https://programs.sigchi.org/chi/2023/program/session/97368)" track of the [#CHI2023](https://chi2023.acm.org/) conference.
+
+You can follow the first described version of the video figure version here:
+
 <div align="center">
 <a href="https://www.youtube.com/watch?v=HDdq-__jNkY">
 <img src="https://img.youtube.com/vi/HDdq-__jNkY/0.jpg" alt="Video Figure">
@@ -47,6 +55,10 @@ We are using a [YouTube Channel](https://www.youtube.com/channel/UCPz4aTIVHekHXT
 </div>
 
 #### Presentation Video
+
+For the presentation video, there are also two versions available on [YouTube](https://www.youtube.com/). First, there is a [version on our YouTube channel of the MIMBCD-UI project](https://youtu.be/kdMqJvfJgZM), where we also provide further information on the description about the GitHub repositories associated to this work. Second, there is another [version on the YouTube channel of the ACM SIGCHI](https://youtu.be/-d-8-GzKg9E).
+
+You can follow this last presentation video version here:
 
 <div align="center">
 <a href="https://www.youtube.com/watch?v=-d-8-GzKg9E">
