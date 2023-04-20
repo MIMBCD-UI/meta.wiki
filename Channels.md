@@ -30,9 +30,27 @@ We are using a [YouTube Channel](https://www.youtube.com/channel/UCPz4aTIVHekHXT
 
 ### CHI 2023
 
+#### Video Preview
+
 <div align="center">
-<a href="https://www.youtube.com/watch?v=4z_lDXk-iPk" target="_blank">
-<img src="https://img.youtube.com/vi/4z_lDXk-iPk/0.jpg" alt="IMAGE ALT TEXT" target="_blank">
+<a href="https://www.youtube.com/watch?v=4z_lDXk-iPk">
+<img src="https://img.youtube.com/vi/4z_lDXk-iPk/0.jpg" alt="Video Preview">
+</a>
+</div>
+
+#### Video Figure
+
+<div align="center">
+<a href="https://www.youtube.com/watch?v=HDdq-__jNkY">
+<img src="https://img.youtube.com/vi/HDdq-__jNkY/0.jpg" alt="Video Figure">
+</a>
+</div>
+
+#### Presentation Video
+
+<div align="center">
+<a href="https://www.youtube.com/watch?v=-d-8-GzKg9E">
+<img src="https://img.youtube.com/vi/-d-8-GzKg9E/0.jpg" alt="Presentation Video">
 </a>
 </div>
 
