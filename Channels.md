@@ -26,6 +26,12 @@ We are using a [YouTube Channel](https://www.youtube.com/channel/UCPz4aTIVHekHXT
 
 - [User Research](https://github.com/MIMBCD-UI/meta/wiki/User-Research)
 
+## Conference Presentations
+
+### CHI 2023
+
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://www.youtube.com/watch?v=4z_lDXk-iPk)
+
 ## Tags
 
 ### Option 1
