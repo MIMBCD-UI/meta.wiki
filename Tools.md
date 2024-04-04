@@ -1,6 +1,6 @@
 <img src="https://github.com/BreastScreening/meta/blob/master/banners/tools_800x200.png?raw=true" width="100%" />
 
-The mission of our tools is to meet the needs of medical and biomedical imaging in particular. For this purpose, we developed a set of tools. The following list of tools we show each used tool for a specific purpose. To understand why the tool was created for and how it works, please follow the **README.md** file of each tool repository. There, you will have a description of how to use it and how it works.
+The mission of our tools is to meet the needs of medical and biomedical imaging in particular. For this purpose, we developed a set of tools. The following list of tools we show each used tool for a specific purpose. To understand why the tool was created for and how it works, please follow the **README.md** file of each tool repository. There, you will have a description of how to use it and how it works. For more information, please refer to the [`Tools.md`](https://github.com/MIMBCD-UI/meta-private/blob/master/wiki/Tools.md) file of the [`meta-private`](https://github.com/MIMBCD-UI/meta-private) repository. Unfortunately, you need to be a member of our team to access the restricted information.
 
 # Index
 
