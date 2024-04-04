@@ -25,3 +25,15 @@ The mission of our tools is to meet the needs of medical and biomedical imaging 
 - [Tools](https://github.com/MIMBCD-UI/meta/wiki/Tools)
 
 - [User Research](https://github.com/MIMBCD-UI/meta/wiki/User-Research)
+
+## Introduction
+
+In this wiki, you will find a collection of tools meticulously crafted to tackle various challenges encountered in medical imaging workflows. From data extraction and processing to encryption and anonymization, each tool serves a distinct purpose in facilitating the manipulation and analysis of medical image data. We invite you to explore our tools, delve into their functionalities, and discover how they can streamline your imaging tasks and empower your research endeavors. For detailed instructions on usage and implementation, please refer to the individual `README.md` files within each tool's repository.
+
+## Anonymization Tools
+
+Our anonymization tools play a crucial role in safeguarding patient privacy and confidentiality within the realm of medical imaging. These tools are specifically designed to remove sensitive patient information from medical image data while retaining essential diagnostic data integrity. By anonymizing patient-related fields such as names, IDs, and other identifying information, these tools ensure compliance with privacy regulations and ethical standards without compromising the utility of medical images for diagnostic and research purposes. Leveraging advanced algorithms and techniques, our anonymization tools provide robust and reliable anonymization solutions for various types of medical image data, fostering trust and confidence in the handling of sensitive healthcare information.
+
+Here is a list of some tools to use:
+
+- [`data-pipeline`](https://github.com/MIMBCD-UI/data-pipeline)
