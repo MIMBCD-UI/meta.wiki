@@ -30,6 +30,108 @@ In this page, it is intended to be used as a reference for the concepts of the p
 
 - [User Research](https://github.com/MIMBCD-UI/meta/wiki/User-Research)
 
+# Git
+
+Git is an indispensable tool within the [MIMBCD-UI](https://mimbcd-ui.github.io/) initiative, enabling researchers and developers to collaborate effectively on complex codebases. In a project where the integrity and reproducibility of medical imaging experiments are paramount, the [Git tools](https://git-scm.com/doc) allows the team to manage and track every change meticulously. Researchers can create branches to explore new ideas or test novel algorithms, ensuring that experimental changes do not disrupt the main codebase. Once validated, these changes can be seamlessly merged back, preserving a comprehensive history of the project’s evolution and maintaining the scientific rigor required in medical research.
+
+# GitHub
+
+For the [MIMBCD-UI](https://mimbcd-ui.github.io/) initiative, GitHub is more than just a repository hosting service—it’s a vital platform for collaboration across multiple research institutions. Given the interdisciplinary nature of the project, which spans medical imaging, computer science, and human-computer interaction, GitHub provides the necessary tools to manage version control, coordinate tasks, and document progress. Features like pull requests allow team members to review and discuss code changes before they are integrated, ensuring that all contributions meet the project’s high standards. Issue tracking and discussions facilitate transparent communication, making it easier to manage the complexities of a large-scale research project spread across different labs and countries.
+
+## Commit Messages
+
+Within the [MIMBCD-UI](https://mimbcd-ui.github.io/) initiative, commit messages are not just technical notes, they are a critical part of the project’s documentation. Each commit message captures the details of changes made, providing a clear narrative that explains why certain decisions were taken. In a research project where every modification can impact experimental outcomes and subsequent analysis, these messages are invaluable. They ensure that all team members can trace the rationale behind changes, which is crucial for maintaining continuity, especially when revisiting past work or when onboarding new collaborators.
+
+### Suggested Tags
+
+In the context of the [MIMBCD-UI](https://mimbcd-ui.github.io/) initiative, using a consistent and structured tagging system in commit messages is essential. These tags allow team members to quickly understand the purpose and scope of each commit, whether it’s adding new functionality, fixing bugs, or updating documentation. Given the project’s scale and the variety of disciplines involved, clear tags help streamline collaboration by making it easier to navigate the commit history and ensure that all contributions are aligned with the project’s goals.
+
+1. **[NEW]**:
+   - **Use for**: Introducing completely new elements, such as modules, systems, or major features.
+   - **Example**: `[NEW] Implement OAuth2.0 authentication`
+
+2. **[CREATE]**:
+   - **Use for**: Initial implementation of new files, directories, or basic features.
+   - **Example**: `[CREATE] Initial implementation of user authentication module`
+
+3. **[ADD]**:
+   - **Use for**: Adding new components, code, or assets to an existing structure.
+   - **Example**: `[ADD] Include new icons for user interface`
+
+4. **[FEATURE]**:
+   - **Use for**: Introducing a new feature to the codebase.
+   - **Example**: `[FEATURE] Add multi-language support to the application`
+
+5. **[UPDATE]**:
+   - **Use for**: Modifying existing features, improving code, or making enhancements.
+   - **Example**: `[UPDATE] Refactor payment processing logic for improved efficiency`
+
+6. **[FIX]**:
+   - **Use for**: Bug fixes or any corrections to existing code.
+   - **Example**: `[FIX] Resolve issue with date parsing in report generation`
+
+7. **[REFACTOR]**:
+   - **Use for**: Restructuring code without changing its functionality, typically for improving readability, maintainability, or performance.
+   - **Example**: `[REFACTOR] Simplify database query logic in user service`
+
+8. **[PERF]**:
+   - **Use for**: Performance improvements or optimizations.
+   - **Example**: `[PERF] Optimize image loading for faster rendering`
+
+9. **[SECURITY]**:
+   - **Use for**: Security-related changes, such as vulnerability fixes or adding security measures.
+   - **Example**: `[SECURITY] Implement input sanitization to prevent SQL injection`
+
+10. **[STYLE]**:
+    - **Use for**: Non-functional changes related to code formatting.
+    - **Example**: `[STYLE] Apply consistent code formatting across all files`
+
+11. **[CONFIG]**:
+    - **Use for**: Changes to configuration files, CI/CD pipelines, environment settings, or build scripts.
+    - **Example**: `[CONFIG] Update Dockerfile for better caching during builds`
+
+12. **[DOCS]**:
+    - **Use for**: Documentation-related changes, such as updating the README or inline comments.
+    - **Example**: `[DOCS] Add usage examples to the API documentation`
+
+13. **[REMOVE]**:
+    - **Use for**: Removing code, features, or functionality that are no longer needed.
+    - **Example**: `[REMOVE] Eliminate redundant error logging in service layer`
+
+14. **[DELETE]**:
+    - **Use for**: Deleting specific files, code, or assets from the project.
+    - **Example**: `[DELETE] Remove outdated config files from the project`
+
+Using these tags ensures that everyone in the project can quickly understand the purpose and context of a commit, which is especially useful in large, complex projects like MIMBCD-UI. They help maintain clarity and organization in the commit history, making it easier for team members to track progress, identify specific changes, and collaborate effectively across different research areas. This level of organization is crucial for ensuring that the project remains cohesive and that all contributions are aligned with the initiative’s overarching goals.
+
+---
+
+### How to Choose Between Similar Tags?
+
+Choosing the correct tag can sometimes be tricky, especially when tags have overlapping meanings. The choice should reflect the true nature of the changes being made to ensure clarity in the commit history.
+
+1. **[NEW] vs. [CREATE]:**
+   - **[NEW]** should be used when introducing something entirely new, like a module, system, or major feature. It’s typically for larger or more significant additions to the project.
+   - **[CREATE]** is best used for initial implementations, like setting up a new file, directory, or basic feature that’s part of a larger system.
+
+2. **[ADD] vs. [NEW]:**
+   - **[ADD]** is for smaller additions to existing structures, such as adding new methods to a class, new icons to an interface, or additional documentation.
+   - **[NEW]** should be used when what you’re adding represents a new major component or system within the project.
+
+3. **[REMOVE] vs. [DELETE]:**
+   - **[REMOVE]** can be used when removing functionality, code, or features that aren’t necessarily file-based. It’s often broader and can apply to any part of the codebase.
+   - **[DELETE]** is specifically for removing files or assets from the project. Use this tag when the action is focused on physical deletions.
+
+4. **[UPDATE] vs. [FEATURE]:**
+   - **[UPDATE]** should be used for modifications or improvements to existing features or code.
+   - **[FEATURE]** is for when you’re adding a new feature to the codebase, even if it’s an extension of an existing feature set.
+
+5. **[FIX] vs. [UPDATE]:**
+   - **[FIX]** is specifically for bug fixes or corrections to existing code.
+   - **[UPDATE]** is broader and includes enhancements or changes that don’t necessarily involve fixing a bug.
+
+Understanding the nuances between these tags helps ensure that your commit messages accurately convey the nature of the changes, which is essential for maintaining a clear and navigable commit history. In a multidisciplinary project like MIMBCD-UI, where various teams and experts contribute, this clarity prevents misunderstandings and facilitates smoother collaboration. It also aids in the peer review process, allowing others to quickly grasp the significance and impact of each change, ultimately supporting the project’s scientific integrity and progress.
+
 # Configurations
 
 There are a few pre-defined settings files that you can find in `config/` folders. These are [`JSON`](https://www.json.org/) files and all settings can be accessed as showed below. Our User Interface (UI) settings are also available on several folders and files.
