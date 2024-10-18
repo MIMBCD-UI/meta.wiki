@@ -30,6 +30,20 @@ Our Frequently Asked Questions (FAQ) are that nifty sections of our projects whe
 
 The purpose of this section is to provide answers regarding several aspects of the [MIMBCD-UI](https://github.com/MIMBCD-UI) project. A project that is highly contribution for both [BreastScreening](https://github.com/BreastScreening) and [MIDA](https://github.com/mida-project) projects. The project is part of the work done between [SIPg](http://sipg.isr.tecnico.ulisboa.pt/), an [ISR-Lisboa](http://welcome.isr.tecnico.ulisboa.pt/) group, [INESC-ID](http://www.inesc-id.pt/) and [ITI](https://iti.larsys.pt/). [ISR-Lisboa](http://welcome.isr.tecnico.ulisboa.pt/) and [INESC-ID](http://www.inesc-id.pt/) are both [Associate Laboratories](https://tecnico.ulisboa.pt/en/research-and-innovation/rd/associate-laboratories/) from [IST](http://tecnico.ulisboa.pt/) at [ULisboa](https://www.ulisboa.pt/). [ISR-Lisboa](http://welcome.isr.tecnico.ulisboa.pt/) and [ITI](https://iti.larsys.pt/) are both [R&D Units](http://larsys.pt/index.php/facilities/) of [LARSyS](http://larsys.pt/).
 
+## Project Management
+
+### What is a sprint?
+
+TODO
+
+### What is a deliverable?
+
+Is submitting the draft of the manuscript to the *journal*.
+
+### What is a milestone?
+
+For instance a milestone is having a manuscript accepted for a *journal* publication.
+
 ## Medical Imaging
 
 Below, we will find answers to all of your medical imaging questions. Bookmark this page and check back often, as it is updated with new questions.
