@@ -32,15 +32,15 @@ The purpose of this section is to provide answers regarding several aspects of t
 
 ## Project Management
 
-### What is a sprint?
+#### What is a sprint?
 
 TODO
 
-### What is a deliverable?
+#### What is a deliverable?
 
 Is submitting the draft of the manuscript to the *journal*.
 
-### What is a milestone?
+#### What is a milestone?
 
 For instance a milestone is having a manuscript accepted for a *journal* publication.
 
