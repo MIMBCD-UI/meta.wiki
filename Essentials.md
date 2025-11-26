@@ -30,6 +30,277 @@ In this page, it is intended to be used as a reference for the concepts of the p
 
 - [User Research](https://github.com/MIMBCD-UI/meta/wiki/User-Research)
 
+# Research Ecosystem Overview
+
+### MIMBCD-UI → MIDA → BreastScreening → BreastScreening-AI
+
+This section describes the full ecosystem of research initiatives within our lab and collaboration network. Every Master's student, PhD researcher, collaborator, or contributor must understand how these initiatives relate to each other.
+
+This structure helps clarify:
+
+- **Which initiative your thesis aligns with?**
+
+- **Where your work "fits" in the broader scientific ecosystem?**
+
+- **Which repositories you should use and why?**
+
+- **How internal research connects to clinical and industrial deployment?**
+
+---
+
+## 1. MIMBCD-UI
+
+**The conceptual, design, and HCI-driven layer**
+
+*Typical scope:* Master's Thesis work, interface prototyping, user-centered design, annotation tools, workflow studies. The Medical Imaging Multimodality Breast Cancer Diagnosis User Interface (MIMBCD-UI) initiative began in **2015** with the goal of designing **multimodality interfaces** for MG, US, and MRI diagnosis.
+
+Today it serves as the **exploratory space** for:
+
+- Interactive prototypes.
+
+- Annotation tools.
+
+- Visualization dashboards.
+
+- Preliminary HCI evaluations and user studies.
+
+- Early-stage ideas before moving into larger research.
+
+#### Examples of work aligned with MIMBCD-UI
+
+- UI for lesion annotations  
+
+- Explainability dashboards  
+
+- Interaction techniques for multimodal diagnosis  
+
+- Early-stage student prototypes  
+
+- Human factors and workflow analysis
+
+**GitHub context:**
+
+MIMBCD-UI repositories usually contain front-end, visualization, testing, and rapid prototyping code.
+
+---
+
+## 2. MIDA  
+
+**The methodological and scientific backbone**
+
+Medical Imaging Diagnosis Assistant (MIDA) supports **long-term research**, including PhD and Postdoctoral work. However, it is not limited to it.
+
+It focuses on:
+
+- Methodological rigor  
+
+- Study design and experimental protocols  
+
+- Human-AI interaction frameworks  
+
+- Behavioral and cognitive modeling  
+
+- Trust, adoption, ambiguity, uncertainty, and explainability
+
+MIDA generates **validated scientific research**, which later informs BreastScreening or product-level systems.
+
+#### Examples of work aligned with MIDA
+
+- Intelligent agent personalization.
+
+- Assertiveness-based interactions.
+
+- Clinical adoption modeling (*e.g.*, UTAUT, grounded theory).
+
+- Mid-scale to large-scale user studies (clinicians, radiographers, data managers).
+
+- Methodological frameworks for explainability and trust.
+
+**GitHub context:**
+
+MIDA hosts experimental pipelines, methodological implementations, and model training components.
+
+---
+
+# 3. BreastScreening
+
+**The international collaboration and multimodal AI research layer**
+
+Initially seeded by the ARC Discovery Project (University of Adelaide + University of Queensland + IST), BreastScreening focuses on **algorithmic development** and **dataset creation** at scale.
+
+It provides:
+
+- Multimodal datasets (MG, US, MRI, structured metadata)  
+
+- Model families (DBN, DRL, ConvNets)  
+
+- Detection, segmentation, and classification frameworks  
+
+- Tools for dataset preparation and curation  
+
+- Cross-institutional collaboration environments
+
+BreastScreening is **not a product**. It is the **research engine** feeding scientific publications, student work, and shared model development.
+
+#### Examples of work aligned with BreastScreening
+
+- Multimodal lesion detection  
+
+- DRL for fast lesion localization  
+
+- Multimodal fusion strategies  
+
+- BI-RADS estimation  
+
+- Similar case retrieval systems  
+
+- Dataset annotation pipelines and utilities
+
+**GitHub context:**  
+
+https://github.com/BreastScreening  
+
+Contains curated datasets, DICOM tools, metadata repositories, and research-ready data utilities.
+
+---
+
+# 4. BreastScreening-AI  
+
+**The translational, clinical, and business layer (spinoff under SensiPerception, LDA)**
+
+BreastScreening-AI is the **commercial translation** of MIMBCD-UI, MIDA, and BreastScreening research results. It is developed under **SensiPerception, LDA** (founded 2024).
+
+Focus areas:
+
+- Clinically deployable AI agents  
+
+- CE-compliant and GDPR-ready tooling  
+
+- Hospital pilots and integration  
+
+- Infrastructure, governance, sustainability  
+
+- Explainable and adaptive AI systems  
+
+- Real-world performance monitoring  
+
+- Error reduction and workload optimization
+
+#### Examples of work aligned with BreastScreening-AI
+
+- Clinical pilots in public and private hospitals  
+
+- Integration into PACS/RIS/EHR workflows  
+
+- Governance and regulatory frameworks  
+
+- Economic and sustainability analysis  
+
+- Adoption strategies and training modules  
+
+- Data interoperability and national-scale alignment
+
+BreastScreening-AI **implements** scientific findings from all previous initiatives into a real clinical product.
+
+---
+
+# 5. Summary of the Ecosystem
+
+| Layer | Purpose | Typical Work | Examples | Audience |
+|-------|---------|---------------|----------|----------|
+| **MIMBCD-UI** | Conceptual HCI exploration | Prototypes, interfaces, annotation tools | UI design, explainability dashboards | Master's students, HCI researchers |
+| **MIDA** | Research rigor & methodology | Studies, frameworks, experiments | Trust, ambiguity, adoption, behavioral analysis | PhD/Postdoc, scientific researchers |
+| **BreastScreening** | International algorithmic collaboration | Models, datasets, pipelines | DBN/DRL models, multimodal datasets | ML teams, collaborators |
+| **BreastScreening-AI** | Clinical translation & commercialization | Pilots, governance, productization | Clinical deployments, GDPR, CE-IVDR | Industry partners, hospitals, SensiPerception |
+
+---
+
+# 6. How Students Should Use This Ecosystem
+
+Before starting your thesis:
+
+1. **Identify your primary initiative**  
+   
+- HCI/UI → MIMBCD-UI  
+
+- Methodology / Human-AI → MIDA  
+
+- Multimodal ML → BreastScreening  
+
+- Deployment / adoption / governance → BreastScreening-AI  
+
+2. **Use the relevant GitHub repos**
+
+Each initiative has matching codebases and documentation.
+
+3. **Understand cross-dependencies**  
+
+- MIMBCD-UI prototypes may consume models from BreastScreening.  
+
+- MIDA studies may use interfaces from MIMBCD-UI.  
+
+- BreastScreening-AI integrates the outputs of *all* initiatives.
+
+4. **Cite the correct lineage in your thesis**  
+
+Always reference the initiative(s) your work extends or depends on.
+
+---
+
+# 7. Relationship Diagram (Text-Based)
+
+MIMBCD-UI (Exploration & HCI)
+
+↓ provides interaction concepts
+
+MIDA (Methodology & Study Engines)
+
+↓ provides scientific frameworks
+
+BreastScreening (Algorithms & Datasets)
+
+↓ provides models & data
+
+BreastScreening-AI (Clinical Translation)
+
+↑ feeds back real-world constraints
+
+---
+
+# 8. External Links
+
+- **MIMBCD-UI**:
+
+https://github.com/MIMBCD-UI
+
+- **MIDA**:
+
+https://github.com/mida-project
+
+- **BreastScreening GitHub**:
+
+https://github.com/BreastScreening
+
+- **BreastScreening-AI**:
+
+https://github.com/BreastScreeningAI
+
+---
+
+# 9. Why This Matters
+
+Understanding this ecosystem ensures:
+
+- Students know where to position their thesis.
+
+- Collaborators see how each part fits into the whole.
+
+- New contributors onboard faster.
+
+- External reviewers and hospitals understand the maturity layers.
+
+- The entire project appears coherent, intentional, and structured.
+
 # Git
 
 Git is an indispensable tool within the [MIMBCD-UI](https://mimbcd-ui.github.io/) initiative, enabling researchers and developers to collaborate effectively on complex codebases. In a project where the integrity and reproducibility of medical imaging experiments are paramount, the [Git tools](https://git-scm.com/doc) allows the team to manage and track every change meticulously. Researchers can create branches to explore new ideas or test novel algorithms, ensuring that experimental changes do not disrupt the main codebase. Once validated, these changes can be seamlessly merged back, preserving a comprehensive history of the project’s evolution and maintaining the scientific rigor required in medical research.
