@@ -32,7 +32,7 @@ In this page, it is intended to be used as a reference for the concepts of the p
 
 # Research Ecosystem Overview
 
-### MIMBCD-UI → MIDA → BreastScreening → BreastScreening-AI
+### [MIMBCD-UI](https://github.com/MIMBCD-UI) → [MIDA](https://github.com/mida-project) → [BreastScreening](https://github.com/BreastScreening) → [BreastScreening-AI](https://github.com/BreastScreeningAI)
 
 This section describes the full ecosystem of research initiatives within our lab and collaboration network. Every Master's student, PhD researcher, collaborator, or contributor must understand how these initiatives relate to each other.
 
