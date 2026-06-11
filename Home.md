@@ -1,6 +1,6 @@
 <img src="https://github.com/MIMBCD-UI/meta/blob/master/banners/breastcancer_banner_800x200.png?raw=true" width="100%"/>
 
-In this public wiki, we forge the scientific community to use it as a reference for the concepts and instructions of the project. If you are new to the project and *framework*, you must follow this wiki with attention. Although it is an important piece of documentation, this wiki is not supposed to replace the official documentation of each [tool](https://github.com/MIMBCD-UI/meta/wiki/Tools), [prototype](https://github.com/MIMBCD-UI/meta/wiki/Prototypes) or used [library](https://github.com/MIMBCD-UI/meta/wiki/Technical#dependencies). Moreover, we also provide a [private wiki](https://github.com/MIMBCD-UI/meta-private/tree/master/wiki) on the [`meta-private`](https://github.com/MIMBCD-UI/meta-private) repository for team usage. Unfortunately, you need to be a member of our team to access the restricted information.
+In this public wiki, we forge the scientific community to use it as a reference for the concepts and instructions of the initiative. If you are new to the initiative and *framework*, you must follow this wiki with attention. Although it is an important piece of documentation, this wiki is not supposed to replace the official documentation of each [tool](https://github.com/MIMBCD-UI/meta/wiki/Tools), [prototype](https://github.com/MIMBCD-UI/meta/wiki/Prototypes) or used [library](https://github.com/MIMBCD-UI/meta/wiki/Technical#dependencies). Moreover, we also provide a [private wiki](https://github.com/MIMBCD-UI/meta-private/tree/master/wiki) on the [`meta-private`](https://github.com/MIMBCD-UI/meta-private) repository for team usage. Unfortunately, you need to be a member of our team to access the restricted information.
 
 # Index
 
@@ -28,7 +28,7 @@ In this public wiki, we forge the scientific community to use it as a reference 
 
 # Introduction
 
-MIMBCD-UI project deals with the use of a recently proposed technique in literature: Deep Convolutional Neural Networks (CNNs). These deep networks will incorporate information from several modes: Magnetic Resonance Imaging (MRI) volumes, UltraSound (US) images, MammoGraphic (MG) images (both views CC and MLO) and text. The proposed algorithm, called for multimodality CNNs (MMCNNs) will have the ability to process multimodal information in a unified and sustained manner. This methodology needs to "learn" what are the masses and calcifications. So, that is necessary to collect the ground-truth or notes of the masses and calcifications provided by medical experts. For the collection of these notes, the design, and development of an interface is necessary. The purpose of this interface is to allow users (in this case, medical specialists) to display various types of image (*i.e.*, MG, US, and MRI). Moreover, the interface allows the clinician for user interaction, particularly in providing the notes of the masses and calcifications. For these reasons, it is crucial for the development of this project, cooperation with experts providing the above notes.
+The MIMBCD-UI initiative deals with the use of a recently proposed technique in literature: Deep Convolutional Neural Networks (CNNs). These deep networks will incorporate information from several modes: Magnetic Resonance Imaging (MRI) volumes, UltraSound (US) images, MammoGraphic (MG) images (both views CC and MLO) and text. The proposed algorithm, called for multimodality CNNs (MMCNNs) will have the ability to process multimodal information in a unified and sustained manner. This methodology needs to "learn" what are the masses and calcifications. So, that is necessary to collect the ground-truth or notes of the masses and calcifications provided by medical experts. For the collection of these notes, the design, and development of an interface is necessary. The purpose of this interface is to allow users (in this case, medical specialists) to display various types of image (*i.e.*, MG, US, and MRI). Moreover, the interface allows the clinician for user interaction, particularly in providing the notes of the masses and calcifications. For these reasons, it is crucial for the development of this initiative, cooperation with experts providing the above notes.
 
 ## Motivation
 
@@ -70,7 +70,7 @@ Our goal is to provide AI solutions for radiology. We bring radiology experts an
 
 ### Description of the Solution for the Problem
 
-The aim of this project is to develop a system supported by intelligent agents for diagnosing medical images in the field of breast cancer. To address the effects of lack of clarity in AI results, we provide a service where our intelligent agents are applied to the breast cancer domain at different levels of medical expertise and multiple clinical workflows. Despite the promise of assisting clinicians in the decision-making process, there are two initial challenges that our services aim to address: (i) the lack of available and cured medical data to be consumed by AI algorithms; and (ii) the fact that medical professionals often find it difficult to understand how an AI system turns its outcome into a final medical decision. The goal is to develop a disruptive platform with the introduction of various AI techniques using an intelligent agent to communicate with the various physicians in an interpretable way. Specifically, focusing on how the multimodality and assistance of an AI model can add value to the medical workflow.
+The aim of this initiative is to develop a system supported by intelligent agents for diagnosing medical images in the field of breast cancer. To address the effects of lack of clarity in AI results, we provide a service where our intelligent agents are applied to the breast cancer domain at different levels of medical expertise and multiple clinical workflows. Despite the promise of assisting clinicians in the decision-making process, there are two initial challenges that our services aim to address: (i) the lack of available and cured medical data to be consumed by AI algorithms; and (ii) the fact that medical professionals often find it difficult to understand how an AI system turns its outcome into a final medical decision. The goal is to develop a disruptive platform with the introduction of various AI techniques using an intelligent agent to communicate with the various physicians in an interpretable way. Specifically, focusing on how the multimodality and assistance of an AI model can add value to the medical workflow.
 
 ### What is our solution?
 
@@ -90,7 +90,7 @@ A significant number of technologies under development and in prototype or clini
 
 ### What is the state of progress in developing the solution?
 
-Our solution is being used in more than nine public and private health institutions [1] in Portugal. We are currently scaling our services and solutions outside Portugal, where we already have the collaboration of more than 300 international physicians. From our networking of physicians, many belong to excellent radiology associations and institutions, such as the [American College of Radiology (ACR)](https://www.acr.org/) with collaboration with this project. Within the [ACR](https://www.acr.org/) (among other institutions), we will be able to further validate and promote our solution. Nevertheless, we already have an invention [2, 3] registered as a national patent, with the number 116801 and reference DP/01/2021/74923, as well as, registered internationally, as the number PCT/PT2021/050029.
+Our solution is being used in more than nine public and private health institutions [1] in Portugal. We are currently scaling our services and solutions outside Portugal, where we already have the collaboration of more than 300 international physicians. From our networking of physicians, many belong to excellent radiology associations and institutions, such as the [American College of Radiology (ACR)](https://www.acr.org/) with collaboration with this initiative. Within the [ACR](https://www.acr.org/) (among other institutions), we will be able to further validate and promote our solution. Nevertheless, we already have an invention [2, 3] registered as a national patent, with the number 116801 and reference DP/01/2021/74923, as well as, registered internationally, as the number PCT/PT2021/050029.
 
 ### Potential in terms of partnerships with the industry?
 
@@ -100,13 +100,13 @@ As already mentioned, we are scaling our services and solutions outside Portugal
 
 An approach of using AI to simulate clinical trials before human trials have also been seen, leaving plenty of scope available for what AI can create. From medical recommendations and lesion detection, to experimental clinical trials, the scope of this technology is rapidly expanding. Additionally, we aim to integrate our solution into the scope of the [AI Portugal 2030](https://www.incode2030.gov.pt/en/ai-portugal-2030) initiative, one of the main strategies of the [INCoDe.2030](https://www.incode2030.gov.pt) program.
 
-### What impact our project could have in the area of ​​Health?
+### What impact our initiative could have in the area of ​​Health?
 
 Our AI system has been shown to reduce errors in human observation, as well as being as good as expert radiologists in the process of detecting cancer. The solution represents a breakthrough in early detection of breast cancer. Thus, saving many lives or reducing costs for the patient by developing an AI system able to identify cancers with a degree of precision similar to radiologists. Specifically, AI can lead clinicians to reduce the number of False-Positives and False-Negatives.
 
 ## Intellectual Property
 
-As the influence and value of this technology grows, so too does the importance of developing effective patent strategies for AI inventions. In this project, we need to address the key questions faced by us in this space of intellectual property. Moreover, we need to undrstand the best strategies and considerations for protecting AI-implemented inventions for healthcare products and services.
+As the influence and value of this technology grows, so too does the importance of developing effective patent strategies for AI inventions. In this initiative, we need to address the key questions faced by us in this space of intellectual property. Moreover, we need to undrstand the best strategies and considerations for protecting AI-implemented inventions for healthcare products and services.
 
 ###  What is the Maturity level of product/solution that we are validating?
 
@@ -122,7 +122,7 @@ At the moment, we have a registered patent at national and international level. 
 
 ## Evidence
 
-Getting real-world evidence concerning AI to be paid for, we need data that shows our solution is making a difference. Hence, our project provides evidence from our findings [1] to support the argument that AI can improve the medical imaging workflow.
+Getting real-world evidence concerning AI to be paid for, we need data that shows our solution is making a difference. Hence, our initiative provides evidence from our findings [1] to support the argument that AI can improve the medical imaging workflow.
 
 ### What evidence do we have regarding the search for our solution?
 
